@@ -1,0 +1,1639 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-11-28T18:01:47Z",
+ "window": {
+  "hours": 3,
+  "from": "2026-11-28-14",
+  "to": "2026-11-28-16",
+  "watch_events": 1046,
+  "repos": 881,
+  "actors": 909,
+  "ring_accounts": 19,
+  "api_calls": 30,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261128-04",
+   "repo": "NoonJackdaw61/colourlab-ai-suite",
+   "url": "https://github.com/NoonJackdaw61/colourlab-ai-suite",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 429,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 7,
+   "description": "Colourlab AI Suite Full Version Download — AI Color Grading, Film Emulation, Shot Matching & Professional Video Post-Production Software",
+   "topics": [
+    "color-grading",
+    "colourlab",
+    "colourlab-ai",
+    "colourlab-desktop",
+    "colourlab-suite",
+    "colourlab-windows"
+   ],
+   "signals": {
+    "age_days": 154.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 0.3,
+    "stars_per_day_recent": 288.0,
+    "lifetime_stars_per_day": 2.77,
+    "acceleration": 104.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.93,
+   "score_explain": [
+    "V=2.79: хвост 288.0 зв/сут против штатных 2.8 (x104)",
+    "N=0.6: репо 155 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-01",
+   "repo": "TalonInfiltratorGrab/assimilate-scratch-full-version",
+   "url": "https://github.com/TalonInfiltratorGrab/assimilate-scratch-full-version",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 429,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 6,
+   "description": "Assimilate SCRATCH Full Version Download — Professional Color Grading, Digital Intermediate, Dailies & Video Finishing Software",
+   "topics": [
+    "assimilate",
+    "assimilate-desktop",
+    "assimilate-scratch",
+    "assimilate-windows",
+    "assimilated-into-totum-os",
+    "assimilated-into-totum-system"
+   ],
+   "signals": {
+    "age_days": 154.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 9,
+    "window_h": 0.7,
+    "stars_per_day_recent": 290.0,
+    "lifetime_stars_per_day": 2.77,
+    "acceleration": 104.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.87,
+   "score_explain": [
+    "V=2.80: хвост 290.0 зв/сут против штатных 2.8 (x105)",
+    "N=0.6: репо 155 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-02",
+   "repo": "EnamelJaguar/portrait-displays-calman-studio",
+   "url": "https://github.com/EnamelJaguar/portrait-displays-calman-studio",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 429,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 6,
+   "description": "Portrait Displays Calman Studio Full Version Download — Professional Display Calibration, Color Accuracy, HDR & Studio Workflow Software",
+   "topics": [
+    "calman",
+    "calman-studio",
+    "color-accessibility",
+    "color-accuracy",
+    "display-calibration",
+    "display-manager"
+   ],
+   "signals": {
+    "age_days": 154.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 0.7,
+    "stars_per_day_recent": 256.1,
+    "lifetime_stars_per_day": 2.77,
+    "acceleration": 92.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.79,
+   "score_explain": [
+    "V=2.72: хвост 256.1 зв/сут против штатных 2.8 (x92)",
+    "N=0.6: репо 155 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-06",
+   "repo": "tailnovicedone/filmworkz-phoenix-ultimate",
+   "url": "https://github.com/tailnovicedone/filmworkz-phoenix-ultimate",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 429,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 6,
+   "description": "Filmworkz Phoenix Ultimate Full Version Download — Professional Film & Video Restoration, Color Grading and Post-Production Software",
+   "topics": [
+    "color-grading",
+    "flimworkz",
+    "flimworkz-phoenix",
+    "flimworkz-phoenix-ultimate",
+    "professional",
+    "professional-archive"
+   ],
+   "signals": {
+    "age_days": 154.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 0.7,
+    "stars_per_day_recent": 184.5,
+    "lifetime_stars_per_day": 2.77,
+    "acceleration": 66.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.72,
+   "score_explain": [
+    "V=2.53: хвост 184.5 зв/сут против штатных 2.8 (x67)",
+    "N=0.6: репо 155 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-09",
+   "repo": "BoundaryLouseDisplay/avid-media-composer-enterprise",
+   "url": "https://github.com/BoundaryLouseDisplay/avid-media-composer-enterprise",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 429,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 6,
+   "description": "Avid Media Composer Enterprise Download — Professional Video Editing, Collaborative Post-Production & Broadcast Workflow Software",
+   "topics": [
+    "avid-media-composer",
+    "avid-media-composer-beginner-guide",
+    "avid-media-composer-media-management",
+    "avid-media-composer-troubleshooting",
+    "avid-media-composer-ultimate-setup",
+    "media-composer-install-setup-windows-2026"
+   ],
+   "signals": {
+    "age_days": 154.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.4,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 2.77,
+    "acceleration": 69.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.65,
+   "score_explain": [
+    "V=2.55: хвост 192.0 зв/сут против штатных 2.8 (x69)",
+    "N=0.6: репо 155 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-23",
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 1558,
+   "forks": 145,
+   "open_issues": 6,
+   "language": "Dart",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 27855,
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "topics": [],
+   "signals": {
+    "age_days": 48.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.4,
+    "stars_per_day_recent": 49.8,
+    "lifetime_stars_per_day": 32.07,
+    "acceleration": 1.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.68,
+   "score_explain": [
+    "V=0.94: хвост 49.8 зв/сут против штатных 32.1 (x2)",
+    "N=0.6: репо 49 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-05",
+   "repo": "eBertrand89/slay-the-spire-2-trainer",
+   "url": "https://github.com/eBertrand89/slay-the-spire-2-trainer",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 154,
+   "forks": 23,
+   "open_issues": 0,
+   "language": "Go",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 4,
+   "description": "Slay the Spire 2 Cheat — Slay the Spire 2 Trainer & Mod Menu",
+   "topics": [
+    "slay-the-spire-2",
+    "slay-the-spire-2-mod-menu",
+    "slay-the-spire-2-trainer"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 0.0,
+    "stars_per_day_recent": 240.0,
+    "lifetime_stars_per_day": 308.0,
+    "acceleration": 0.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.41,
+   "score_explain": [
+    "V=0.58: хвост 240.0 зв/сут против штатных 308.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-15",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 1600,
+   "forks": 232,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 7972,
+   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "formal-verification"
+   ],
+   "signals": {
+    "age_days": 5.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 302.53,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.27,
+   "score_explain": [
+    "V=0.39: хвост 144.0 зв/сут против штатных 302.5 (x0)",
+    "N=1.0: репо 5 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-27",
+   "repo": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 1607,
+   "forks": 75,
+   "open_issues": 1,
+   "language": null,
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 23,
+   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "topics": [],
+   "signals": {
+    "age_days": 39.3,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.6,
+    "stars_per_day_recent": 28.0,
+    "lifetime_stars_per_day": 40.86,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.22,
+   "score_explain": [
+    "V=0.52: хвост 28.0 зв/сут против штатных 40.9 (x1)",
+    "N=1.0: репо 39 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-10",
+   "repo": "DangRuiz4815/cs2-external",
+   "url": "https://github.com/DangRuiz4815/cs2-external",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 154,
+   "forks": 22,
+   "open_issues": 0,
+   "language": "Go",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 4,
+   "description": "CS2 External — CS2 External",
+   "topics": [
+    "cs2",
+    "cs2-cheat",
+    "cs2-esp",
+    "cs2-external"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 308.0,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.16,
+   "score_explain": [
+    "V=0.48: хвост 192.0 зв/сут против штатных 308.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-17",
+   "repo": "Dangs5148/valorant-cheat",
+   "url": "https://github.com/Dangs5148/valorant-cheat",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 154,
+   "forks": 21,
+   "open_issues": 0,
+   "language": "Go",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 4,
+   "description": "Valorant Cheat — Valorant External Cheat, ESP & Aimbot",
+   "topics": [
+    "valorant",
+    "valorant-aimbot",
+    "valorant-cheat",
+    "valorant-esp"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 308.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.09,
+   "score_explain": [
+    "V=0.38: хвост 144.0 зв/сут против штатных 308.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-26",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "url": "https://github.com/asgeirtj/system_prompts_leaks",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 73370,
+   "forks": 11999,
+   "open_issues": 27,
+   "language": "Python",
+   "license": "CC0-1.0",
+   "archived": false,
+   "size_kb": 27160,
+   "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-prompts",
+    "anthropic",
+    "chatbot",
+    "chatgpt"
+   ],
+   "signals": {
+    "age_days": 574.6,
+    "last_push_days_ago": 2,
+    "stars_in_window": 3,
+    "window_h": 2.4,
+    "stars_per_day_recent": 29.8,
+    "lifetime_stars_per_day": 127.68,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.07,
+   "score_explain": [
+    "V=0.13: хвост 29.8 зв/сут против штатных 127.7 (x0)",
+    "N=0.2: репо 575 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-29",
+   "repo": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 24382,
+   "forks": 9006,
+   "open_issues": 68,
+   "language": "Go",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 17972,
+   "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker"
+   ],
+   "signals": {
+    "age_days": 50.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.8,
+    "stars_per_day_recent": 26.1,
+    "lifetime_stars_per_day": 479.34,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.05,
+   "score_explain": [
+    "V=0.05: хвост 26.1 зв/сут против штатных 479.3 (x0)",
+    "N=0.6: репо 51 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-24",
+   "repo": "Quill400/windows-image-viewer",
+   "url": "https://github.com/Quill400/windows-image-viewer",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 1594,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6945,
+   "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+   "topics": [
+    "c-plus-plus",
+    "cross-platform",
+    "desktop-application",
+    "image-browser",
+    "image-editor",
+    "image-processing"
+   ],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 49.4,
+    "lifetime_stars_per_day": 1448.31,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.93,
+   "score_explain": [
+    "V=0.03: хвост 49.4 зв/сут против штатных 1448.3 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-18",
+   "repo": "multica-ai/multica",
+   "url": "https://github.com/multica-ai/multica",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 58272,
+   "forks": 7668,
+   "open_issues": 2176,
+   "language": "Go",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 263633,
+   "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+   "topics": [],
+   "signals": {
+    "age_days": 319.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.7,
+    "stars_per_day_recent": 102.7,
+    "lifetime_stars_per_day": 182.67,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.86,
+   "score_explain": [
+    "V=0.27: хвост 102.7 зв/сут против штатных 182.7 (x1)",
+    "N=0.2: репо 319 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-14",
+   "repo": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 82773,
+   "forks": 14584,
+   "open_issues": 3851,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1167106,
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code"
+   ],
+   "signals": {
+    "age_days": 292.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.5,
+    "stars_per_day_recent": 37.8,
+    "lifetime_stars_per_day": 282.73,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.85,
+   "score_explain": [
+    "V=0.08: хвост 37.8 зв/сут против штатных 282.7 (x0)",
+    "N=0.2: репо 293 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-12",
+   "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+   "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 1552,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 7016,
+   "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+   "topics": [
+    "c-plus-plus",
+    "clipboard",
+    "cross-platform",
+    "desktop",
+    "desktop-app",
+    "input-sharing"
+   ],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 1.5,
+    "stars_per_day_recent": 64.7,
+    "lifetime_stars_per_day": 1402.16,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.05: хвост 64.7 зв/сут против штатных 1402.2 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-22",
+   "repo": "dazacode/vilauncher",
+   "url": "https://github.com/dazacode/vilauncher",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 630,
+   "forks": 68,
+   "open_issues": 10,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 72365,
+   "description": "VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.",
+   "topics": [
+    "game-tools",
+    "gta",
+    "launcher",
+    "rockstar",
+    "rockstar-games",
+    "rockstargames"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.4,
+    "stars_per_day_recent": 49.9,
+    "lifetime_stars_per_day": 370.25,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.13: хвост 49.9 зв/сут против штатных 370.2 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-19",
+   "repo": "garinasset/leak-check",
+   "url": "https://github.com/garinasset/leak-check",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 6743,
+   "forks": 698,
+   "open_issues": 4,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 86,
+   "description": "厘查 API © 嘉林数据 ",
+   "topics": [],
+   "signals": {
+    "age_days": 246.3,
+    "last_push_days_ago": 235,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 78.1,
+    "lifetime_stars_per_day": 27.38,
+    "acceleration": 2.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.81: хвост 78.1 зв/сут против штатных 27.4 (x3)",
+    "N=0.2: репо 246 дн от роду",
+    "C=0.0: пуш 235 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-28",
+   "repo": "bilawalsidhu/gods-eye-view",
+   "url": "https://github.com/bilawalsidhu/gods-eye-view",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 67283,
+   "forks": 13347,
+   "open_issues": 446,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 282974,
+   "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+   "topics": [
+    "3d-globe",
+    "cesium",
+    "flight-tracking",
+    "geospatial",
+    "geospatial-intelligence",
+    "gis"
+   ],
+   "signals": {
+    "age_days": 158.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.6,
+    "stars_per_day_recent": 27.9,
+    "lifetime_stars_per_day": 423.78,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.81,
+   "score_explain": [
+    "V=0.04: хвост 27.9 зв/сут против штатных 423.8 (x0)",
+    "N=0.6: репо 159 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-11",
+   "repo": "ewabennett38892/doors-roblox-script",
+   "url": "https://github.com/ewabennett38892/doors-roblox-script",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 154,
+   "forks": 20,
+   "open_issues": 0,
+   "language": "Go",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 4,
+   "description": "Doors Roblox Script — Roblox Doors Script",
+   "topics": [
+    "doors",
+    "doors-roblox-script",
+    "doors-script",
+    "roblox-script"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 308.0,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.8,
+   "score_explain": [
+    "V=0.48: хвост 192.0 зв/сут против штатных 308.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-16",
+   "repo": "riveran0226/windows-explorer-blur-mica",
+   "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 1561,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10278,
+   "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+   "topics": [
+    "acrylic",
+    "blur",
+    "cpp",
+    "customization",
+    "dark-mode",
+    "desktop"
+   ],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 1405.59,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.10: хвост 144.0 зв/сут против штатных 1405.6 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-03",
+   "repo": "trustno1-coder/VIctory-NVIDIA",
+   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 6176,
+   "forks": 2078,
+   "open_issues": 924,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 2118,
+   "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+   "topics": [
+    "compatibility-layer",
+    "directx-12",
+    "dlss",
+    "frame-generation",
+    "nvidia",
+    "rust"
+   ],
+   "signals": {
+    "age_days": 2.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 2.4,
+    "stars_per_day_recent": 68.6,
+    "lifetime_stars_per_day": 2231.0,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.03: хвост 68.6 зв/сут против штатных 2231.0 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-21",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 143552,
+   "forks": 9192,
+   "open_issues": 10401,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3786397,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 256.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.1,
+    "stars_per_day_recent": 62.7,
+    "lifetime_stars_per_day": 559.43,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.06: хвост 62.7 зв/сут против штатных 559.4 (x0)",
+    "N=0.2: репо 257 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-07",
+   "repo": "quartzdev666/windows-pdf-editor",
+   "url": "https://github.com/quartzdev666/windows-pdf-editor",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 1590,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6447,
+   "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+   "topics": [
+    "desktop-application",
+    "document-editor",
+    "document-management",
+    "gtk",
+    "gtk3",
+    "linux"
+   ],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 5,
+    "window_h": 2.8,
+    "stars_per_day_recent": 43.6,
+    "lifetime_stars_per_day": 1419.76,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.03: хвост 43.6 зв/сут против штатных 1419.8 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-08",
+   "repo": "hollow-445/windows-keyboard-manager",
+   "url": "https://github.com/hollow-445/windows-keyboard-manager",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 1601,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Haskell",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5997,
+   "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+   "topics": [
+    "automation",
+    "configuration",
+    "cross-platform",
+    "customization",
+    "desktop",
+    "haskell"
+   ],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 5,
+    "window_h": 2.8,
+    "stars_per_day_recent": 43.2,
+    "lifetime_stars_per_day": 1435.95,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.03: хвост 43.2 зв/сут против штатных 1435.9 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-20",
+   "repo": "ake0012/reels-tracker",
+   "url": "https://github.com/ake0012/reels-tracker",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 212,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 243,
+   "description": "Reels Tracker: Elegant Insights for Your Reels Activity and Performance",
+   "topics": [
+    "automation-framework",
+    "automation-scripts",
+    "ban-tiktok-bot",
+    "bans-tiktok-tool",
+    "doomscrolling",
+    "reelsmart-motion-blur"
+   ],
+   "signals": {
+    "age_days": 1.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.1,
+    "stars_per_day_recent": 67.7,
+    "lifetime_stars_per_day": 119.98,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.67
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.37,
+   "lead_score": 0.66,
+   "score_explain": [
+    "V=0.45: хвост 67.7 зв/сут против штатных 120.0 (x1)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.37: self-star 0.0, кольца 0.67"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-30",
+   "repo": "zm0kiemedia/Neptune_VI",
+   "url": "https://github.com/zm0kiemedia/Neptune_VI",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 313,
+   "forks": 78,
+   "open_issues": 4,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 3893,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 3.5,
+    "last_push_days_ago": 2,
+    "stars_in_window": 3,
+    "window_h": 2.8,
+    "stars_per_day_recent": 25.6,
+    "lifetime_stars_per_day": 88.48,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.59,
+   "score_explain": [
+    "V=0.25: хвост 25.6 зв/сут против штатных 88.5 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-13",
+   "repo": "Reukix/Reloc",
+   "url": "https://github.com/Reukix/Reloc",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 2490,
+   "forks": 542,
+   "open_issues": 1,
+   "language": "Swift",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 2750,
+   "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+   "topics": [],
+   "signals": {
+    "age_days": 3.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.6,
+    "stars_per_day_recent": 60.9,
+    "lifetime_stars_per_day": 823.9,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.43,
+   "score_explain": [
+    "V=0.07: хвост 60.9 зв/сут против штатных 823.9 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261128-25",
+   "repo": "ZiZc3/VI-Patch",
+   "url": "https://github.com/ZiZc3/VI-Patch",
+   "first_seen_at": "2026-11-28T18:01:47Z",
+   "channel": "gh_archive_watch",
+   "stars": 616,
+   "forks": 20,
+   "open_issues": 34,
+   "language": "C",
+   "license": null,
+   "archived": false,
+   "size_kb": 275,
+   "description": "VI patches for PS5",
+   "topics": [],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.2,
+    "stars_per_day_recent": 32.2,
+    "lifetime_stars_per_day": 375.86,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.11,
+   "score_explain": [
+    "V=0.08: хвост 32.2 зв/сут против штатных 375.9 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-28T22:01:47Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
