@@ -1,402 +1,82 @@
 {
  "schema": "radar/leads.v1",
- "generated_at": "2026-11-29T15:47:40Z",
+ "generated_at": "2026-11-29T19:26:08Z",
  "window": {
   "hours": 4,
-  "from": "2026-11-29-11",
-  "to": "2026-11-29-14",
-  "watch_events": 1063,
-  "repos": 932,
-  "actors": 999,
-  "ring_accounts": 3,
-  "api_calls": 28,
+  "from": "2026-11-29-15",
+  "to": "2026-11-29-18",
+  "watch_events": 893,
+  "repos": 803,
+  "actors": 835,
+  "ring_accounts": 4,
+  "api_calls": 18,
   "authenticated": true
  },
  "leads": [
   {
-   "lead_id": "L-20261129-08",
-   "repo": "Zazel-pixel/injection-guard",
-   "url": "https://github.com/Zazel-pixel/injection-guard",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 194,
-   "forks": 1,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 159,
-   "description": "A small, dependency-free prompt-injection guard for coding-agent hooks (Claude Code, Codex), measured on public datasets and real sessions.",
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "llm-security",
-    "prompt-injection",
-    "security-tools"
-   ],
-   "signals": {
-    "age_days": 21.8,
-    "last_push_days_ago": 21,
-    "stars_in_window": 4,
-    "window_h": 0.2,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 8.89,
-    "acceleration": 21.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.96,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 3.82,
-   "score_explain": [
-    "V=3.12: хвост 192.0 зв/сут против штатных 8.9 (x22)",
-    "N=1.0: репо 22 дн от роду",
-    "C=0.5: пуш 21 дн назад",
-    "fit=0.96 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-15",
-   "repo": "nagisanzenin/nonhuman",
-   "url": "https://github.com/nagisanzenin/nonhuman",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 72,
-   "forks": 2,
-   "open_issues": 1,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 387,
-   "description": "Agent-first coding skill for any coding agent: -18% billed tokens on 16 held-out SWE-Bench Pro tasks (Claude Opus 5.5 list prices), same resolve rate, pre-registered.",
-   "topics": [],
-   "signals": {
-    "age_days": 5.4,
-    "last_push_days_ago": 1,
-    "stars_in_window": 3,
-    "window_h": 0.7,
-    "stars_per_day_recent": 107.5,
-    "lifetime_stars_per_day": 13.35,
-    "acceleration": 8.1,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.52,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 2.71,
-   "score_explain": [
-    "V=2.20: хвост 107.5 зв/сут против штатных 13.3 (x8)",
-    "N=1.0: репо 5 дн от роду",
-    "C=1.0: пуш 1 дн назад",
-    "fit=0.52 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-14",
-   "repo": "XiaoYouChR/Ghost-Downloader-3",
-   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 20941,
-   "forks": 1400,
-   "open_issues": 119,
-   "language": "Python",
-   "license": "GPL-3.0",
-   "archived": false,
-   "size_kb": 101859,
-   "description": "The only downloader you need. 下载器的集大成者。",
-   "topics": [
-    "async",
-    "asyncio",
-    "bittorent",
-    "bt",
-    "cross-platform",
-    "download-manager"
-   ],
-   "signals": {
-    "age_days": 1201.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 0.4,
-    "stars_per_day_recent": 144.0,
-    "lifetime_stars_per_day": 17.43,
-    "acceleration": 8.3,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.65,
-   "problem_statement": "PS-web",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.89,
-   "score_explain": [
-    "V=1.34: хвост 144.0 зв/сут против штатных 17.4 (x8)",
-    "N=0.2: репо 1201 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.65 -> PS-web",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-25",
-   "repo": "100yenadmin/hermes-plan-mode",
-   "url": "https://github.com/100yenadmin/hermes-plan-mode",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 338,
-   "forks": 2,
-   "open_issues": 13,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 8672,
-   "description": "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve.",
-   "topics": [
-    "ai-agent",
-    "ai-agents",
-    "hermes",
-    "hermes-agent",
-    "hermes-plugin",
-    "plan-mode"
-   ],
-   "signals": {
-    "age_days": 67.2,
-    "last_push_days_ago": 1,
-    "stars_in_window": 3,
-    "window_h": 2.6,
-    "stars_per_day_recent": 27.4,
-    "lifetime_stars_per_day": 5.03,
-    "acceleration": 5.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.52,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.66,
-   "score_explain": [
-    "V=1.12: хвост 27.4 зв/сут против штатных 5.0 (x5)",
-    "N=0.6: репо 67 дн от роду",
-    "C=1.0: пуш 1 дн назад",
-    "fit=0.52 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-07",
-   "repo": "dwmkerr/hacker-laws",
-   "url": "https://github.com/dwmkerr/hacker-laws",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 27577,
-   "forks": 1574,
-   "open_issues": 157,
-   "language": "HTML",
-   "license": "CC-BY-SA-4.0",
-   "archived": false,
-   "size_kb": 3208,
-   "description": "🧠 Laws, Theories, Principles and Patterns for developers and technologists.",
-   "topics": [
-    "coding",
-    "computerscience",
-    "laws",
-    "principles"
-   ],
-   "signals": {
-    "age_days": 3230.5,
-    "last_push_days_ago": 4,
-    "stars_in_window": 5,
-    "window_h": 2.9,
-    "stars_per_day_recent": 41.3,
-    "lifetime_stars_per_day": 8.54,
-    "acceleration": 4.8,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-infra",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.52,
-   "score_explain": [
-    "V=1.06: хвост 41.3 зв/сут против штатных 8.5 (x5)",
-    "N=0.2: репо 3231 дн от роду",
-    "C=1.0: пуш 4 дн назад",
-    "fit=0.48 -> PS-infra",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-17",
-   "repo": "gelenmedya/rustyfiles",
-   "url": "https://github.com/gelenmedya/rustyfiles",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 1421,
-   "forks": 67,
-   "open_issues": 161,
-   "language": "Rust",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 142959,
-   "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-   "topics": [
-    "archive-manager",
-    "desktop-app",
-    "dual-pane",
-    "explorer-alternative",
-    "file-browser",
-    "file-explorer"
-   ],
-   "signals": {
-    "age_days": 21.8,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 0.9,
-    "stars_per_day_recent": 84.4,
-    "lifetime_stars_per_day": 65.11,
-    "acceleration": 1.3,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-web",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.45,
-   "score_explain": [
-    "V=0.83: хвост 84.4 зв/сут против штатных 65.1 (x1)",
-    "N=1.0: репо 22 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.48 -> PS-web",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-01",
-   "repo": "google-gemini/demolab",
-   "url": "https://github.com/google-gemini/demolab",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 2759,
-   "forks": 147,
-   "open_issues": 1,
-   "language": null,
-   "license": "Apache-2.0",
-   "archived": false,
-   "size_kb": 23,
-   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-   "topics": [],
-   "signals": {
-    "age_days": 40.2,
-    "last_push_days_ago": 2,
-    "stars_in_window": 7,
-    "window_h": 3.8,
-    "stars_per_day_recent": 44.5,
-    "lifetime_stars_per_day": 68.57,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.52,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.23,
-   "score_explain": [
-    "V=0.50: хвост 44.5 зв/сут против штатных 68.6 (x1)",
-    "N=1.0: репо 40 дн от роду",
-    "C=1.0: пуш 2 дн назад",
-    "fit=0.52 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
    "lead_id": "L-20261129-09",
+   "repo": "Luna44493/dwarf-fortress-tools",
+   "url": "https://github.com/Luna44493/dwarf-fortress-tools",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 44,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10055,
+   "description": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.",
+   "topics": [
+    "automation",
+    "developer-tools",
+    "dfhack",
+    "dwarf-fortress",
+    "game-development",
+    "game-mods"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 90.4,
+    "lifetime_stars_per_day": 88.0,
+    "acceleration": 1.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.43,
+   "score_explain": [
+    "V=0.71: хвост 90.4 зв/сут против штатных 88.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-04",
    "repo": "BaaRai/ARTEX",
    "url": "https://github.com/BaaRai/ARTEX",
-   "first_seen_at": "2026-11-29T15:47:40Z",
+   "first_seen_at": "2026-11-29T19:26:08Z",
    "channel": "gh_archive_watch",
-   "stars": 25359,
-   "forks": 9284,
+   "stars": 25547,
+   "forks": 9343,
    "open_issues": 59,
    "language": "Go",
    "license": "AGPL-3.0",
@@ -412,12 +92,12 @@
     "docker"
    ],
    "signals": {
-    "age_days": 51.8,
+    "age_days": 51.9,
     "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 1.0,
-    "stars_per_day_recent": 95.2,
-    "lifetime_stars_per_day": 489.81,
+    "stars_in_window": 5,
+    "window_h": 1.3,
+    "stars_per_day_recent": 95.8,
+    "lifetime_stars_per_day": 492.0,
     "acceleration": 0.2,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -425,9 +105,9 @@
    "fit_internal": 0.96,
    "problem_statement": "PS-infer",
    "manipulation_risk": 0.0,
-   "lead_score": 1.16,
+   "lead_score": 1.17,
    "score_explain": [
-    "V=0.18: хвост 95.2 зв/сут против штатных 489.8 (x0)",
+    "V=0.18: хвост 95.8 зв/сут против штатных 492.0 (x0)",
     "N=0.6: репо 52 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.96 -> PS-infer",
@@ -436,283 +116,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-22",
-   "repo": "jingyaogong/minimind",
-   "url": "https://github.com/jingyaogong/minimind",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 72858,
-   "forks": 9602,
-   "open_issues": 73,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "archived": false,
-   "size_kb": 39574,
-   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-   "topics": [
-    "artificial-intelligence",
-    "large-language-model"
-   ],
-   "signals": {
-    "age_days": 855.5,
-    "last_push_days_ago": 3,
-    "stars_in_window": 3,
-    "window_h": 1.9,
-    "stars_per_day_recent": 36.9,
-    "lifetime_stars_per_day": 85.17,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.89,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.07,
-   "score_explain": [
-    "V=0.22: хвост 36.9 зв/сут против штатных 85.2 (x0)",
-    "N=0.2: репо 855 дн от роду",
-    "C=1.0: пуш 3 дн назад",
-    "fit=0.89 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-21",
-   "repo": "pierridotite/mobile-agent-testers",
-   "url": "https://github.com/pierridotite/mobile-agent-testers",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 2787,
-   "forks": 292,
-   "open_issues": 7,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 56111,
-   "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-   "topics": [
-    "accessibility-testing",
-    "ai-agents",
-    "ai-testing",
-    "android",
-    "android-emulator",
-    "claude"
-   ],
-   "signals": {
-    "age_days": 12.9,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 1.9,
-    "stars_per_day_recent": 37.6,
-    "lifetime_stars_per_day": 216.75,
-    "acceleration": 0.2,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.06,
-   "score_explain": [
-    "V=0.16: хвост 37.6 зв/сут против штатных 216.7 (x0)",
-    "N=1.0: репо 13 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-12",
-   "repo": "kingcharleslzy-ai/dsh-purge",
-   "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 13709,
-   "forks": 4998,
-   "open_issues": 44,
-   "language": "JavaScript",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 8232,
-   "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-   "topics": [
-    "agent-tools",
-    "backup",
-    "deepseek",
-    "deepseek-harness",
-    "dsh",
-    "dsh-plugin"
-   ],
-   "signals": {
-    "age_days": 44.3,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 3.0,
-    "stars_per_day_recent": 32.0,
-    "lifetime_stars_per_day": 309.21,
-    "acceleration": 0.1,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.01,
-   "score_explain": [
-    "V=0.10: хвост 32.0 зв/сут против штатных 309.2 (x0)",
-    "N=1.0: репо 44 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-19",
-   "repo": "vercel-labs/agent-desktop",
-   "url": "https://github.com/vercel-labs/agent-desktop",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 27340,
-   "forks": 2048,
-   "open_issues": 234,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "archived": false,
-   "size_kb": 75818,
-   "description": "Computer use CLI for AI agents",
-   "topics": [
-    "accessibility",
-    "accessibility-api",
-    "ai-agents",
-    "automation",
-    "cli",
-    "computer-use"
-   ],
-   "signals": {
-    "age_days": 282.9,
-    "last_push_days_ago": 1,
-    "stars_in_window": 3,
-    "window_h": 1.8,
-    "stars_per_day_recent": 40.4,
-    "lifetime_stars_per_day": 96.64,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.97,
-   "score_explain": [
-    "V=0.21: хвост 40.4 зв/сут против штатных 96.6 (x0)",
-    "N=0.2: репо 283 дн от роду",
-    "C=1.0: пуш 1 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-23",
-   "repo": "erkamyaman/rust-anything",
-   "url": "https://github.com/erkamyaman/rust-anything",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 11425,
-   "forks": 949,
-   "open_issues": 43,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "archived": false,
-   "size_kb": 25788,
-   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "cli",
-    "code-migration",
-    "codex",
-    "ffi"
-   ],
-   "signals": {
-    "age_days": 13.2,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 2.1,
-    "stars_per_day_recent": 34.5,
-    "lifetime_stars_per_day": 868.77,
-    "acceleration": 0.0,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.96,
-   "score_explain": [
-    "V=0.04: хвост 34.5 зв/сут против штатных 868.8 (x0)",
-    "N=1.0: репо 13 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
+    "sla_deadline": "2026-11-29T23:26:08Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -723,12 +127,453 @@
   },
   {
    "lead_id": "L-20261129-05",
+   "repo": "clipy-recorder/clipy",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 1103,
+   "forks": 3642,
+   "open_issues": 442,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 4342,
+   "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+   "topics": [
+    "agent-readable",
+    "ai-agents",
+    "arec",
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "signals": {
+    "age_days": 7.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.3,
+    "stars_per_day_recent": 72.7,
+    "lifetime_stars_per_day": 154.55,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.39: хвост 72.7 зв/сут против штатных 154.5 (x0)",
+    "N=1.0: репо 7 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-17",
+   "repo": "rust504/pc-game-save-backup-manager",
+   "url": "https://github.com/rust504/pc-game-save-backup-manager",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 46,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 8712,
+   "description": "Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, and Steam Deck.",
+   "topics": [
+    "automation",
+    "backup",
+    "cli",
+    "cross-platform",
+    "game-backup",
+    "games"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.0,
+    "stars_per_day_recent": 23.9,
+    "lifetime_stars_per_day": 92.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.23: хвост 23.9 зв/сут против штатных 92.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-10",
+   "repo": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 154923,
+   "forks": 14915,
+   "open_issues": 1766,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 39365,
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "topics": [
+    "ai-agents",
+    "antigravity",
+    "ast",
+    "claude-code",
+    "code-analysis",
+    "code-search"
+   ],
+   "signals": {
+    "age_days": 240.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 84.7,
+    "lifetime_stars_per_day": 645.11,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.04,
+   "score_explain": [
+    "V=0.07: хвост 84.7 зв/сут против штатных 645.1 (x0)",
+    "N=0.2: репо 240 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-12",
+   "repo": "elkar5334/thunderstore-mod-manager",
+   "url": "https://github.com/elkar5334/thunderstore-mod-manager",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 47,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 48355,
+   "description": "Free Windows game mod manager for Thunderstore mods, mod profiles, one-click installs, updates, and game customization.",
+   "topics": [
+    "content-warning",
+    "core-keeper",
+    "dyson-sphere-program",
+    "for-the-king",
+    "gtfo",
+    "h3vr"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.1,
+    "stars_per_day_recent": 34.3,
+    "lifetime_stars_per_day": 94.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.99,
+   "score_explain": [
+    "V=0.31: хвост 34.3 зв/сут против штатных 94.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-16",
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 92580,
+   "forks": 8652,
+   "open_issues": 331,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 561586,
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "ai-video-editor",
+    "animation"
+   ],
+   "signals": {
+    "age_days": 264.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.5,
+    "stars_per_day_recent": 29.1,
+    "lifetime_stars_per_day": 349.71,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.99,
+   "score_explain": [
+    "V=0.05: хвост 29.1 зв/сут против штатных 349.7 (x0)",
+    "N=0.2: репо 265 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-11",
+   "repo": "Nova0684/ffxiv-windows-launcher",
+   "url": "https://github.com/Nova0684/ffxiv-windows-launcher",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 51,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C#",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 8913,
+   "description": "Free open-source FFXIV launcher for Windows with faster login, auto-login, Discord integration and game enhancements.",
+   "topics": [
+    "automation",
+    "desktop",
+    "discord",
+    "dotnet",
+    "ff14",
+    "ffxiv"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 41.0,
+    "lifetime_stars_per_day": 102.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.98,
+   "score_explain": [
+    "V=0.34: хвост 41.0 зв/сут против штатных 102.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-14",
+   "repo": "paperclipai/paperclip",
+   "url": "https://github.com/paperclipai/paperclip",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 118172,
+   "forks": 19675,
+   "open_issues": 6880,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 584355,
+   "description": "The open-source app everyone uses to manage agents at work",
+   "topics": [
+    "acpx",
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "ai-engineering"
+   ],
+   "signals": {
+    "age_days": 272.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.4,
+    "stars_per_day_recent": 30.5,
+    "lifetime_stars_per_day": 434.16,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.98,
+   "score_explain": [
+    "V=0.04: хвост 30.5 зв/сут против штатных 434.2 (x0)",
+    "N=0.2: репо 272 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-07",
+   "repo": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 80008,
+   "forks": 5439,
+   "open_issues": 145,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 143,
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "topics": [],
+   "signals": {
+    "age_days": 164.2,
+    "last_push_days_ago": 75,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 487.2,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.87,
+   "score_explain": [
+    "V=0.16: хвост 144.0 зв/сут против штатных 487.2 (x0)",
+    "N=0.6: репо 164 дн от роду",
+    "C=0.0: пуш 75 дн назад",
+    "fit=0.7 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-18",
    "repo": "elementalsouls/Claude-BugHunter",
    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "first_seen_at": "2026-11-29T15:47:40Z",
+   "first_seen_at": "2026-11-29T19:26:08Z",
    "channel": "gh_archive_watch",
-   "stars": 28090,
-   "forks": 2921,
+   "stars": 28330,
+   "forks": 2934,
    "open_issues": 24,
    "language": "Python",
    "license": "MIT",
@@ -744,22 +589,22 @@
     "bugcrowd"
    ],
    "signals": {
-    "age_days": 208.2,
+    "age_days": 208.3,
     "last_push_days_ago": 0,
-    "stars_in_window": 6,
-    "window_h": 2.9,
-    "stars_per_day_recent": 49.4,
-    "lifetime_stars_per_day": 134.93,
-    "acceleration": 0.4,
+    "stars_in_window": 3,
+    "window_h": 3.0,
+    "stars_per_day_recent": 23.8,
+    "lifetime_stars_per_day": 135.98,
+    "acceleration": 0.2,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
    "fit_internal": 0.76,
    "problem_statement": "PS-dev",
    "manipulation_risk": 0.0,
-   "lead_score": 0.94,
+   "lead_score": 0.86,
    "score_explain": [
-    "V=0.19: хвост 49.4 зв/сут против штатных 134.9 (x0)",
+    "V=0.10: хвост 23.8 зв/сут против штатных 136.0 (x0)",
     "N=0.2: репо 208 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.76 -> PS-dev",
@@ -768,444 +613,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-04",
-   "repo": "firecrawl/firecrawl",
-   "url": "https://github.com/firecrawl/firecrawl",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 212706,
-   "forks": 11291,
-   "open_issues": 847,
-   "language": "TypeScript",
-   "license": "AGPL-3.0",
-   "archived": false,
-   "size_kb": 196619,
-   "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "ai-crawler",
-    "ai-scraping",
-    "ai-search",
-    "crawler"
-   ],
-   "signals": {
-    "age_days": 957.8,
-    "last_push_days_ago": 1,
-    "stars_in_window": 6,
-    "window_h": 2.9,
-    "stars_per_day_recent": 50.3,
-    "lifetime_stars_per_day": 222.08,
-    "acceleration": 0.2,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.89,
-   "score_explain": [
-    "V=0.12: хвост 50.3 зв/сут против штатных 222.1 (x0)",
-    "N=0.2: репо 958 дн от роду",
-    "C=1.0: пуш 1 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-10",
-   "repo": "CloakHQ/CloakBrowser",
-   "url": "https://github.com/CloakHQ/CloakBrowser",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 33565,
-   "forks": 2803,
-   "open_issues": 176,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 7958,
-   "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
-   "topics": [
-    "ai-agents",
-    "anti-detect",
-    "antidetect-browser",
-    "bot-detection",
-    "browser-automation",
-    "captcha-bypass"
-   ],
-   "signals": {
-    "age_days": 280.3,
-    "last_push_days_ago": 3,
-    "stars_in_window": 4,
-    "window_h": 1.8,
-    "stars_per_day_recent": 52.2,
-    "lifetime_stars_per_day": 119.74,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.61,
-   "problem_statement": "PS-dev",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.88,
-   "score_explain": [
-    "V=0.22: хвост 52.2 зв/сут против штатных 119.7 (x0)",
-    "N=0.2: репо 280 дн от роду",
-    "C=1.0: пуш 3 дн назад",
-    "fit=0.61 -> PS-dev",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-16",
-   "repo": "Ebony-Vinyl/dsh-our-free-model",
-   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 90501,
-   "forks": 2569,
-   "open_issues": 119,
-   "language": "JavaScript",
-   "license": "NOASSERTION",
-   "archived": false,
-   "size_kb": 332895,
-   "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-   "topics": [
-    "ai-agents",
-    "deepseek",
-    "deepseek-harness",
-    "developer-tools",
-    "dsh",
-    "dsh-plugin"
-   ],
-   "signals": {
-    "age_days": 66.0,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 0.8,
-    "stars_per_day_recent": 89.3,
-    "lifetime_stars_per_day": 1371.66,
-    "acceleration": 0.1,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.76,
-   "problem_statement": "PS-dev",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.86,
-   "score_explain": [
-    "V=0.04: хвост 89.3 зв/сут против штатных 1371.7 (x0)",
-    "N=0.6: репо 66 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.76 -> PS-dev",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-18",
-   "repo": "ripienaar/free-for-dev",
-   "url": "https://github.com/ripienaar/free-for-dev",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 144400,
-   "forks": 15613,
-   "open_issues": 11,
-   "language": "HTML",
-   "license": null,
-   "archived": false,
-   "size_kb": 11626,
-   "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-   "topics": [
-    "awesome-list",
-    "free-for-developers"
-   ],
-   "signals": {
-    "age_days": 4273.8,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 1.1,
-    "stars_per_day_recent": 67.8,
-    "lifetime_stars_per_day": 33.79,
-    "acceleration": 2.0,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-infra",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.86,
-   "score_explain": [
-    "V=0.66: хвост 67.8 зв/сут против штатных 33.8 (x2)",
-    "N=0.2: репо 4274 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.48 -> PS-infra",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "MISSING->auto-reject",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-11",
-   "repo": "morluto/rea",
-   "url": "https://github.com/morluto/rea",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 482962,
-   "forks": 117193,
-   "open_issues": 1124,
-   "language": "TypeScript",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 237976,
-   "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "android",
-    "claude-code",
-    "cli",
-    "cpp"
-   ],
-   "signals": {
-    "age_days": 229.6,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 2.6,
-    "stars_per_day_recent": 36.9,
-    "lifetime_stars_per_day": 2103.29,
-    "acceleration": 0.0,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.77,
-   "score_explain": [
-    "V=0.01: хвост 36.9 зв/сут против штатных 2103.3 (x0)",
-    "N=0.2: репо 230 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-02",
-   "repo": "stablyai/orca",
-   "url": "https://github.com/stablyai/orca",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 144719,
-   "forks": 9283,
-   "open_issues": 10602,
-   "language": "TypeScript",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 3874303,
-   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "topics": [
-    "agent-ide",
-    "ai-agents",
-    "automation",
-    "bot",
-    "claude-code",
-    "codex"
-   ],
-   "signals": {
-    "age_days": 257.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 6,
-    "window_h": 1.6,
-    "stars_per_day_recent": 87.5,
-    "lifetime_stars_per_day": 561.99,
-    "acceleration": 0.2,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.61,
-   "problem_statement": "PS-dev",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.76,
-   "score_explain": [
-    "V=0.09: хвост 87.5 зв/сут против штатных 562.0 (x0)",
-    "N=0.2: репо 258 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.61 -> PS-dev",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-24",
-   "repo": "cloudflare/security-audit-skill",
-   "url": "https://github.com/cloudflare/security-audit-skill",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 79918,
-   "forks": 5434,
-   "open_issues": 145,
-   "language": "JavaScript",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 143,
-   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "topics": [],
-   "signals": {
-    "age_days": 164.1,
-    "last_push_days_ago": 75,
-    "stars_in_window": 3,
-    "window_h": 2.4,
-    "stars_per_day_recent": 29.5,
-    "lifetime_stars_per_day": 487.1,
-    "acceleration": 0.1,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-sec",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.76,
-   "score_explain": [
-    "V=0.04: хвост 29.5 зв/сут против штатных 487.1 (x0)",
-    "N=0.6: репо 164 дн от роду",
-    "C=0.0: пуш 75 дн назад",
-    "fit=0.7 -> PS-sec",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-27",
-   "repo": "cathrynlavery/diagram-design",
-   "url": "https://github.com/cathrynlavery/diagram-design",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 75295,
-   "forks": 5159,
-   "open_issues": 38,
-   "language": "HTML",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 40629,
-   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "codex",
-    "data-visualization",
-    "diagrams",
-    "drawio"
-   ],
-   "signals": {
-    "age_days": 226.9,
-    "last_push_days_ago": 2,
-    "stars_in_window": 3,
-    "window_h": 3.4,
-    "stars_per_day_recent": 21.0,
-    "lifetime_stars_per_day": 331.83,
-    "acceleration": 0.1,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.76,
-   "score_explain": [
-    "V=0.04: хвост 21.0 зв/сут против штатных 331.8 (x0)",
-    "N=0.2: репо 227 дн от роду",
-    "C=1.0: пуш 2 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
+    "sla_deadline": "2026-11-29T23:26:08Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1216,17 +624,73 @@
   },
   {
    "lead_id": "L-20261129-03",
+   "repo": "CloakHQ/CloakBrowser",
+   "url": "https://github.com/CloakHQ/CloakBrowser",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 33911,
+   "forks": 2847,
+   "open_issues": 176,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 8035,
+   "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+   "topics": [
+    "ai-agents",
+    "anti-detect",
+    "antidetect-browser",
+    "bot-detection",
+    "browser-automation",
+    "captcha-bypass"
+   ],
+   "signals": {
+    "age_days": 280.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 3.8,
+    "stars_per_day_recent": 37.5,
+    "lifetime_stars_per_day": 120.91,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.16: хвост 37.5 зв/сут против штатных 120.9 (x0)",
+    "N=0.2: репо 280 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-02",
    "repo": "trustno1-coder/VIctory-NVIDIA",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "first_seen_at": "2026-11-29T15:47:40Z",
+   "first_seen_at": "2026-11-29T19:26:08Z",
    "channel": "gh_archive_watch",
-   "stars": 8460,
-   "forks": 2691,
-   "open_issues": 1293,
+   "stars": 8908,
+   "forks": 2793,
+   "open_issues": 1516,
    "language": "Rust",
    "license": "GPL-3.0",
    "archived": false,
-   "size_kb": 17535,
+   "size_kb": 16620,
    "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
    "topics": [
     "compatibility-layer",
@@ -1237,12 +701,12 @@
     "rust"
    ],
    "signals": {
-    "age_days": 3.7,
+    "age_days": 3.8,
     "last_push_days_ago": 0,
-    "stars_in_window": 6,
-    "window_h": 2.8,
-    "stars_per_day_recent": 51.6,
-    "lifetime_stars_per_day": 2301.96,
+    "stars_in_window": 8,
+    "window_h": 3.6,
+    "stars_per_day_recent": 53.1,
+    "lifetime_stars_per_day": 2327.77,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -1250,9 +714,9 @@
    "fit_internal": 0.48,
    "problem_statement": "PS-web",
    "manipulation_risk": 0.0,
-   "lead_score": 0.74,
+   "lead_score": 0.75,
    "score_explain": [
-    "V=0.02: хвост 51.6 зв/сут против штатных 2302.0 (x0)",
+    "V=0.02: хвост 53.1 зв/сут против штатных 2327.8 (x0)",
     "N=1.0: репо 4 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.48 -> PS-web",
@@ -1261,7 +725,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
+    "sla_deadline": "2026-11-29T23:26:08Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1271,52 +735,53 @@
    }
   },
   {
-   "lead_id": "L-20261129-28",
-   "repo": "havenicec/google-qr-sms-helper",
-   "url": "https://github.com/havenicec/google-qr-sms-helper",
-   "first_seen_at": "2026-11-29T15:47:40Z",
+   "lead_id": "L-20261129-01",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-11-29T19:26:08Z",
    "channel": "gh_archive_watch",
-   "stars": 7796,
-   "forks": 1193,
-   "open_issues": 68,
-   "language": "JavaScript",
+   "stars": 144908,
+   "forks": 9298,
+   "open_issues": 10628,
+   "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "size_kb": 99,
-   "description": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
+   "size_kb": 3877866,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "topics": [
-    "browser-automation",
-    "chrome-extension",
-    "google-auth",
-    "manifest-v3",
-    "sms-verification"
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
    ],
    "signals": {
-    "age_days": 34.2,
-    "last_push_days_ago": 32,
-    "stars_in_window": 3,
-    "window_h": 3.8,
-    "stars_per_day_recent": 19.1,
-    "lifetime_stars_per_day": 227.88,
+    "age_days": 257.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 3.2,
+    "stars_per_day_recent": 60.2,
+    "lifetime_stars_per_day": 562.39,
     "acceleration": 0.1,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
-   "fit_internal": 0.5,
-   "problem_statement": "PS-sec",
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
    "manipulation_risk": 0.0,
-   "lead_score": 0.71,
+   "lead_score": 0.74,
    "score_explain": [
-    "V=0.08: хвост 19.1 зв/сут против штатных 227.9 (x0)",
-    "N=1.0: репо 34 дн от роду",
-    "C=0.0: пуш 32 дн назад",
-    "fit=0.5 -> PS-sec",
+    "V=0.06: хвост 60.2 зв/сут против штатных 562.4 (x0)",
+    "N=0.2: репо 258 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
     "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
+    "sla_deadline": "2026-11-29T23:26:08Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1326,158 +791,100 @@
    }
   },
   {
-   "lead_id": "L-20261129-20",
-   "repo": "hugohe3/ppt-master",
-   "url": "https://github.com/hugohe3/ppt-master",
-   "first_seen_at": "2026-11-29T15:47:40Z",
+   "lead_id": "L-20261129-08",
+   "repo": "deepseek-ai/deepseek-harness",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "first_seen_at": "2026-11-29T19:26:08Z",
    "channel": "gh_archive_watch",
-   "stars": 81156,
-   "forks": 6315,
-   "open_issues": 1,
+   "stars": 288737,
+   "forks": 36100,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 450653,
+   "description": "DeepSeek Harness: Everything is a Plugin.",
+   "topics": [
+    "ai-agents",
+    "cordis",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "signals": {
+    "age_days": 108.3,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 2665.78,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.72,
+   "score_explain": [
+    "V=0.03: хвост 144.0 зв/сут против штатных 2665.8 (x0)",
+    "N=0.6: репо 108 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-15",
+   "repo": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 68068,
+   "forks": 6313,
+   "open_issues": 342,
    "language": "Python",
-   "license": "MIT",
+   "license": "Apache-2.0",
    "archived": false,
-   "size_kb": 141537,
-   "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-   "topics": [
-    "ai-agent",
-    "aippt",
-    "office",
-    "powerpoint",
-    "powerpoint-generation",
-    "ppt"
-   ],
-   "signals": {
-    "age_days": 354.4,
-    "last_push_days_ago": 1,
-    "stars_in_window": 3,
-    "window_h": 1.9,
-    "stars_per_day_recent": 37.9,
-    "lifetime_stars_per_day": 229.01,
-    "acceleration": 0.2,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.52,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.68,
-   "score_explain": [
-    "V=0.09: хвост 37.9 зв/сут против штатных 229.0 (x0)",
-    "N=0.2: репо 354 дн от роду",
-    "C=1.0: пуш 1 дн назад",
-    "fit=0.52 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-26",
-   "repo": "obra/superpowers",
-   "url": "https://github.com/obra/superpowers",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 329614,
-   "forks": 29362,
-   "open_issues": 377,
-   "language": "Shell",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 8374,
-   "description": "An agentic skills framework & software development methodology that works.",
-   "topics": [
-    "ai",
-    "brainstorming",
-    "coding",
-    "obra",
-    "sdlc",
-    "skills"
-   ],
-   "signals": {
-    "age_days": 415.8,
-    "last_push_days_ago": 1,
-    "stars_in_window": 3,
-    "window_h": 3.2,
-    "stars_per_day_recent": 22.2,
-    "lifetime_stars_per_day": 792.66,
-    "acceleration": 0.0,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.52,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.61,
-   "score_explain": [
-    "V=0.02: хвост 22.2 зв/сут против штатных 792.7 (x0)",
-    "N=0.2: репо 416 дн от роду",
-    "C=1.0: пуш 1 дн назад",
-    "fit=0.52 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261129-13",
-   "repo": "Eynnzerr/TelemetryCleaner",
-   "url": "https://github.com/Eynnzerr/TelemetryCleaner",
-   "first_seen_at": "2026-11-29T15:47:40Z",
-   "channel": "gh_archive_watch",
-   "stars": 4091,
-   "forks": 253,
-   "open_issues": 5,
-   "language": "Kotlin",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 1329,
-   "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+   "size_kb": 42161,
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
    "topics": [],
    "signals": {
-    "age_days": 18.4,
-    "last_push_days_ago": 2,
-    "stars_in_window": 4,
-    "window_h": 3.2,
-    "stars_per_day_recent": 29.9,
-    "lifetime_stars_per_day": 222.45,
+    "age_days": 266.2,
+    "last_push_days_ago": 9,
+    "stars_in_window": 3,
+    "window_h": 2.4,
+    "stars_per_day_recent": 30.3,
+    "lifetime_stars_per_day": 255.67,
     "acceleration": 0.1,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
    "manipulation_risk": 0.0,
-   "lead_score": 0.48,
+   "lead_score": 0.63,
    "score_explain": [
-    "V=0.13: хвост 29.9 зв/сут против штатных 222.5 (x0)",
-    "N=1.0: репо 18 дн от роду",
-    "C=1.0: пуш 2 дн назад",
-    "fit=0.0 -> PS-unknown",
+    "V=0.07: хвост 30.3 зв/сут против штатных 255.7 (x0)",
+    "N=0.2: репо 266 дн от роду",
+    "C=0.5: пуш 9 дн назад",
+    "fit=0.52 -> PS-infer",
     "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
+    "sla_deadline": "2026-11-29T23:26:08Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1488,49 +895,96 @@
   },
   {
    "lead_id": "L-20261129-06",
-   "repo": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills",
-   "first_seen_at": "2026-11-29T15:47:40Z",
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "first_seen_at": "2026-11-29T19:26:08Z",
    "channel": "gh_archive_watch",
-   "stars": 202186,
-   "forks": 23653,
-   "open_issues": 1596,
-   "language": "Python",
-   "license": null,
+   "stars": 335430,
+   "forks": 28242,
+   "open_issues": 261,
+   "language": "Shell",
+   "license": "MIT",
    "archived": false,
-   "size_kb": 5542,
-   "description": "Public repository for Agent Skills",
-   "topics": [
-    "agent-skills"
-   ],
+   "size_kb": 2451,
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "topics": [],
    "signals": {
-    "age_days": 433.0,
-    "last_push_days_ago": 13,
-    "stars_in_window": 5,
-    "window_h": 2.9,
-    "stars_per_day_recent": 41.6,
-    "lifetime_stars_per_day": 466.95,
-    "acceleration": 0.1,
+    "age_days": 299.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.7,
+    "stars_per_day_recent": 55.7,
+    "lifetime_stars_per_day": 1120.56,
+    "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
    "fit_internal": 0.52,
    "problem_statement": "PS-infer",
    "manipulation_risk": 0.0,
-   "lead_score": 0.31,
+   "lead_score": 0.62,
    "score_explain": [
-    "V=0.05: хвост 41.6 зв/сут против штатных 466.9 (x0)",
-    "N=0.2: репо 433 дн от роду",
-    "C=0.5: пуш 13 дн назад",
+    "V=0.03: хвост 55.7 зв/сут против штатных 1120.6 (x0)",
+    "N=0.2: репо 299 дн от роду",
+    "C=1.0: пуш 0 дн назад",
     "fit=0.52 -> PS-infer",
     "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-29T19:47:40Z",
+    "sla_deadline": "2026-11-29T23:26:08Z",
     "checks": {
-     "license": "MISSING->auto-reject",
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261129-13",
+   "repo": "Reukix/Reloc",
+   "url": "https://github.com/Reukix/Reloc",
+   "first_seen_at": "2026-11-29T19:26:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 3188,
+   "forks": 676,
+   "open_issues": 2,
+   "language": "Swift",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 3026,
+   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "topics": [],
+   "signals": {
+    "age_days": 4.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.3,
+    "stars_per_day_recent": 30.8,
+    "lifetime_stars_per_day": 781.22,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.4,
+   "score_explain": [
+    "V=0.04: хвост 30.8 зв/сут против штатных 781.2 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-29T23:26:08Z",
+    "checks": {
+     "license": "ok",
      "scorecard": "not_run",
      "readme_claims_reproduced": "not_run",
      "sandbox_run": "not_run"
