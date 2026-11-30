@@ -1,1795 +1,66 @@
 {
  "schema": "radar/leads.v1",
- "generated_at": "2026-11-30T03:59:42Z",
+ "generated_at": "2026-11-30T11:54:51Z",
  "window": {
   "hours": 4,
-  "from": "2026-11-29-23",
-  "to": "2026-11-30-2",
-  "watch_events": 1534,
-  "repos": 1030,
-  "actors": 1282,
-  "ring_accounts": 16,
+  "from": "2026-11-30-7",
+  "to": "2026-11-30-10",
+  "watch_events": 1176,
+  "repos": 911,
+  "actors": 1079,
+  "ring_accounts": 4,
   "api_calls": 40,
   "authenticated": true
  },
  "leads": [
   {
-   "lead_id": "L-20261130-02",
-   "repo": "gateway5508/wan-2-1-video-ai-webui-x64",
-   "url": "https://github.com/gateway5508/wan-2-1-video-ai-webui-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
+   "lead_id": "L-20261130-10",
+   "repo": "nihui/h3-ncnn-vulkan",
+   "url": "https://github.com/nihui/h3-ncnn-vulkan",
+   "first_seen_at": "2026-11-30T11:54:51Z",
    "channel": "gh_archive_watch",
-   "stars": 275,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Wan 2.1 Video AI — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.4.1).",
-   "topics": [
-    "wan",
-    "wan-2",
-    "wan-2-1",
-    "wan-2-1-video-ai",
-    "wan-2-1-video-ai-installer",
-    "wan-2-1-video-ai-portable"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 7,
-    "window_h": 0.0,
-    "stars_per_day_recent": 336.0,
-    "lifetime_stars_per_day": 550.0,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.32,
-   "score_explain": [
-    "V=0.48: хвост 336.0 зв/сут против штатных 550.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-07",
-   "repo": "rye1775/subnautica-2-cheats",
-   "url": "https://github.com/rye1775/subnautica-2-cheats",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 229,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 19,
-   "description": "Subnautica 2 — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v3.7.4).",
-   "topics": [
-    "subnautica",
-    "subnautica-2",
-    "subnautica-2-cheat",
-    "subnautica-2-cheats",
-    "subnautica-2-mod-menu",
-    "subnautica-2-mods"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 6,
-    "window_h": 0.0,
-    "stars_per_day_recent": 288.0,
-    "lifetime_stars_per_day": 458.0,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.3,
-   "score_explain": [
-    "V=0.49: хвост 288.0 зв/сут против штатных 458.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-11",
-   "repo": "wheatearstrait256/miside-mod-menu",
-   "url": "https://github.com/wheatearstrait256/miside-mod-menu",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 217,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 19,
-   "description": "MiSide — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.3.4).",
-   "topics": [
-    "miside",
-    "miside-cheat",
-    "miside-cheats",
-    "miside-esp",
-    "miside-mod-menu",
-    "miside-mods"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 6,
-    "window_h": 0.6,
-    "stars_per_day_recent": 243.2,
-    "lifetime_stars_per_day": 434.0,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.27,
-   "score_explain": [
-    "V=0.44: хвост 243.2 зв/сут против штатных 434.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-15",
-   "repo": "valve113/topaz-video-ai-6-fp8",
-   "url": "https://github.com/valve113/topaz-video-ai-6-fp8",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 235,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 18,
-   "description": "Topaz Video AI 6 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.8.6).",
-   "topics": [
-    "topaz",
-    "topaz-video",
-    "topaz-video-2026",
-    "topaz-video-ai",
-    "topaz-video-ai-6",
-    "topaz-video-ai-6-fp8"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.0,
-    "stars_per_day_recent": 240.0,
-    "lifetime_stars_per_day": 470.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.27,
-   "score_explain": [
-    "V=0.41: хвост 240.0 зв/сут против штатных 470.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-17",
-   "repo": "amarasweeney78429/split-fiction-mod-menu",
-   "url": "https://github.com/amarasweeney78429/split-fiction-mod-menu",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 209,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 17,
-   "description": "Split Fiction — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.5.8).",
-   "topics": [
-    "split",
-    "split-cheat",
-    "split-fiction",
-    "split-fiction-cheat",
-    "split-fiction-cheats",
-    "split-fiction-mod-menu"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.0,
-    "stars_per_day_recent": 240.0,
-    "lifetime_stars_per_day": 418.0,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.27,
-   "score_explain": [
-    "V=0.45: хвост 240.0 зв/сут против штатных 418.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-29",
-   "repo": "digest21/roop-unleashed-next-gen-vision-studio-local-ai",
-   "url": "https://github.com/digest21/roop-unleashed-next-gen-vision-studio-local-ai",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 234,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 18,
-   "description": "Roop Unleashed Next-Gen Vision Studio — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.6.3).",
-   "topics": [
-    "comfyui",
-    "roop",
-    "roop-unleashed",
-    "roop-unleashed-2026",
-    "roop-unleashed-next",
-    "roop-unleashed-next-gen-face-swappe"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 468.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.83,
-   "problem_statement": "PS-web",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.27,
-   "score_explain": [
-    "V=0.34: хвост 192.0 зв/сут против штатных 468.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.83 -> PS-web",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-28",
-   "repo": "snyder678/wan-2-1-video-ai-local",
-   "url": "https://github.com/snyder678/wan-2-1-video-ai-local",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 203,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 8,
-   "description": "Wan 2.1 Video AI Local ComfyUI Installer — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.1).",
-   "topics": [
-    "wan",
-    "wan-2",
-    "wan-2-1",
-    "wan-2-1-setup",
-    "wan-2-1-video-ai-local",
-    "wan-2-2026"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 406.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.24,
-   "score_explain": [
-    "V=0.39: хвост 192.0 зв/сут против штатных 406.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-09",
-   "repo": "oLarson908/roo-code-session-manager-x64",
-   "url": "https://github.com/oLarson908/roo-code-session-manager-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 252,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Roo Code — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.8.5).",
-   "topics": [
-    "claude-code",
-    "cursor-pro",
-    "deepseek-r1",
-    "roo",
-    "roo-code",
-    "roo-code-2026"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 6,
-    "window_h": 0.1,
-    "stars_per_day_recent": 288.0,
-    "lifetime_stars_per_day": 504.0,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.65,
-   "problem_statement": "PS-web",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.23,
-   "score_explain": [
-    "V=0.45: хвост 288.0 зв/сут против штатных 504.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.65 -> PS-web",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-13",
-   "repo": "wernervazquez/open-webui-local-ai",
-   "url": "https://github.com/wernervazquez/open-webui-local-ai",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 236,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 18,
-   "description": "Open WebUI — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.8).",
-   "topics": [
-    "comfyui",
-    "cuda",
-    "deepseek-r1",
-    "open",
-    "open-webui",
-    "open-webui-2026"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.0,
-    "stars_per_day_recent": 240.0,
-    "lifetime_stars_per_day": 472.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.23,
-   "score_explain": [
-    "V=0.41: хвост 240.0 зв/сут против штатных 472.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-18",
-   "repo": "quorumrabbitmq/factorio-space-age-trainer",
-   "url": "https://github.com/quorumrabbitmq/factorio-space-age-trainer",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 238,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 16,
-   "description": "Factorio: Space Age — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.2.1).",
-   "topics": [
-    "factorio",
-    "factorio-cheat",
-    "factorio-space",
-    "factorio-space-age",
-    "factorio-space-age-cheat",
-    "factorio-space-age-mod-menu"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.0,
-    "stars_per_day_recent": 240.0,
-    "lifetime_stars_per_day": 476.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.23,
-   "score_explain": [
-    "V=0.41: хвост 240.0 зв/сут против штатных 476.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-30",
-   "repo": "glenc98/inzoi-mod-menu-x64",
-   "url": "https://github.com/glenc98/inzoi-mod-menu-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 199,
-   "forks": 0,
-   "open_issues": 0,
+   "stars": 608,
+   "forks": 68,
+   "open_issues": 8,
    "language": "C++",
-   "license": "MIT",
+   "license": "Apache-2.0",
    "archived": false,
-   "size_kb": 10,
-   "description": "inZOI — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.3.5).",
+   "size_kb": 5148,
+   "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
    "topics": [
-    "inzoi",
-    "inzoi-cheat",
-    "inzoi-cheats",
-    "inzoi-esp",
-    "inzoi-mod-menu",
-    "inzoi-mod-menu-x64"
+    "amd",
+    "apple",
+    "h3",
+    "intel",
+    "linux",
+    "macos"
    ],
    "signals": {
-    "age_days": 0.5,
+    "age_days": 11.2,
     "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 398.0,
-    "acceleration": 0.5,
+    "stars_in_window": 5,
+    "window_h": 1.4,
+    "stars_per_day_recent": 85.0,
+    "lifetime_stars_per_day": 54.45,
+    "acceleration": 1.6,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.22,
-   "score_explain": [
-    "V=0.39: хвост 192.0 зв/сут против штатных 398.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-35",
-   "repo": "martha90340/ltx-video-cuda-x64",
-   "url": "https://github.com/martha90340/ltx-video-cuda-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 223,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "LTX Video — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.3).",
-   "topics": [
-    "comfyui",
-    "ltx",
-    "ltx-video",
-    "ltx-video-2026",
-    "ltx-video-cuda",
-    "ltx-video-cuda-x64"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 446.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
+   "fit_internal": 0.52,
    "problem_statement": "PS-infer",
    "manipulation_risk": 0.0,
-   "lead_score": 1.22,
+   "lead_score": 1.6,
    "score_explain": [
-    "V=0.36: хвост 192.0 зв/сут против штатных 446.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
+    "V=0.94: хвост 85.0 зв/сут против штатных 54.4 (x2)",
+    "N=1.0: репо 11 дн от роду",
     "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
+    "fit=0.52 -> PS-infer",
     "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-19",
-   "repo": "dialvalve292/cs2-overlay-pro-x64",
-   "url": "https://github.com/dialvalve292/cs2-overlay-pro-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 257,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "C++",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Counter-Strike 2 — External DirectX 11/12 ESP overlay, radar helper, and FOV configuration suite for Windows 10/11 x64 (v3.0.5).",
-   "topics": [
-    "counter",
-    "counter-cheat",
-    "counter-strike",
-    "counter-strike-2",
-    "counter-strike-2-cheat",
-    "counter-strike-2-mod-menu"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.0,
-    "stars_per_day_recent": 240.0,
-    "lifetime_stars_per_day": 514.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.21,
-   "score_explain": [
-    "V=0.38: хвост 240.0 зв/сут против штатных 514.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-32",
-   "repo": "saw896/path-of-exile-2-pc-trainer",
-   "url": "https://github.com/saw896/path-of-exile-2-pc-trainer",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 202,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 19,
-   "description": "Path of Exile 2 — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.1.7).",
-   "topics": [
-    "path",
-    "path-cheat",
-    "path-exile",
-    "path-exile-2",
-    "path-exile-cheat",
-    "path-exile-mod-menu"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 404.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.21,
-   "score_explain": [
-    "V=0.39: хвост 192.0 зв/сут против штатных 404.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-31",
-   "repo": "snipesso/deadlock-hack-x64",
-   "url": "https://github.com/snipesso/deadlock-hack-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 231,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "C++",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Deadlock — External DirectX 11/12 ESP overlay, radar helper, and FOV configuration suite for Windows 10/11 x64 (v1.7.5).",
-   "topics": [
-    "deadlock",
-    "deadlock-aimbot",
-    "deadlock-cheat",
-    "deadlock-esp",
-    "deadlock-hack",
-    "deadlock-hack-x64"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 462.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.18,
-   "score_explain": [
-    "V=0.35: хвост 192.0 зв/сут против штатных 462.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-33",
-   "repo": "turret61/arena-breakout-infinite-esp-overlay-x64",
-   "url": "https://github.com/turret61/arena-breakout-infinite-esp-overlay-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 225,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "C++",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Arena Breakout: Infinite — External DirectX 11/12 ESP overlay, radar helper, and FOV configuration suite for Windows 10/11 x64 (v1.9.1).",
-   "topics": [
-    "arena",
-    "arena-breakout",
-    "arena-breakout-cheat",
-    "arena-breakout-infinite",
-    "arena-breakout-infinite-cheat",
-    "arena-breakout-infinite-esp"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 450.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.18,
-   "score_explain": [
-    "V=0.36: хвост 192.0 зв/сут против штатных 450.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-37",
-   "repo": "fletcherthyme6133/kohya-ss-gui-local-ai-x64",
-   "url": "https://github.com/fletcherthyme6133/kohya-ss-gui-local-ai-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 225,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Kohya SS GUI — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.1).",
-   "topics": [
-    "kohya",
-    "kohya-ss",
-    "kohya-ss-2026",
-    "kohya-ss-gui",
-    "kohya-ss-gui-installer",
-    "kohya-ss-gui-local-ai"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 450.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.18,
-   "score_explain": [
-    "V=0.36: хвост 192.0 зв/сут против штатных 450.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-20",
-   "repo": "jamaal1764/capcut-pro-desktop-manager-fp8",
-   "url": "https://github.com/jamaal1764/capcut-pro-desktop-manager-fp8",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 222,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 8,
-   "description": "CapCut Pro Desktop Configuration Utility — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.1.7).",
-   "topics": [
-    "ai-upscaler",
-    "capcut",
-    "capcut-desktop",
-    "capcut-pro",
-    "capcut-pro-2026",
-    "capcut-pro-desktop"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.7,
-    "stars_per_day_recent": 176.2,
-    "lifetime_stars_per_day": 444.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.17,
-   "score_explain": [
-    "V=0.33: хвост 176.2 зв/сут против штатных 444.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-26",
-   "repo": "Prochazka30/schedule-i-pc-trainer-x64",
-   "url": "https://github.com/Prochazka30/schedule-i-pc-trainer-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 238,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "C++",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Schedule I — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v3.7.3).",
-   "topics": [
-    "schedule",
-    "schedule-cheat",
-    "schedule-i",
-    "schedule-i-cheat",
-    "schedule-i-mod-menu",
-    "schedule-i-mods"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.1,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 476.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.17,
-   "score_explain": [
-    "V=0.34: хвост 192.0 зв/сут против штатных 476.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-04",
-   "repo": "timberrelay/project-zomboid-mod-menu-x64",
-   "url": "https://github.com/timberrelay/project-zomboid-mod-menu-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 306,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "C++",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Project Zomboid — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v1.7.7).",
-   "topics": [
-    "project",
-    "project-cheat",
-    "project-mod-menu",
-    "project-trainer",
-    "project-zomboid",
-    "project-zomboid-cheat"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 7,
-    "window_h": 0.0,
-    "stars_per_day_recent": 336.0,
-    "lifetime_stars_per_day": 612.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.14
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.08,
-   "lead_score": 1.16,
-   "score_explain": [
-    "V=0.44: хвост 336.0 зв/сут против штатных 612.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.08: self-star 0.0, кольца 0.14"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-38",
-   "repo": "marblebootloader230/f5-tts-portable-x64",
-   "url": "https://github.com/marblebootloader230/f5-tts-portable-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 326,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "F5-TTS — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.7).",
-   "topics": [
-    "comfyui",
-    "f5",
-    "f5-tts",
-    "f5-tts-2026",
-    "f5-tts-installer",
-    "f5-tts-portable"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 652.0,
-    "acceleration": 0.3,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.13,
-   "score_explain": [
-    "V=0.26: хвост 192.0 зв/сут против штатных 652.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-01",
-   "repo": "Graysons504/liveportrait-webui",
-   "url": "https://github.com/Graysons504/liveportrait-webui",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 663,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 17,
-   "description": "LivePortrait — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.5).",
-   "topics": [
-    "comfyui",
-    "liveportrait",
-    "liveportrait-2026",
-    "liveportrait-installer",
-    "liveportrait-portable",
-    "liveportrait-pro"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 8,
-    "window_h": 0.0,
-    "stars_per_day_recent": 384.0,
-    "lifetime_stars_per_day": 1326.0,
-    "acceleration": 0.3,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.12,
-   "score_explain": [
-    "V=0.25: хвост 384.0 зв/сут против штатных 1326.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-06",
-   "repo": "fathomauk/talon-windows-11-24h2-debloater-cli-portable-x64",
-   "url": "https://github.com/fathomauk/talon-windows-11-24h2-debloater-cli-portable-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 240,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Talon Windows 11 24H2 Debloater CLI — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.5.1).",
-   "topics": [
-    "bloatware-remover",
-    "privacy-tweaks",
-    "talon",
-    "talon-windows",
-    "talon-windows-11",
-    "talon-windows-11-24h2-debloater-cli"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 6,
-    "window_h": 0.2,
-    "stars_per_day_recent": 288.0,
-    "lifetime_stars_per_day": 480.0,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.45,
-   "problem_statement": "PS-dev",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.1,
-   "score_explain": [
-    "V=0.47: хвост 288.0 зв/сут против штатных 480.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.45 -> PS-dev",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-14",
-   "repo": "sprucevise47/sageattention-2-windows-local-ai",
-   "url": "https://github.com/sprucevise47/sageattention-2-windows-local-ai",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 236,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 17,
-   "description": "SageAttention 2 Windows — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.5.7).",
-   "topics": [
-    "sageattention",
-    "sageattention-2",
-    "sageattention-2-2026",
-    "sageattention-2-portable",
-    "sageattention-2-windows",
-    "sageattention-2-windows-installer"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.0,
-    "stars_per_day_recent": 240.0,
-    "lifetime_stars_per_day": 472.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.2
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.11,
-   "lead_score": 1.1,
-   "score_explain": [
-    "V=0.41: хвост 240.0 зв/сут против штатных 472.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.11: self-star 0.0, кольца 0.2"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-24",
-   "repo": "sandymccann164/gpt4all-desktop-fp8-x64",
-   "url": "https://github.com/sandymccann164/gpt4all-desktop-fp8-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 225,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "GPT4All Desktop — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.4.8).",
-   "topics": [
-    "gpt4all",
-    "gpt4all-desktop",
-    "gpt4all-desktop-2026",
-    "gpt4all-desktop-fp8",
-    "gpt4all-desktop-fp8-x64",
-    "gpt4all-desktop-installer"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.4,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 450.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.25
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.14,
-   "lead_score": 1.05,
-   "score_explain": [
-    "V=0.36: хвост 192.0 зв/сут против штатных 450.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.14: self-star 0.0, кольца 0.25"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-03",
-   "repo": "chunkbuffer/gemma-3-local-ai-win64",
-   "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 793,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
-   "topics": [
-    "comfyui",
-    "cuda",
-    "gemma",
-    "gemma-3",
-    "gemma-3-2026",
-    "gemma-3-installer"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 7,
-    "window_h": 0.0,
-    "stars_per_day_recent": 336.0,
-    "lifetime_stars_per_day": 1586.0,
-    "acceleration": 0.2,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.7,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.04,
-   "score_explain": [
-    "V=0.19: хвост 336.0 зв/сут против штатных 1586.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.7 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-21",
-   "repo": "cirque15/hone-gaming-pro-fps-ping-manager-utility",
-   "url": "https://github.com/cirque15/hone-gaming-pro-fps-ping-manager-utility",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 230,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 8,
-   "description": "Hone Gaming Pro FPS & Ping Configuration Utility — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.1.4).",
-   "topics": [
-    "fps-booster",
-    "hone",
-    "hone-gaming",
-    "hone-gaming-2026",
-    "hone-gaming-portable",
-    "hone-gaming-pro"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.7,
-    "stars_per_day_recent": 174.2,
-    "lifetime_stars_per_day": 460.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-infra",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.99,
-   "score_explain": [
-    "V=0.32: хвост 174.2 зв/сут против штатных 460.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.48 -> PS-infra",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-12",
-   "repo": "awl320/equicord-discord-client-cli-pro",
-   "url": "https://github.com/awl320/equicord-discord-client-cli-pro",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 219,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 8,
-   "description": "Equicord Discord Client CLI — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.9.1).",
-   "topics": [
-    "discord-plugins",
-    "equicord",
-    "equicord-discord",
-    "equicord-discord-2026",
-    "equicord-discord-client",
-    "equicord-discord-client-cli-pro"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.0,
-    "stars_per_day_recent": 240.0,
-    "lifetime_stars_per_day": 438.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.2
-   },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-web",
-   "manipulation_risk": 0.11,
-   "lead_score": 0.96,
-   "score_explain": [
-    "V=0.44: хвост 240.0 зв/сут против штатных 438.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.48 -> PS-web",
-    "M=0.11: self-star 0.0, кольца 0.2"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-36",
-   "repo": "spindlemarble/rvc-v2-voice-changer-webui-x64",
-   "url": "https://github.com/spindlemarble/rvc-v2-voice-changer-webui-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 340,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "RVC v2 Voice Changer — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.0.3).",
-   "topics": [
-    "rvc",
-    "rvc-v2",
-    "rvc-v2-2026",
-    "rvc-v2-portable",
-    "rvc-v2-voice",
-    "rvc-v2-voice-changer"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 680.0,
-    "acceleration": 0.3,
-    "self_star_share": 0.0,
-    "ring_share": 0.25
-   },
-   "fit_internal": 0.74,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.14,
-   "lead_score": 0.95,
-   "score_explain": [
-    "V=0.25: хвост 192.0 зв/сут против штатных 680.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.74 -> PS-infer",
-    "M=0.14: self-star 0.0, кольца 0.25"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-34",
-   "repo": "Vojtechs199/deepseek-v3-webui-x64",
-   "url": "https://github.com/Vojtechs199/deepseek-v3-webui-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 286,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "DeepSeek V3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
-   "topics": [
-    "comfyui",
-    "cuda",
-    "deepseek",
-    "deepseek-v3",
-    "deepseek-v3-2026",
-    "deepseek-v3-installer"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 572.0,
-    "acceleration": 0.3,
-    "self_star_share": 0.0,
-    "ring_share": 0.25
-   },
-   "fit_internal": 0.65,
-   "problem_statement": "PS-web",
-   "manipulation_risk": 0.14,
-   "lead_score": 0.92,
-   "score_explain": [
-    "V=0.29: хвост 192.0 зв/сут против штатных 572.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.65 -> PS-web",
-    "M=0.14: self-star 0.0, кольца 0.25"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-16",
-   "repo": "erwinmccray956/hyperliquid-trading-bot-mev-x64",
-   "url": "https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 309,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "TypeScript",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 10,
-   "description": "Hyperliquid Trading Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.1.3).",
-   "topics": [
-    "hyperliquid",
-    "hyperliquid-sniper-bot",
-    "hyperliquid-trading",
-    "hyperliquid-trading-2026",
-    "hyperliquid-trading-bot-bot",
-    "hyperliquid-trading-bot-github"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.0,
-    "stars_per_day_recent": 240.0,
-    "lifetime_stars_per_day": 618.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.2
-   },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-web",
-   "manipulation_risk": 0.11,
-   "lead_score": 0.86,
-   "score_explain": [
-    "V=0.33: хвост 240.0 зв/сут против штатных 618.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.48 -> PS-web",
-    "M=0.11: self-star 0.0, кольца 0.2"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-05",
-   "repo": "huaotem-bot/GeZi-downloader",
-   "url": "https://github.com/huaotem-bot/GeZi-downloader",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 2623,
-   "forks": 340,
-   "open_issues": 36,
-   "language": "C#",
-   "license": "AGPL-3.0",
-   "archived": false,
-   "size_kb": 12002,
-   "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
-   "topics": [],
-   "signals": {
-    "age_days": 56.9,
-    "last_push_days_ago": 14,
-    "stars_in_window": 7,
-    "window_h": 3.7,
-    "stars_per_day_recent": 45.2,
-    "lifetime_stars_per_day": 46.13,
-    "acceleration": 1.0,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.85,
-   "score_explain": [
-    "V=0.68: хвост 45.2 зв/сут против штатных 46.1 (x1)",
-    "N=0.6: репо 57 дн от роду",
-    "C=0.5: пуш 14 дн назад",
-    "fit=0.0 -> PS-unknown",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
+    "sla_deadline": "2026-11-30T15:54:51Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1800,52 +71,164 @@
   },
   {
    "lead_id": "L-20261130-25",
-   "repo": "Angela9847/office-2024-pro-plus-pro-plus-suite-x64",
-   "url": "https://github.com/Angela9847/office-2024-pro-plus-pro-plus-suite-x64",
-   "first_seen_at": "2026-11-30T03:59:42Z",
+   "repo": "zheznanohana/nekodrop",
+   "url": "https://github.com/zheznanohana/nekodrop",
+   "first_seen_at": "2026-11-30T11:54:51Z",
    "channel": "gh_archive_watch",
-   "stars": 143,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
+   "stars": 431,
+   "forks": 32,
+   "open_issues": 16,
+   "language": "C++",
+   "license": "GPL-2.0",
    "archived": false,
-   "size_kb": 10,
-   "description": "Office 2024 Pro Plus Offline Licensing Suite — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.4.5).",
+   "size_kb": 14035,
+   "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
    "topics": [
-    "microsoft-activation-scripts",
-    "office",
-    "office-2024",
-    "office-2024-2026",
-    "office-2024-activator",
-    "office-2024-portable"
+    "airdrop",
+    "awdl",
+    "cpp20",
+    "csharp",
+    "iwlwifi",
+    "wifi"
    ],
    "signals": {
-    "age_days": 0.5,
+    "age_days": 13.5,
     "last_push_days_ago": 0,
     "stars_in_window": 4,
-    "window_h": 0.4,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 286.0,
-    "acceleration": 0.7,
+    "window_h": 2.3,
+    "stars_per_day_recent": 42.4,
+    "lifetime_stars_per_day": 31.95,
+    "acceleration": 1.3,
     "self_star_share": 0.0,
-    "ring_share": 0.5
+    "ring_share": 0.0
    },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-web",
-   "manipulation_risk": 0.28,
-   "lead_score": 0.83,
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.5,
    "score_explain": [
-    "V=0.51: хвост 192.0 зв/сут против штатных 286.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
+    "V=0.84: хвост 42.4 зв/сут против штатных 32.0 (x1)",
+    "N=1.0: репо 13 дн от роду",
     "C=1.0: пуш 0 дн назад",
-    "fit=0.48 -> PS-web",
-    "M=0.28: self-star 0.0, кольца 0.5"
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-02",
+   "repo": "robintrail144/runescape-3-pc-trainer-x64",
+   "url": "https://github.com/robintrail144/runescape-3-pc-trainer-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 250,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "RuneScape 3 — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v1.5.7).",
+   "topics": [
+    "runescape",
+    "runescape-3",
+    "runescape-3-cheat",
+    "runescape-3-mod-menu",
+    "runescape-3-mods",
+    "runescape-3-pc-trainer"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 0.0,
+    "stars_per_day_recent": 384.0,
+    "lifetime_stars_per_day": 500.0,
+    "acceleration": 0.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.38,
+   "score_explain": [
+    "V=0.57: хвост 384.0 зв/сут против штатных 500.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-26",
+   "repo": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 19115,
+   "forks": 2725,
+   "open_issues": 39,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 130889,
+   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "topics": [
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin"
+   ],
+   "signals": {
+    "age_days": 510.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.4,
+    "stars_per_day_recent": 39.3,
+    "lifetime_stars_per_day": 37.46,
+    "acceleration": 1.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.31,
+   "score_explain": [
+    "V=0.43: хвост 39.3 зв/сут против штатных 37.5 (x1)",
+    "N=0.2: репо 510 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1856,25 +239,25 @@
   },
   {
    "lead_id": "L-20261130-08",
-   "repo": "sienna-goldleaf/arise-crossover-script-hub-keyless",
-   "url": "https://github.com/sienna-goldleaf/arise-crossover-script-hub-keyless",
-   "first_seen_at": "2026-11-30T03:59:42Z",
+   "repo": "klevy71356/green-hell-companion-x64",
+   "url": "https://github.com/klevy71356/green-hell-companion-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
    "channel": "gh_archive_watch",
-   "stars": 235,
+   "stars": 250,
    "forks": 0,
    "open_issues": 0,
-   "language": "Lua",
+   "language": "Python",
    "license": "MIT",
    "archived": false,
-   "size_kb": 21,
-   "description": "Arise Crossover Script Hub — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.8.4).",
+   "size_kb": 9,
+   "description": "Green Hell — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.5).",
    "topics": [
-    "arise",
-    "arise-crossover",
-    "arise-crossover-roblox",
-    "arise-crossover-script",
-    "arise-crossover-script-hub-keyless",
-    "arise-crossover-script-hub-pastebin"
+    "green",
+    "green-cheat",
+    "green-hell",
+    "green-hell-cheat",
+    "green-hell-cheat-trainer",
+    "green-hell-companion-x64"
    ],
    "signals": {
     "age_days": 0.5,
@@ -1882,26 +265,26 @@
     "stars_in_window": 6,
     "window_h": 0.0,
     "stars_per_day_recent": 288.0,
-    "lifetime_stars_per_day": 470.0,
+    "lifetime_stars_per_day": 500.0,
     "acceleration": 0.6,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
    "manipulation_risk": 0.0,
-   "lead_score": 0.77,
+   "lead_score": 1.27,
    "score_explain": [
-    "V=0.48: хвост 288.0 зв/сут против штатных 470.0 (x1)",
+    "V=0.45: хвост 288.0 зв/сут против штатных 500.0 (x1)",
     "N=1.0: репо 0 дн от роду",
     "C=1.0: пуш 0 дн назад",
-    "fit=0.0 -> PS-unknown",
+    "fit=0.7 -> PS-ml",
     "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
+    "sla_deadline": "2026-11-30T15:54:51Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1911,221 +294,53 @@
    }
   },
   {
-   "lead_id": "L-20261130-10",
-   "repo": "kelp79/nezur-executor-luau",
-   "url": "https://github.com/kelp79/nezur-executor-luau",
-   "first_seen_at": "2026-11-30T03:59:42Z",
+   "lead_id": "L-20261130-09",
+   "repo": "Aiko52/point-zero-companion-x64",
+   "url": "https://github.com/Aiko52/point-zero-companion-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
    "channel": "gh_archive_watch",
-   "stars": 242,
+   "stars": 227,
    "forks": 0,
    "open_issues": 0,
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "size_kb": 17,
-   "description": "Nezur Executor — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.2.4).",
+   "size_kb": 9,
+   "description": "Point Zero — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.8.5).",
    "topics": [
-    "luau-executor",
-    "nezur",
-    "nezur-download-pc",
-    "nezur-executor-executor",
-    "nezur-executor-luau",
-    "nezur-keyless"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 6,
-    "window_h": 0.0,
-    "stars_per_day_recent": 288.0,
-    "lifetime_stars_per_day": 484.0,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.76,
-   "score_explain": [
-    "V=0.47: хвост 288.0 зв/сут против штатных 484.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.0 -> PS-unknown",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-40",
-   "repo": "wheatrecursion74/dlss-swapper-framegen",
-   "url": "https://github.com/wheatrecursion74/dlss-swapper-framegen",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 206,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 18,
-   "description": "DLSS Swapper — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.7.5).",
-   "topics": [
-    "dlss",
-    "dlss-swapper",
-    "dlss-swapper-2026",
-    "dlss-swapper-emulator",
-    "dlss-swapper-framegen",
-    "dlss-swapper-portable"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 412.0,
-    "acceleration": 0.5,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.68,
-   "score_explain": [
-    "V=0.38: хвост 192.0 зв/сут против штатных 412.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.0 -> PS-unknown",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-27",
-   "repo": "awl320/winutil-christitus-windows-11-setup",
-   "url": "https://github.com/awl320/winutil-christitus-windows-11-setup",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 215,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 8,
-   "description": "WinUtil ChrisTitus Windows 11 Debloater — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.1.8).",
-   "topics": [
-    "christitus-winutil",
-    "microwin",
-    "windows-10",
-    "winutil",
-    "winutil-christitus",
-    "winutil-christitus-2026"
-   ],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 0.0,
-    "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 430.0,
-    "acceleration": 0.4,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.67,
-   "score_explain": [
-    "V=0.37: хвост 192.0 зв/сут против штатных 430.0 (x0)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.0 -> PS-unknown",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261130-23",
-   "repo": "ishita5492/millennium-steam-utility",
-   "url": "https://github.com/ishita5492/millennium-steam-utility",
-   "first_seen_at": "2026-11-30T03:59:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 287,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 25,
-   "description": "Millennium Steam — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.6.6).",
-   "topics": [
-    "millennium",
-    "millennium-steam",
-    "millennium-steam-2026",
-    "millennium-steam-download",
-    "millennium-steam-portable",
-    "millennium-steam-pro"
+    "point",
+    "point-cheat",
+    "point-trainer",
+    "point-zero",
+    "point-zero-cheat",
+    "point-zero-cheats"
    ],
    "signals": {
     "age_days": 0.5,
     "last_push_days_ago": 0,
     "stars_in_window": 5,
-    "window_h": 0.9,
-    "stars_per_day_recent": 140.7,
-    "lifetime_stars_per_day": 574.0,
-    "acceleration": 0.2,
+    "window_h": 0.0,
+    "stars_per_day_recent": 240.0,
+    "lifetime_stars_per_day": 454.0,
+    "acceleration": 0.5,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
    "manipulation_risk": 0.0,
-   "lead_score": 0.54,
+   "lead_score": 1.25,
    "score_explain": [
-    "V=0.22: хвост 140.7 зв/сут против штатных 574.0 (x0)",
+    "V=0.42: хвост 240.0 зв/сут против штатных 454.0 (x1)",
     "N=1.0: репо 0 дн от роду",
     "C=1.0: пуш 0 дн назад",
-    "fit=0.0 -> PS-unknown",
+    "fit=0.7 -> PS-ml",
     "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
+    "sla_deadline": "2026-11-30T15:54:51Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -2135,26 +350,26 @@
    }
   },
   {
-   "lead_id": "L-20261130-39",
-   "repo": "nestor2260/winutil-windows-11-optimizer-pro",
-   "url": "https://github.com/nestor2260/winutil-windows-11-optimizer-pro",
-   "first_seen_at": "2026-11-30T03:59:42Z",
+   "lead_id": "L-20261130-16",
+   "repo": "snipe6941/deepbump-fp8-x64",
+   "url": "https://github.com/snipe6941/deepbump-fp8-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
    "channel": "gh_archive_watch",
-   "stars": 245,
+   "stars": 219,
    "forks": 0,
    "open_issues": 0,
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "size_kb": 17,
-   "description": "WinUtil Windows 11 Optimizer — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.6.6).",
+   "size_kb": 9,
+   "description": "Deepbump — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.9.8).",
    "topics": [
-    "winutil",
-    "winutil-windows",
-    "winutil-windows-11",
-    "winutil-windows-11-optimizer",
-    "winutil-windows-11-optimizer-downlo",
-    "winutil-windows-11-optimizer-portab"
+    "comfyui",
+    "deepbump",
+    "deepbump-2026",
+    "deepbump-fp8",
+    "deepbump-fp8-x64",
+    "deepbump-installer"
    ],
    "signals": {
     "age_days": 0.5,
@@ -2162,26 +377,362 @@
     "stars_in_window": 4,
     "window_h": 0.0,
     "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 490.0,
+    "lifetime_stars_per_day": 438.0,
     "acceleration": 0.4,
     "self_star_share": 0.0,
-    "ring_share": 0.25
+    "ring_share": 0.0
    },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
-   "manipulation_risk": 0.14,
-   "lead_score": 0.47,
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.22,
    "score_explain": [
-    "V=0.33: хвост 192.0 зв/сут против штатных 490.0 (x0)",
+    "V=0.36: хвост 192.0 зв/сут против штатных 438.0 (x0)",
     "N=1.0: репо 0 дн от роду",
     "C=1.0: пуш 0 дн назад",
-    "fit=0.0 -> PS-unknown",
-    "M=0.14: self-star 0.0, кольца 0.25"
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-19",
+   "repo": "playwright8896/melvor-idle-2-companion-x64",
+   "url": "https://github.com/playwright8896/melvor-idle-2-companion-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 224,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Melvor Idle 2 — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.5.8).",
+   "topics": [
+    "melvor",
+    "melvor-cheat",
+    "melvor-idle",
+    "melvor-idle-2",
+    "melvor-idle-2-cheat",
+    "melvor-idle-2-cheat-trainer"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 448.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.19,
+   "score_explain": [
+    "V=0.36: хвост 192.0 зв/сут против штатных 448.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-05",
+   "repo": "tantivyassembly/american-truck-simulator-companion-x64",
+   "url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 675,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "American Truck Simulator — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.8.1).",
+   "topics": [
+    "american",
+    "american-cheat",
+    "american-trainer",
+    "american-truck",
+    "american-truck-cheat",
+    "american-truck-mod-menu"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 0.0,
+    "stars_per_day_recent": 336.0,
+    "lifetime_stars_per_day": 1350.0,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.07,
+   "score_explain": [
+    "V=0.22: хвост 336.0 зв/сут против штатных 1350.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-17",
+   "repo": "keystone29321/stable-zero123-fp8-x64",
+   "url": "https://github.com/keystone29321/stable-zero123-fp8-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 306,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Stable Zero123 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.8).",
+   "topics": [
+    "stable",
+    "stable-zero123",
+    "stable-zero123-2026",
+    "stable-zero123-fp8",
+    "stable-zero123-fp8-x64",
+    "stable-zero123-installer"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 612.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.07,
+   "score_explain": [
+    "V=0.27: хвост 192.0 зв/сут против штатных 612.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-28",
+   "repo": "yetone/magpie",
+   "url": "https://github.com/yetone/magpie",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 43540,
+   "forks": 4002,
+   "open_issues": 5589,
+   "language": "Go",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 429051,
+   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+   "topics": [
+    "ai-agents",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "deepseek"
+   ],
+   "signals": {
+    "age_days": 67.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.5,
+    "stars_per_day_recent": 37.8,
+    "lifetime_stars_per_day": 642.05,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.04,
+   "score_explain": [
+    "V=0.03: хвост 37.8 зв/сут против штатных 642.0 (x0)",
+    "N=0.6: репо 68 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-12",
+   "repo": "kettle2085/eventide-blackhole-audio-x64",
+   "url": "https://github.com/kettle2085/eventide-blackhole-audio-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 218,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Eventide Blackhole — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.0.4).",
+   "topics": [
+    "eventide",
+    "eventide-blackhole",
+    "eventide-blackhole-2026",
+    "eventide-blackhole-audio-suite",
+    "eventide-blackhole-audio-x64",
+    "eventide-blackhole-full"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 436.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.03,
+   "score_explain": [
+    "V=0.36: хвост 192.0 зв/сут против штатных 436.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-15",
+   "repo": "parsernullpointer/chromium-web-browser-setup-x64",
+   "url": "https://github.com/parsernullpointer/chromium-web-browser-setup-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 244,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Chromium Web Browser — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.8).",
+   "topics": [
+    "chromium",
+    "chromium-web",
+    "chromium-web-2026",
+    "chromium-web-browser",
+    "chromium-web-browser-download",
+    "chromium-web-browser-portable"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 488.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.0,
+   "score_explain": [
+    "V=0.33: хвост 192.0 зв/сут против штатных 488.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -2192,52 +743,1501 @@
   },
   {
    "lead_id": "L-20261130-22",
-   "repo": "anchorgauge/atlasos-playbook-setup",
-   "url": "https://github.com/anchorgauge/atlasos-playbook-setup",
-   "first_seen_at": "2026-11-30T03:59:42Z",
+   "repo": "stack-gasket/drink-the-ocean-script-gui-x64",
+   "url": "https://github.com/stack-gasket/drink-the-ocean-script-gui-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
    "channel": "gh_archive_watch",
-   "stars": 320,
+   "stars": 239,
    "forks": 0,
    "open_issues": 0,
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "size_kb": 18,
-   "description": "AtlasOS Playbook — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.8).",
+   "size_kb": 9,
+   "description": "Drink the Ocean — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.7.4).",
    "topics": [
-    "atlasos",
-    "atlasos-playbook-2026",
-    "atlasos-playbook-download",
-    "atlasos-playbook-portable",
-    "atlasos-playbook-setup",
-    "atlasos-playbook-windows"
+    "drink",
+    "drink-ocean",
+    "drink-ocean-roblox",
+    "drink-ocean-script",
+    "drink-script",
+    "drink-the-ocean-autofarm"
    ],
    "signals": {
     "age_days": 0.5,
     "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 0.8,
-    "stars_per_day_recent": 144.4,
-    "lifetime_stars_per_day": 640.0,
-    "acceleration": 0.2,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 478.0,
+    "acceleration": 0.4,
     "self_star_share": 0.0,
-    "ring_share": 0.2
+    "ring_share": 0.0
    },
-   "fit_internal": 0.0,
-   "problem_statement": "PS-unknown",
-   "manipulation_risk": 0.11,
-   "lead_score": 0.39,
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.0,
    "score_explain": [
-    "V=0.20: хвост 144.4 зв/сут против штатных 640.0 (x0)",
+    "V=0.34: хвост 192.0 зв/сут против штатных 478.0 (x0)",
     "N=1.0: репо 0 дн от роду",
     "C=1.0: пуш 0 дн назад",
-    "fit=0.0 -> PS-unknown",
-    "M=0.11: self-star 0.0, кольца 0.2"
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-11-30T07:59:42Z",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-07",
+   "repo": "semaphorenamespace/gnu-image-manipulation-program-portable-x64",
+   "url": "https://github.com/semaphorenamespace/gnu-image-manipulation-program-portable-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 472,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "GNU Image Manipulation Program — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.9.4).",
+   "topics": [
+    "gnu",
+    "gnu-image",
+    "gnu-image-2026",
+    "gnu-image-manipulation",
+    "gnu-image-manipulation-program",
+    "gnu-image-manipulation-program-port"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 0.0,
+    "stars_per_day_recent": 288.0,
+    "lifetime_stars_per_day": 944.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.27: хвост 288.0 зв/сут против штатных 944.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-34",
+   "repo": "stonemillcable/nuke-studio-pro-x64",
+   "url": "https://github.com/stonemillcable/nuke-studio-pro-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 222,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Nuke Studio — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.6.9).",
+   "topics": [
+    "3d-modeling",
+    "cad",
+    "nuke",
+    "nuke-studio-2026",
+    "nuke-studio-full",
+    "nuke-studio-installer"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 444.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.28: хвост 144.0 зв/сут против штатных 444.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-35",
+   "repo": "valleyglacier/originpro-3d-suite",
+   "url": "https://github.com/valleyglacier/originpro-3d-suite",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 215,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "OriginPro — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.7.5).",
+   "topics": [
+    "3d-modeling",
+    "cad",
+    "originpro",
+    "originpro-2026",
+    "originpro-3d-suite",
+    "originpro-full"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 430.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.29: хвост 144.0 зв/сут против штатных 430.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-39",
+   "repo": "coilarete77088/output-movement-audio-x64",
+   "url": "https://github.com/coilarete77088/output-movement-audio-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 206,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Output Movement — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.6.1).",
+   "topics": [
+    "output",
+    "output-movement",
+    "output-movement-2026",
+    "output-movement-audio-suite",
+    "output-movement-audio-x64",
+    "output-movement-full"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 412.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.30: хвост 144.0 зв/сут против штатных 412.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-23",
+   "repo": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 120636,
+   "forks": 13456,
+   "open_issues": 26,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 223402,
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "topics": [
+    "ai",
+    "audiobook",
+    "cuda",
+    "dubbing",
+    "elevenlabs-alternative",
+    "huggingface"
+   ],
+   "signals": {
+    "age_days": 234.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.1,
+    "stars_per_day_recent": 89.4,
+    "lifetime_stars_per_day": 514.23,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.89,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.96,
+   "score_explain": [
+    "V=0.10: хвост 89.4 зв/сут против штатных 514.2 (x0)",
+    "N=0.2: репо 235 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.89 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-36",
+   "repo": "jack-saw/etabs-workstation",
+   "url": "https://github.com/jack-saw/etabs-workstation",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 231,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "ETABS — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.2).",
+   "topics": [
+    "3d-modeling",
+    "cad",
+    "etabs",
+    "etabs-2026",
+    "etabs-full",
+    "etabs-installer"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 462.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.96,
+   "score_explain": [
+    "V=0.27: хвост 144.0 зв/сут против штатных 462.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-37",
+   "repo": "swaggerfable5828/ansys-cad-x64",
+   "url": "https://github.com/swaggerfable5828/ansys-cad-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 243,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "ANSYS — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.1.7).",
+   "topics": [
+    "3d-modeling",
+    "ansys",
+    "ansys-2026",
+    "ansys-cad-x64",
+    "ansys-full",
+    "ansys-installer"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 486.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.95,
+   "score_explain": [
+    "V=0.26: хвост 144.0 зв/сут против штатных 486.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-01",
+   "repo": "oatraven/pro-tools-audio-x64",
+   "url": "https://github.com/oatraven/pro-tools-audio-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 787,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).",
+   "topics": [
+    "pro",
+    "pro-tools",
+    "pro-tools-2026",
+    "pro-tools-audio-suite",
+    "pro-tools-audio-x64",
+    "pro-tools-full"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 10,
+    "window_h": 0.0,
+    "stars_per_day_recent": 480.0,
+    "lifetime_stars_per_day": 1574.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.94,
+   "score_explain": [
+    "V=0.27: хвост 480.0 зв/сут против штатных 1574.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-04",
+   "repo": "ospreygrebe/blender-k-cycles-x64",
+   "url": "https://github.com/ospreygrebe/blender-k-cycles-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 185,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Blender K-Cycles — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.5.3).",
+   "topics": [
+    "blender",
+    "blender-k",
+    "blender-k-2026",
+    "blender-k-cycles",
+    "blender-k-cycles-full",
+    "blender-k-cycles-installer"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 0.0,
+    "stars_per_day_recent": 336.0,
+    "lifetime_stars_per_day": 370.0,
+    "acceleration": 0.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.92,
+   "score_explain": [
+    "V=0.65: хвост 336.0 зв/сут против штатных 370.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-14",
+   "repo": "BjornLester82/code-blocks-session-manager-x64",
+   "url": "https://github.com/BjornLester82/code-blocks-session-manager-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 525,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Code::Blocks — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.6.1).",
+   "topics": [
+    "ai-ide",
+    "code",
+    "code-blocks",
+    "code-blocks-2026",
+    "code-blocks-portable",
+    "code-blocks-pro"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 1050.0,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.87,
+   "score_explain": [
+    "V=0.17: хвост 192.0 зв/сут против штатных 1050.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-29",
+   "repo": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 123370,
+   "forks": 8333,
+   "open_issues": 38,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 105519,
+   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anti-slop",
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "signals": {
+    "age_days": 283.6,
+    "last_push_days_ago": 3,
+    "stars_in_window": 4,
+    "window_h": 3.3,
+    "stars_per_day_recent": 29.5,
+    "lifetime_stars_per_day": 435.03,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.83,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.86,
+   "score_explain": [
+    "V=0.04: хвост 29.5 зв/сут против штатных 435.0 (x0)",
+    "N=0.2: репо 284 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.83 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-27",
+   "repo": "Ebony-Vinyl/dsh-our-free-model",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 91158,
+   "forks": 2589,
+   "open_issues": 131,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 337812,
+   "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+   "topics": [
+    "ai-agents",
+    "deepseek",
+    "deepseek-harness",
+    "developer-tools",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "signals": {
+    "age_days": 66.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.5,
+    "stars_per_day_recent": 38.1,
+    "lifetime_stars_per_day": 1364.28,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.02: хвост 38.1 зв/сут против штатных 1364.3 (x0)",
+    "N=0.6: репо 67 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-06",
+   "repo": "trustno1-coder/VIctory-NVIDIA",
+   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 10168,
+   "forks": 3072,
+   "open_issues": 2051,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 16752,
+   "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+   "topics": [
+    "compatibility-layer",
+    "directx-12",
+    "dlss",
+    "frame-generation",
+    "nvidia",
+    "rust"
+   ],
+   "signals": {
+    "age_days": 4.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 3.8,
+    "stars_per_day_recent": 44.2,
+    "lifetime_stars_per_day": 2252.82,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.02: хвост 44.2 зв/сут против штатных 2252.8 (x0)",
+    "N=1.0: репо 5 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-03",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 146472,
+   "forks": 9390,
+   "open_issues": 10857,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3948883,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 258.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 3.8,
+    "stars_per_day_recent": 50.7,
+    "lifetime_stars_per_day": 566.95,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.73,
+   "score_explain": [
+    "V=0.05: хвост 50.7 зв/сут против штатных 566.9 (x0)",
+    "N=0.2: репо 258 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-18",
+   "repo": "vasilis56/winrar-pro",
+   "url": "https://github.com/vasilis56/winrar-pro",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 224,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "WinRAR — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.8.8).",
+   "topics": [
+    "portable-app",
+    "software",
+    "windows-10",
+    "windows-11",
+    "winrar",
+    "winrar-2026"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 448.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.66,
+   "score_explain": [
+    "V=0.36: хвост 192.0 зв/сут против штатных 448.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-21",
+   "repo": "tbrooks7453/emergency-hamburg-script-x64",
+   "url": "https://github.com/tbrooks7453/emergency-hamburg-script-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 246,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Emergency Hamburg — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.4.5).",
+   "topics": [
+    "emergency",
+    "emergency-hamburg",
+    "emergency-hamburg-autofarm",
+    "emergency-hamburg-roblox",
+    "emergency-hamburg-roblox-script",
+    "emergency-hamburg-script"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 492.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.64,
+   "score_explain": [
+    "V=0.33: хвост 192.0 зв/сут против штатных 492.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-13",
+   "repo": "basaltsugar/adobe-photoshop-2026-portable-x64",
+   "url": "https://github.com/basaltsugar/adobe-photoshop-2026-portable-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 270,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Adobe Photoshop 2026 — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.7.4).",
+   "topics": [
+    "adobe",
+    "adobe-photoshop",
+    "adobe-photoshop-2026",
+    "adobe-photoshop-2026-download",
+    "adobe-photoshop-2026-portable",
+    "adobe-photoshop-2026-portable-x64"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 540.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.61,
+   "score_explain": [
+    "V=0.30: хвост 192.0 зв/сут против штатных 540.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-38",
+   "repo": "quartz49916/output-thermal-studio-x64",
+   "url": "https://github.com/quartz49916/output-thermal-studio-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 208,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Output Thermal — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.9.1).",
+   "topics": [
+    "output",
+    "output-thermal",
+    "output-thermal-2026",
+    "output-thermal-full",
+    "output-thermal-portable",
+    "output-thermal-setup"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 416.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.61,
+   "score_explain": [
+    "V=0.30: хвост 144.0 зв/сут против штатных 416.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-30",
+   "repo": "packet3817/affinity-designer-2-portable",
+   "url": "https://github.com/packet3817/affinity-designer-2-portable",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 238,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Affinity Designer 2 — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.9.9).",
+   "topics": [
+    "affinity",
+    "affinity-designer",
+    "affinity-designer-2",
+    "affinity-designer-2-download",
+    "affinity-designer-2-portable",
+    "affinity-designer-2-setup"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 476.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.58,
+   "score_explain": [
+    "V=0.26: хвост 144.0 зв/сут против штатных 476.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-32",
+   "repo": "winfredswanson1916/camtasia-studio-utility",
+   "url": "https://github.com/winfredswanson1916/camtasia-studio-utility",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 234,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Camtasia Studio — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.6.6).",
+   "topics": [
+    "camtasia",
+    "camtasia-studio-2026",
+    "camtasia-studio-download",
+    "camtasia-studio-portable",
+    "camtasia-studio-setup",
+    "camtasia-studio-utility"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 468.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.58,
+   "score_explain": [
+    "V=0.27: хвост 144.0 зв/сут против штатных 468.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-33",
+   "repo": "golangspinlock/logic-pro-x-vst3",
+   "url": "https://github.com/golangspinlock/logic-pro-x-vst3",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 242,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Logic Pro X — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.4.8).",
+   "topics": [
+    "logic",
+    "logic-pro",
+    "logic-pro-2026",
+    "logic-pro-portable",
+    "logic-pro-pro",
+    "logic-pro-windows"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 484.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.57,
+   "score_explain": [
+    "V=0.26: хвост 144.0 зв/сут против штатных 484.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-40",
+   "repo": "seoyeond8289/izotope-trash-vst3-x64",
+   "url": "https://github.com/seoyeond8289/izotope-trash-vst3-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 249,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "iZotope Trash — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.7.6).",
+   "topics": [
+    "izotope",
+    "izotope-trash",
+    "izotope-trash-2026",
+    "izotope-trash-full",
+    "izotope-trash-portable",
+    "izotope-trash-pro"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 498.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.57,
+   "score_explain": [
+    "V=0.25: хвост 144.0 зв/сут против штатных 498.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-11",
+   "repo": "phillip3275/parallels-desktop-setup",
+   "url": "https://github.com/phillip3275/parallels-desktop-setup",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 461,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Parallels Desktop — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.5.2).",
+   "topics": [
+    "parallels",
+    "parallels-desktop",
+    "parallels-desktop-2026",
+    "parallels-desktop-download",
+    "parallels-desktop-portable",
+    "parallels-desktop-pro"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 922.0,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.51,
+   "score_explain": [
+    "V=0.19: хвост 192.0 зв/сут против штатных 922.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-20",
+   "repo": "kendrick4327/do-not-stop-script-x64",
+   "url": "https://github.com/kendrick4327/do-not-stop-script-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 478,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Do Not Stop. — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.7.4).",
+   "topics": [
+    "do",
+    "do-not",
+    "do-not-roblox",
+    "do-not-script",
+    "do-not-stop",
+    "do-not-stop-autofarm"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 956.0,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.5,
+   "score_explain": [
+    "V=0.18: хвост 192.0 зв/сут против штатных 956.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-31",
+   "repo": "Kristoferh37374/capture-one-pro-windows-x64",
+   "url": "https://github.com/Kristoferh37374/capture-one-pro-windows-x64",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 424,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Capture One Pro — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.8.9).",
+   "topics": [
+    "capture",
+    "capture-one",
+    "capture-one-2026",
+    "capture-one-portable",
+    "capture-one-pro",
+    "capture-one-pro-download"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 848.0,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.48,
+   "score_explain": [
+    "V=0.16: хвост 144.0 зв/сут против штатных 848.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261130-24",
+   "repo": "EchoStretch/kstuff-ng",
+   "url": "https://github.com/EchoStretch/kstuff-ng",
+   "first_seen_at": "2026-11-30T11:54:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 425,
+   "forks": 13,
+   "open_issues": 2,
+   "language": "C",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 614,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.3,
+    "stars_per_day_recent": 75.1,
+    "lifetime_stars_per_day": 850.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.42,
+   "score_explain": [
+    "V=0.08: хвост 75.1 зв/сут против штатных 850.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-11-30T15:54:51Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
