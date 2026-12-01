@@ -1,0 +1,2187 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-01T02:41:24Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-11-30-22",
+  "to": "2026-12-01-1",
+  "watch_events": 730,
+  "repos": 563,
+  "actors": 687,
+  "ring_accounts": 3,
+  "api_calls": 39,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261201-25",
+   "repo": "whitecircle/halo",
+   "url": "https://github.com/whitecircle/halo",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 1602,
+   "forks": 122,
+   "open_issues": 23,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 56216,
+   "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
+   "topics": [
+    "agent",
+    "async-rl",
+    "distributed-training",
+    "fine-tuning",
+    "grpo",
+    "large-language-models"
+   ],
+   "signals": {
+    "age_days": 96.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.5,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 16.59,
+    "acceleration": 8.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.28,
+   "score_explain": [
+    "V=1.36: хвост 144.0 зв/сут против штатных 16.6 (x9)",
+    "N=0.6: репо 97 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-19",
+   "repo": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+   "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 901,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 12955,
+   "description": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
+   "topics": [
+    "automation",
+    "c-plus-plus",
+    "cpp",
+    "debugging",
+    "desktop",
+    "developer-tools"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.5,
+    "stars_per_day_recent": 38.9,
+    "lifetime_stars_per_day": 559.76,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.92,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.09,
+   "score_explain": [
+    "V=0.07: хвост 38.9 зв/сут против штатных 559.8 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.92 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-04",
+   "repo": "Delta-0126/unity-game-modding-framework",
+   "url": "https://github.com/Delta-0126/unity-game-modding-framework",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 909,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C#",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6947,
+   "description": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows.",
+   "topics": [
+    "bepinex",
+    "csharp",
+    "dotnet",
+    "framework",
+    "game-development",
+    "game-modding"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 6,
+    "window_h": 0.6,
+    "stars_per_day_recent": 241.3,
+    "lifetime_stars_per_day": 538.88,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.03,
+   "score_explain": [
+    "V=0.37: хвост 241.3 зв/сут против штатных 538.9 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-26",
+   "repo": "prairie1034/risk-of-rain-2-bepinex-mod-pack",
+   "url": "https://github.com/prairie1034/risk-of-rain-2-bepinex-mod-pack",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 197,
+   "forks": 12,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Risk of Rain 2 BepInEx Pack, Risk of Rain 2 BepInEx Pack Download Free Windows x64, Risk of Rain 2 BepInEx Pack Pro Portable Studio Setup, Risk OF Rain 2 Bepinex Mod",
+   "topics": [
+    "download",
+    "free",
+    "of",
+    "portable",
+    "pro",
+    "rain"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 394.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.02,
+   "score_explain": [
+    "V=0.31: хвост 144.0 зв/сут против штатных 394.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-16",
+   "repo": "flux-3073/lua-code-formatter-windows",
+   "url": "https://github.com/flux-3073/lua-code-formatter-windows",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 864,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6368,
+   "description": "Free Windows Lua and Luau code formatter with automatic formatting, consistent style, and a simple desktop GUI.",
+   "topics": [
+    "automation",
+    "code-formatting",
+    "code-quality",
+    "desktop",
+    "desktop-app",
+    "developer-tools"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.3,
+    "stars_per_day_recent": 41.6,
+    "lifetime_stars_per_day": 533.18,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.98,
+   "score_explain": [
+    "V=0.08: хвост 41.6 зв/сут против штатных 533.2 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-21",
+   "repo": "Ivory-73/cyberpunk-2077-modding-framework",
+   "url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 885,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 27204,
+   "description": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
+   "topics": [
+    "automation",
+    "cyberpunk",
+    "cyberpunk2077",
+    "debugging",
+    "desktop",
+    "developer-tools"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.6,
+    "stars_per_day_recent": 37.2,
+    "lifetime_stars_per_day": 517.08,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.07: хвост 37.2 зв/сут против штатных 517.1 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-22",
+   "repo": "loop474/league-of-legends-client-toolkit",
+   "url": "https://github.com/loop474/league-of-legends-client-toolkit",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 895,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 12304,
+   "description": "Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows.",
+   "topics": [
+    "api",
+    "automation",
+    "desktop",
+    "electron",
+    "game-tools",
+    "gaming"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.7,
+    "stars_per_day_recent": 36.0,
+    "lifetime_stars_per_day": 556.45,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.06: хвост 36.0 зв/сут против штатных 556.5 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-29",
+   "repo": "ghost075364/luau-windows-runtime",
+   "url": "https://github.com/ghost075364/luau-windows-runtime",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 902,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6938,
+   "description": "Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.",
+   "topics": [
+    "asynchronous",
+    "automation",
+    "cli",
+    "command-line",
+    "cross-platform",
+    "developer-tools"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 40.9,
+    "lifetime_stars_per_day": 557.04,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.07: хвост 40.9 зв/сут против штатных 557.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-01",
+   "repo": "Wolf4377/directx-game-enhancer",
+   "url": "https://github.com/Wolf4377/directx-game-enhancer",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 870,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HLSL",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 18553,
+   "description": "Open-source DirectX game modding toolkit for shader replacement, HDR enhancements, overlays, and graphics customization on Windows.",
+   "topics": [
+    "cplusplus",
+    "developer-tools",
+    "directx",
+    "dx11",
+    "dx12",
+    "fps"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 7,
+    "window_h": 1.8,
+    "stars_per_day_recent": 91.7,
+    "lifetime_stars_per_day": 506.38,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.95,
+   "score_explain": [
+    "V=0.17: хвост 91.7 зв/сут против штатных 506.4 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-12",
+   "repo": "Rust517-hash/discord-client-customizer",
+   "url": "https://github.com/Rust517-hash/discord-client-customizer",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 733,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6600,
+   "description": "Free open-source Discord mod for Windows with custom themes, plugins, addons and desktop app personalization.",
+   "topics": [
+    "addons",
+    "betterdiscord",
+    "client-modification",
+    "customization",
+    "desktop",
+    "desktop-application"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 1.2,
+    "stars_per_day_recent": 79.7,
+    "lifetime_stars_per_day": 456.84,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.94,
+   "score_explain": [
+    "V=0.16: хвост 79.7 зв/сут против штатных 456.8 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-20",
+   "repo": "Soren6346/gta4-complete-edition-fixes",
+   "url": "https://github.com/Soren6346/gta4-complete-edition-fixes",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 884,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Assembly",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 197152,
+   "description": "Free GTA 4 PC fixes and enhancements for Grand Theft Auto IV and Episodes from Liberty City on Windows.",
+   "topics": [
+    "asi",
+    "bug-fixes",
+    "eflc",
+    "episodesfromlibertycity",
+    "game-enhancement",
+    "game-mods"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.5,
+    "stars_per_day_recent": 38.2,
+    "lifetime_stars_per_day": 511.91,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.93,
+   "score_explain": [
+    "V=0.07: хвост 38.2 зв/сут против штатных 511.9 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-14",
+   "repo": "plume133/titanfall-2-northstar-client",
+   "url": "https://github.com/plume133/titanfall-2-northstar-client",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 874,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Squirrel",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 122737,
+   "description": "Free open-source Titanfall 2 modding framework for custom multiplayer servers, community mods and dedicated server hosting on Windows.",
+   "topics": [
+    "community",
+    "cplusplus",
+    "cpp",
+    "game-development",
+    "game-mods",
+    "game-server"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.2,
+    "stars_per_day_recent": 43.4,
+    "lifetime_stars_per_day": 513.82,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.9,
+   "score_explain": [
+    "V=0.08: хвост 43.4 зв/сут против штатных 513.8 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-07",
+   "repo": "Luna44493/dwarf-fortress-tools",
+   "url": "https://github.com/Luna44493/dwarf-fortress-tools",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 882,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10055,
+   "description": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.",
+   "topics": [
+    "automation",
+    "developer-tools",
+    "dfhack",
+    "dwarf-fortress",
+    "game-development",
+    "game-mods"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 5,
+    "window_h": 2.1,
+    "stars_per_day_recent": 58.2,
+    "lifetime_stars_per_day": 521.97,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.89,
+   "score_explain": [
+    "V=0.11: хвост 58.2 зв/сут против штатных 522.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-24",
+   "repo": "willow58-lab/path-of-exile-price-checker",
+   "url": "https://github.com/willow58-lab/path-of-exile-price-checker",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 875,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 12412,
+   "description": "Free open-source Path of Exile trade tool for instant item price checking, market values and in-game overlays on Windows.",
+   "topics": [
+    "automation",
+    "desktop",
+    "electron",
+    "game-tools",
+    "gaming",
+    "javascript"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 3.4,
+    "stars_per_day_recent": 28.3,
+    "lifetime_stars_per_day": 522.78,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.05: хвост 28.3 зв/сут против штатных 522.8 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-03",
+   "repo": "onyx-411/discord-rich-presence-windows",
+   "url": "https://github.com/onyx-411/discord-rich-presence-windows",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 786,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5871,
+   "description": "Free Windows desktop app to share browser activity, music, videos and games through Discord Rich Presence.",
+   "topics": [
+    "browser-extension",
+    "chrome-extension",
+    "customization",
+    "desktop-app",
+    "discord",
+    "discord-integration"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 7,
+    "window_h": 3.0,
+    "stars_per_day_recent": 56.0,
+    "lifetime_stars_per_day": 490.94,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.11: хвост 56.0 зв/сут против штатных 490.9 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-06",
+   "repo": "QuixiAI/nvdriver",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 1891,
+   "forks": 173,
+   "open_issues": 19,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 67939,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 3.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 3.3,
+    "stars_per_day_recent": 43.5,
+    "lifetime_stars_per_day": 581.99,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.82,
+   "score_explain": [
+    "V=0.07: хвост 43.5 зв/сут против штатных 582.0 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-08",
+   "repo": "vigil58432/starfield-skyrim-fallout-mod-load-order-manager",
+   "url": "https://github.com/vigil58432/starfield-skyrim-fallout-mod-load-order-manager",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 867,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3635,
+   "description": "Free Windows mod load order optimizer for Starfield, Skyrim, Oblivion, Fallout and other Bethesda RPGs.",
+   "topics": [
+    "automation",
+    "desktop-application",
+    "elder-scrolls",
+    "fallout",
+    "fallout-3",
+    "fallout-4"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 5,
+    "window_h": 2.3,
+    "stars_per_day_recent": 52.5,
+    "lifetime_stars_per_day": 516.22,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-infra",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.79,
+   "score_explain": [
+    "V=0.10: хвост 52.5 зв/сут против штатных 516.2 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.48 -> PS-infra",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-28",
+   "repo": "grid576/windows-game-mod-manager",
+   "url": "https://github.com/grid576/windows-game-mod-manager",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 878,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 51399,
+   "description": "Free open-source Windows game mod manager for installing, organizing, sorting, and managing game mods and load orders.",
+   "topics": [
+    "desktop-app",
+    "electron",
+    "extensions",
+    "game-automation",
+    "game-development",
+    "game-mods"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.1,
+    "stars_per_day_recent": 67.5,
+    "lifetime_stars_per_day": 521.95,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.79,
+   "score_explain": [
+    "V=0.12: хвост 67.5 зв/сут против штатных 522.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-32",
+   "repo": "leaf7684/windows-modern-media-player",
+   "url": "https://github.com/leaf7684/windows-modern-media-player",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 1726,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C#",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 18804,
+   "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+   "topics": [
+    "audio-player",
+    "chromecast",
+    "csharp",
+    "desktop-app",
+    "dotnet",
+    "libvlc"
+   ],
+   "signals": {
+    "age_days": 3.5,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 2.0,
+    "stars_per_day_recent": 35.2,
+    "lifetime_stars_per_day": 498.34,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.79,
+   "score_explain": [
+    "V=0.07: хвост 35.2 зв/сут против штатных 498.3 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-02",
+   "repo": "Glyph209/multiworld-game-randomizer-windows",
+   "url": "https://github.com/Glyph209/multiworld-game-randomizer-windows",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 866,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 25114,
+   "description": "Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.",
+   "topics": [
+    "alttp",
+    "archipelago",
+    "automation",
+    "desktop",
+    "factorio",
+    "game-development"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 7,
+    "window_h": 2.7,
+    "stars_per_day_recent": 61.5,
+    "lifetime_stars_per_day": 518.6,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.11: хвост 61.5 зв/сут против штатных 518.6 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-18",
+   "repo": "xeno131747/unreal-engine-archive-explorer",
+   "url": "https://github.com/xeno131747/unreal-engine-archive-explorer",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 895,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C#",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 8278,
+   "description": "Free Windows Unreal Engine 4 & 5 archive viewer to browse PAK files, inspect game assets, preview 3D models and export textures.",
+   "topics": [
+    "desktop",
+    "dotnet",
+    "explorer",
+    "fortnite",
+    "gta-3",
+    "gta-san-andreas"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.4,
+    "stars_per_day_recent": 40.6,
+    "lifetime_stars_per_day": 554.02,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.07: хвост 40.6 зв/сут против штатных 554.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-27",
+   "repo": "Wangdev0/ebti",
+   "url": "https://github.com/Wangdev0/ebti",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 739,
+   "forks": 129,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1882,
+   "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+   "topics": [
+    "blockchain",
+    "cli",
+    "cryptocurrency",
+    "defi",
+    "ethereum",
+    "market-data"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.0,
+    "stars_per_day_recent": 70.4,
+    "lifetime_stars_per_day": 1478.0,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.05: хвост 70.4 зв/сут против штатных 1478.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-35",
+   "repo": "Orixnova3899/windows-screen-upscaler",
+   "url": "https://github.com/Orixnova3899/windows-screen-upscaler",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 876,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HLSL",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 13828,
+   "description": "Free open-source Windows 10/11 window upscaler with FSR, Anime4K, HLSL shaders and real-time GPU scaling.",
+   "topics": [
+    "anime4k",
+    "capture",
+    "cppwinrt",
+    "desktop",
+    "directx",
+    "fluent-design"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.7,
+    "stars_per_day_recent": 26.9,
+    "lifetime_stars_per_day": 511.1,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.05: хвост 26.9 зв/сут против штатных 511.1 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-17",
+   "repo": "Ivory153/path-of-exile-build-planner",
+   "url": "https://github.com/Ivory153/path-of-exile-build-planner",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 900,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Lua",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 318309,
+   "description": "Free offline Path of Exile build planner for skill trees, character stats, DPS calculations, items and theorycrafting on Windows.",
+   "topics": [
+    "arpg",
+    "build-planner",
+    "calculator",
+    "character-builds",
+    "desktop",
+    "game-development"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.3,
+    "stars_per_day_recent": 41.0,
+    "lifetime_stars_per_day": 537.09,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.07: хвост 41.0 зв/сут против штатных 537.1 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-31",
+   "repo": "nova70-svg/windows-game-mod-manager",
+   "url": "https://github.com/nova70-svg/windows-game-mod-manager",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 880,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6982,
+   "description": "Free open-source Windows game mod manager for organizing, installing and managing Skyrim, Fallout and PC game mods.",
+   "topics": [
+    "c-plus-plus",
+    "desktop-app",
+    "fallout",
+    "fallout-4",
+    "game-development",
+    "game-modding"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 37.3,
+    "lifetime_stars_per_day": 523.62,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-infra",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.76,
+   "score_explain": [
+    "V=0.07: хвост 37.3 зв/сут против штатных 523.6 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.48 -> PS-infra",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-09",
+   "repo": "Lab27682/rimworld-mod-manager-windows",
+   "url": "https://github.com/Lab27682/rimworld-mod-manager-windows",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 857,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 16215,
+   "description": "Free open-source RimWorld mod manager for Windows with automatic mod sorting, load order management, and mod organization.",
+   "topics": [
+    "desktop-app",
+    "game-development",
+    "game-mods",
+    "gaming",
+    "mod-manager",
+    "modding"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 5,
+    "window_h": 2.6,
+    "stars_per_day_recent": 45.8,
+    "lifetime_stars_per_day": 524.16,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.08: хвост 45.8 зв/сут против штатных 524.2 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-34",
+   "repo": "soren92/gta-classic-fixes-windows",
+   "url": "https://github.com/soren92/gta-classic-fixes-windows",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 881,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6262,
+   "description": "Free open-source GTA III, Vice City and San Andreas patch for Windows with stability fixes and compatibility improvements.",
+   "topics": [
+    "bugfixes",
+    "compatibility",
+    "cplusplus",
+    "cpp",
+    "directx",
+    "game-mods"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.3,
+    "stars_per_day_recent": 30.7,
+    "lifetime_stars_per_day": 511.02,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-infra",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.06: хвост 30.7 зв/сут против штатных 511.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.48 -> PS-infra",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-33",
+   "repo": "Willow-01409/windows-handheld-gaming-companion",
+   "url": "https://github.com/Willow-01409/windows-handheld-gaming-companion",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 908,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C#",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 44535,
+   "description": "Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools.",
+   "topics": [
+    "consoles",
+    "controller",
+    "desktop",
+    "dualsense",
+    "dualshock4",
+    "emulation"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.3,
+    "stars_per_day_recent": 31.3,
+    "lifetime_stars_per_day": 548.03,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.73,
+   "score_explain": [
+    "V=0.06: хвост 31.3 зв/сут против штатных 548.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-37",
+   "repo": "vigil-47/unified-game-library-launcher",
+   "url": "https://github.com/vigil-47/unified-game-library-launcher",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 881,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C#",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 11235,
+   "description": "Free open-source Windows game library manager and launcher for PC games, emulators, and gaming platforms.",
+   "topics": [
+    "csharp",
+    "customization",
+    "desktop",
+    "dotnet",
+    "emulation",
+    "emulator"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.8,
+    "stars_per_day_recent": 25.9,
+    "lifetime_stars_per_day": 544.97,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.72,
+   "score_explain": [
+    "V=0.05: хвост 25.9 зв/сут против штатных 545.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-11",
+   "repo": "frame3576/ultrakill-bepinex-mod-loader-pack",
+   "url": "https://github.com/frame3576/ultrakill-bepinex-mod-loader-pack",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 214,
+   "forks": 13,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9,
+   "description": "Ultrakill BepInEx Pack, Ultrakill BepInEx Pack Download Free Windows x64, Ultrakill BepInEx Pack Pro Portable Studio Setup, Ultrakill Bepinex Mod Loader",
+   "topics": [
+    "download",
+    "free",
+    "portable",
+    "pro",
+    "setup",
+    "ultrakill-bepinex-mod-loader-pack"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 428.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.37: хвост 192.0 зв/сут против штатных 428.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-39",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 147525,
+   "forks": 9458,
+   "open_issues": 10708,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3968925,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 259.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.3,
+    "stars_per_day_recent": 22.0,
+    "lifetime_stars_per_day": 569.67,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.02: хвост 22.0 зв/сут против штатных 569.7 (x0)",
+    "N=0.2: репо 259 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-15",
+   "repo": "Basil0879/steam-game-idler",
+   "url": "https://github.com/Basil0879/steam-game-idler",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 1764,
+   "forks": 0,
+   "open_issues": 1,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 13973,
+   "description": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows.",
+   "topics": [
+    "achievement-management",
+    "archisteamfarm",
+    "asf",
+    "automation",
+    "desktop",
+    "idle-master"
+   ],
+   "signals": {
+    "age_days": 7.2,
+    "last_push_days_ago": 7,
+    "stars_in_window": 4,
+    "window_h": 2.3,
+    "stars_per_day_recent": 42.3,
+    "lifetime_stars_per_day": 244.21,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.48,
+   "score_explain": [
+    "V=0.16: хвост 42.3 зв/сут против штатных 244.2 (x0)",
+    "N=1.0: репо 7 дн от роду",
+    "C=1.0: пуш 7 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-05",
+   "repo": "raven8546/directdraw-compatibility-wrapper",
+   "url": "https://github.com/raven8546/directdraw-compatibility-wrapper",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 883,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2889,
+   "description": "Free DirectDraw wrapper for Windows 10/11 that fixes classic game compatibility, adds windowed mode, upscaling and OpenGL rendering.",
+   "topics": [
+    "borderless",
+    "compatiblity",
+    "d3d9",
+    "ddraw",
+    "directdraw",
+    "directx"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 6,
+    "window_h": 2.8,
+    "stars_per_day_recent": 52.2,
+    "lifetime_stars_per_day": 514.9,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.43,
+   "score_explain": [
+    "V=0.10: хвост 52.2 зв/сут против штатных 514.9 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-36",
+   "repo": "readmet3xt-lab/foxhound",
+   "url": "https://github.com/readmet3xt-lab/foxhound",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 1829,
+   "forks": 267,
+   "open_issues": 157,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 2774,
+   "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+   "topics": [],
+   "signals": {
+    "age_days": 4.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.7,
+    "stars_per_day_recent": 26.7,
+    "lifetime_stars_per_day": 433.57,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.42,
+   "score_explain": [
+    "V=0.06: хвост 26.7 зв/сут против штатных 433.6 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-10",
+   "repo": "xeno646/windows-game-shader-injector",
+   "url": "https://github.com/xeno646/windows-game-shader-injector",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 853,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 7406,
+   "description": "Free open-source Windows game shader injector for DirectX, OpenGL and Vulkan post-processing effects.",
+   "topics": [
+    "compiler",
+    "computer-graphics",
+    "d3d11",
+    "d3d12",
+    "d3d9",
+    "game-development"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 5,
+    "window_h": 3.0,
+    "stars_per_day_recent": 39.4,
+    "lifetime_stars_per_day": 496.9,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.41,
+   "score_explain": [
+    "V=0.08: хвост 39.4 зв/сут против штатных 496.9 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-13",
+   "repo": "pixel273594/dungeon-keeper-open-source-rts",
+   "url": "https://github.com/pixel273594/dungeon-keeper-open-source-rts",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 887,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 15044,
+   "description": "Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay, modern graphics, multiplayer and mod support.",
+   "topics": [
+    "c-plus-plus",
+    "dungeon",
+    "dungeon-keeper",
+    "fan-expansion",
+    "game",
+    "game-development"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.1,
+    "stars_per_day_recent": 45.4,
+    "lifetime_stars_per_day": 534.82,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.41,
+   "score_explain": [
+    "V=0.08: хвост 45.4 зв/сут против штатных 534.8 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-30",
+   "repo": "Zero-978/open-source-rts-game-engine",
+   "url": "https://github.com/Zero-978/open-source-rts-game-engine",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 878,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C#",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 41085,
+   "description": "Free open-source RTS game engine for Windows featuring classic Command & Conquer, Red Alert and Dune 2000 gameplay.",
+   "topics": [
+    "command-and-conquer",
+    "cross-platform",
+    "csharp",
+    "dotnet",
+    "dune-2000",
+    "engine"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 40.7,
+    "lifetime_stars_per_day": 526.56,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.41,
+   "score_explain": [
+    "V=0.07: хвост 40.7 зв/сут против штатных 526.6 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-23",
+   "repo": "umbra527/windows-multi-store-game-launcher",
+   "url": "https://github.com/umbra527/windows-multi-store-game-launcher",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 899,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 21835,
+   "description": "Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libraries in one desktop app.",
+   "topics": [
+    "amazon-prime",
+    "cross-platform",
+    "desktop",
+    "electron",
+    "epic-games-launcher",
+    "epic-games-store"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.8,
+    "stars_per_day_recent": 33.7,
+    "lifetime_stars_per_day": 555.6,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.39,
+   "score_explain": [
+    "V=0.06: хвост 33.7 зв/сут против штатных 555.6 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261201-38",
+   "repo": "willowlab1083/roblox-enhanced-launcher",
+   "url": "https://github.com/willowlab1083/roblox-enhanced-launcher",
+   "first_seen_at": "2026-12-01T02:41:24Z",
+   "channel": "gh_archive_watch",
+   "stars": 891,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "C#",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 8091,
+   "description": "Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more.",
+   "topics": [
+    "csharp",
+    "customization",
+    "desktop",
+    "discord",
+    "dotnet",
+    "game-launcher"
+   ],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.9,
+    "stars_per_day_recent": 24.9,
+    "lifetime_stars_per_day": 548.74,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.38,
+   "score_explain": [
+    "V=0.04: хвост 24.9 зв/сут против штатных 548.7 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-01T06:41:24Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
