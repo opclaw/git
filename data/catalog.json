@@ -10706,7 +10706,7 @@
 "first_seen": "2026-11-01T09:27:00Z",
 "last_seen": "2026-11-29T06:16:29Z",
 "hits": 9,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "SaboteurImplode/Canva-Pro": {
@@ -10742,7 +10742,7 @@
 "first_seen": "2026-11-01T09:27:00Z",
 "last_seen": "2026-11-01T09:37:54Z",
 "hits": 2,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "anonymousjav/AvPlayRelease": {
@@ -10904,7 +10904,7 @@
 "first_seen": "2026-11-01T16:38:01Z",
 "last_seen": "2026-11-04T06:42:59Z",
 "hits": 3,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "l0ng-ai/openidea": {
@@ -11030,7 +11030,7 @@
 "first_seen": "2026-11-01T20:59:20Z",
 "last_seen": "2026-11-01T20:59:20Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "kornia/kornia": {
@@ -11048,7 +11048,7 @@
 "first_seen": "2026-11-01T20:59:20Z",
 "last_seen": "2026-11-01T20:59:20Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "sahenjp/RustXNG": {
@@ -11066,7 +11066,7 @@
 "first_seen": "2026-11-01T20:59:20Z",
 "last_seen": "2026-11-01T20:59:20Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "emanuele-em/kanzo": {
@@ -11228,7 +11228,7 @@
 "first_seen": "2026-11-02T00:33:55Z",
 "last_seen": "2026-11-02T00:33:55Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "ivankovic/omnidiff": {
@@ -11246,7 +11246,7 @@
 "first_seen": "2026-11-02T00:33:55Z",
 "last_seen": "2026-11-02T00:33:55Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "xiaomi-research/Xiaomi-OCR-0": {
@@ -11264,7 +11264,7 @@
 "first_seen": "2026-11-02T00:33:55Z",
 "last_seen": "2026-11-02T00:33:55Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "BEFORE-GPU-ENGINEERING/BEFORE-GPU-ENGINEERING": {
@@ -11282,7 +11282,7 @@
 "first_seen": "2026-11-02T00:33:55Z",
 "last_seen": "2026-11-02T00:33:55Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "huaxialucaicaizi/ai-startup-skills": {
@@ -11300,7 +11300,7 @@
 "first_seen": "2026-11-02T00:33:55Z",
 "last_seen": "2026-11-02T00:33:55Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "modelflare-ai/AnyModelBot": {
@@ -23151,19 +23151,19 @@
 "repo": "Eynnzerr/TelemetryCleaner",
 "url": "https://github.com/Eynnzerr/TelemetryCleaner",
 "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-"stars": 4091.0,
-"spd": 35.6,
-"score": 0.5,
+"stars": 4876.0,
+"spd": 45.7,
+"score": 0.53,
 "fit": 0.0,
 "risk": 0.0,
 "ps": "PS-unknown",
 "license": "MIT",
 "language": "Kotlin",
 "first_seen": "2026-11-15T08:15:57Z",
-"last_seen": "2026-11-29T15:47:49Z",
-"hits": 4,
+"last_seen": "2026-12-02T02:03:24Z",
+"hits": 5,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "actionhero/keryx": {
 "repo": "actionhero/keryx",
@@ -23349,7 +23349,7 @@
 "repo": "elementalsouls/Claude-BugHunter",
 "url": "https://github.com/elementalsouls/Claude-BugHunter",
 "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
-"stars": 30514.0,
+"stars": 31824.0,
 "spd": 144.0,
 "score": 1.71,
 "fit": 0.76,
@@ -23358,8 +23358,8 @@
 "license": "MIT",
 "language": "Python",
 "first_seen": "2026-11-15T15:47:34Z",
-"last_seen": "2026-12-01T05:59:52Z",
-"hits": 39,
+"last_seen": "2026-12-02T02:03:24Z",
+"hits": 40,
 "in_tg": true,
 "status": "active"
 },
@@ -39476,18 +39476,18 @@
 "readmet3xt-lab/foxhound": {
 "repo": "readmet3xt-lab/foxhound",
 "url": "https://github.com/readmet3xt-lab/foxhound",
-"description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
-"stars": 1829,
-"spd": 26.7,
-"score": 0.42,
-"fit": 0.0,
+"description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. ",
+"stars": 2824.0,
+"spd": 102.5,
+"score": 0.9,
+"fit": 0.5,
 "risk": 0.0,
-"ps": "PS-unknown",
+"ps": "PS-ml",
 "license": "GPL-3.0",
 "language": "Rust",
 "first_seen": "2026-12-01T02:41:37Z",
-"last_seen": "2026-12-01T02:41:37Z",
-"hits": 1,
+"last_seen": "2026-12-02T02:03:24Z",
+"hits": 2,
 "in_tg": false,
 "status": "new"
 },
@@ -39669,6 +39669,24 @@
 "last_seen": "2026-12-01T21:36:30Z",
 "hits": 1,
 "in_tg": false,
+"status": "new"
+},
+"margelo/nitro-ui": {
+"repo": "margelo/nitro-ui",
+"url": "https://github.com/margelo/nitro-ui",
+"description": "Build native iOS and Android apps with React and TypeScript.",
+"stars": 691,
+"spd": 44.6,
+"score": 1.86,
+"fit": 0.83,
+"risk": 0.0,
+"ps": "PS-web",
+"license": "MIT",
+"language": "TypeScript",
+"first_seen": "2026-12-02T02:03:24Z",
+"last_seen": "2026-12-02T02:03:24Z",
+"hits": 1,
+"in_tg": true,
 "status": "new"
 }
 }

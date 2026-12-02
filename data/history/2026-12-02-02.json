@@ -1,0 +1,227 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-02T02:03:20Z",
+ "window": {
+  "hours": 3,
+  "from": "2026-12-01-22",
+  "to": "2026-12-02-0",
+  "watch_events": 361,
+  "repos": 342,
+  "actors": 340,
+  "ring_accounts": 2,
+  "api_calls": 4,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261202-04",
+   "repo": "margelo/nitro-ui",
+   "url": "https://github.com/margelo/nitro-ui",
+   "first_seen_at": "2026-12-02T02:03:20Z",
+   "channel": "gh_archive_watch",
+   "stars": 691,
+   "forks": 11,
+   "open_issues": 234,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 104506,
+   "description": "Build native iOS and Android apps with React and TypeScript.",
+   "topics": [
+    "android",
+    "ios",
+    "mobile",
+    "native",
+    "nitro",
+    "react"
+   ],
+   "signals": {
+    "age_days": 76.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 44.6,
+    "lifetime_stars_per_day": 9.05,
+    "acceleration": 4.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.83,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.86,
+   "score_explain": [
+    "V=1.07: хвост 44.6 зв/сут против штатных 9.1 (x5)",
+    "N=0.6: репо 76 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.83 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-02T06:03:20Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261202-02",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "first_seen_at": "2026-12-02T02:03:20Z",
+   "channel": "gh_archive_watch",
+   "stars": 31824,
+   "forks": 3221,
+   "open_issues": 40,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5441,
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd"
+   ],
+   "signals": {
+    "age_days": 210.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.5,
+    "stars_per_day_recent": 38.6,
+    "lifetime_stars_per_day": 151.1,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.9,
+   "score_explain": [
+    "V=0.14: хвост 38.6 зв/сут против штатных 151.1 (x0)",
+    "N=0.2: репо 211 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-02T06:03:20Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261202-03",
+   "repo": "readmet3xt-lab/foxhound",
+   "url": "https://github.com/readmet3xt-lab/foxhound",
+   "first_seen_at": "2026-12-02T02:03:20Z",
+   "channel": "gh_archive_watch",
+   "stars": 2824,
+   "forks": 424,
+   "open_issues": 300,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 4089,
+   "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+   "topics": [],
+   "signals": {
+    "age_days": 5.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.7,
+    "stars_per_day_recent": 102.5,
+    "lifetime_stars_per_day": 543.91,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.9,
+   "score_explain": [
+    "V=0.17: хвост 102.5 зв/сут против штатных 543.9 (x0)",
+    "N=1.0: репо 5 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-02T06:03:20Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261202-01",
+   "repo": "Eynnzerr/TelemetryCleaner",
+   "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+   "first_seen_at": "2026-12-02T02:03:20Z",
+   "channel": "gh_archive_watch",
+   "stars": 4876,
+   "forks": 299,
+   "open_issues": 6,
+   "language": "Kotlin",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1329,
+   "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+   "topics": [],
+   "signals": {
+    "age_days": 20.8,
+    "last_push_days_ago": 4,
+    "stars_in_window": 4,
+    "window_h": 2.1,
+    "stars_per_day_recent": 45.7,
+    "lifetime_stars_per_day": 234.22,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.53,
+   "score_explain": [
+    "V=0.18: хвост 45.7 зв/сут против штатных 234.2 (x0)",
+    "N=1.0: репо 21 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-02T06:03:20Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
