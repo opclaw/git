@@ -1,0 +1,738 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-05T01:56:25Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-04-21",
+  "to": "2026-12-05-0",
+  "watch_events": 652,
+  "repos": 564,
+  "actors": 543,
+  "ring_accounts": 7,
+  "api_calls": 13,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261205-09",
+   "repo": "iffiX/neutrino",
+   "url": "https://github.com/iffiX/neutrino",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 244,
+   "forks": 16,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 227371,
+   "description": "Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat bots and local models all integrated together. Install and use them from your phone or laptop anywhere.",
+   "topics": [
+    "ai-coding",
+    "ai-gateway",
+    "ai-tools",
+    "astrbot",
+    "claude-code",
+    "cliproxyapi"
+   ],
+   "signals": {
+    "age_days": 96.9,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 49.1,
+    "lifetime_stars_per_day": 2.52,
+    "acceleration": 19.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.47,
+   "score_explain": [
+    "V=1.81: хвост 49.1 зв/сут против штатных 2.5 (x20)",
+    "N=0.6: репо 97 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-06",
+   "repo": "Superdib9/tenorshare-4ukey-utility",
+   "url": "https://github.com/Superdib9/tenorshare-4ukey-utility",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 119,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 405,
+   "description": "Tenorshare 4Ukey Utility: Desktop Device Access Recovery and Credential Reset Tool",
+   "topics": [
+    "4ukey-accessibility-features",
+    "4ukey-for-windows",
+    "4ukey-password-reset-windows",
+    "4ukey-setup-2026",
+    "access-locked-windows-device",
+    "developer-tools"
+   ],
+   "signals": {
+    "age_days": 3.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 61.9,
+    "lifetime_stars_per_day": 32.7,
+    "acceleration": 1.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.87,
+   "score_explain": [
+    "V=1.06: хвост 61.9 зв/сут против штатных 32.7 (x2)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-03",
+   "repo": "khanlaraslanov40-arch/opus-clip-pro",
+   "url": "https://github.com/khanlaraslanov40-arch/opus-clip-pro",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 120,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 316,
+   "description": "Opus Clip Pro: Long Video to Short Clips Workflow for Windows",
+   "topics": [
+    "desktop-app",
+    "opus-clip-pro-2026-free",
+    "productivity",
+    "software",
+    "software-engineering",
+    "windows"
+   ],
+   "signals": {
+    "age_days": 4.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.6,
+    "stars_per_day_recent": 36.7,
+    "lifetime_stars_per_day": 27.96,
+    "acceleration": 1.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.66,
+   "score_explain": [
+    "V=0.84: хвост 36.7 зв/сут против штатных 28.0 (x1)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-08",
+   "repo": "rudidesi/pdf2docx-service",
+   "url": "https://github.com/rudidesi/pdf2docx-service",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 117,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 313,
+   "description": "PDF2Docx Service: HTTP Converter Source for Transformations",
+   "topics": [
+    "pdf-to-word",
+    "pdf-to-word-conversion-windows",
+    "pdf-to-word-converter",
+    "pdf-to-word-converter-windows",
+    "pdf-to-word-export-windows",
+    "pdf-to-word-file-converter-windows"
+   ],
+   "signals": {
+    "age_days": 4.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.4,
+    "stars_per_day_recent": 51.2,
+    "lifetime_stars_per_day": 27.28,
+    "acceleration": 1.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.63,
+   "score_explain": [
+    "V=1.06: хвост 51.2 зв/сут против штатных 27.3 (x2)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-11",
+   "repo": "sojibshouravm-coder/readcube-papers",
+   "url": "https://github.com/sojibshouravm-coder/readcube-papers",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 118,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 310,
+   "description": "Readcube Papers: Searchable PDF and Citation Management with Annotation and Word Integration",
+   "topics": [
+    "desktop-app",
+    "papers",
+    "software",
+    "software-engineering",
+    "windows",
+    "windows-10"
+   ],
+   "signals": {
+    "age_days": 4.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 47.4,
+    "lifetime_stars_per_day": 27.52,
+    "acceleration": 1.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-infra",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.6,
+   "score_explain": [
+    "V=1.00: хвост 47.4 зв/сут против штатных 27.5 (x2)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-infra",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-12",
+   "repo": "alexanderwagner-star/bricscad-v24-platinum",
+   "url": "https://github.com/alexanderwagner-star/bricscad-v24-platinum",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 118,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 324,
+   "description": "Bricscad V24 Platinum: DWG and 3D Modeling with Direct Tools, Sheet Sets, LISP Automation for Window",
+   "topics": [
+    "bricscad",
+    "desktop-app",
+    "software",
+    "software-engineering",
+    "windows",
+    "windows-10"
+   ],
+   "signals": {
+    "age_days": 4.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.0,
+    "stars_per_day_recent": 35.8,
+    "lifetime_stars_per_day": 27.42,
+    "acceleration": 1.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.47,
+   "score_explain": [
+    "V=0.84: хвост 35.8 зв/сут против штатных 27.4 (x1)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-10",
+   "repo": "limuelrotante11212006/dropit-filer",
+   "url": "https://github.com/limuelrotante11212006/dropit-filer",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 119,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 316,
+   "description": "Dropit Filer: Automated Rule-Based File Organization for Windows 10/11",
+   "topics": [
+    "desktop-app",
+    "productivity",
+    "software",
+    "software-engineering",
+    "windows",
+    "windows-10"
+   ],
+   "signals": {
+    "age_days": 4.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 48.5,
+    "lifetime_stars_per_day": 27.69,
+    "acceleration": 1.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.18,
+   "lead_score": 1.37,
+   "score_explain": [
+    "V=1.01: хвост 48.5 зв/сут против штатных 27.7 (x2)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-05",
+   "repo": "MainAcc12321/speccy-pro-hardware-scanner",
+   "url": "https://github.com/MainAcc12321/speccy-pro-hardware-scanner",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 118,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 308,
+   "description": "Speccy Pro Hardware Scanner: Component Telemetry, Thermal and SMART Reporting for Windows 10/11",
+   "topics": [
+    "desktop-app",
+    "productivity",
+    "software",
+    "software-engineering",
+    "windows",
+    "windows-10"
+   ],
+   "signals": {
+    "age_days": 4.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.1,
+    "stars_per_day_recent": 62.8,
+    "lifetime_stars_per_day": 27.53,
+    "acceleration": 2.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.18,
+   "lead_score": 1.27,
+   "score_explain": [
+    "V=1.19: хвост 62.8 зв/сут против штатных 27.5 (x2)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-sec",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-02",
+   "repo": "Yazhinids28/polyverse-i-wish",
+   "url": "https://github.com/Yazhinids28/polyverse-i-wish",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 119,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 240,
+   "description": "Polyverse I Wish: Friendly wishlists with gift ideas, claim tracking, and group gifts, shown with sc",
+   "topics": [
+    "desktop-app",
+    "productivity",
+    "software",
+    "software-engineering",
+    "windows",
+    "windows-10"
+   ],
+   "signals": {
+    "age_days": 4.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.6,
+    "stars_per_day_recent": 37.4,
+    "lifetime_stars_per_day": 27.73,
+    "acceleration": 1.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.25
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.14,
+   "lead_score": 1.1,
+   "score_explain": [
+    "V=0.85: хвост 37.4 зв/сут против штатных 27.7 (x1)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.14: self-star 0.0, кольца 0.25"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-13",
+   "repo": "fenixlordov-tech/acrobat-pro-pdf-editor",
+   "url": "https://github.com/fenixlordov-tech/acrobat-pro-pdf-editor",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 118,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 401,
+   "description": "Acrobat Pro PDF Editor for Windows: Text and Image Editing, Conversion, OCR, Forms, Document Protect",
+   "topics": [
+    "acrobat",
+    "acrobat-editor",
+    "acrobat-for-free-2026",
+    "acrobat-no-limits",
+    "acrobat-pdf",
+    "acrobat-pro-dc-key"
+   ],
+   "signals": {
+    "age_days": 3.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.2,
+    "stars_per_day_recent": 32.8,
+    "lifetime_stars_per_day": 32.29,
+    "acceleration": 1.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.18,
+   "lead_score": 1.01,
+   "score_explain": [
+    "V=0.70: хвост 32.8 зв/сут против штатных 32.3 (x1)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-01",
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 7798,
+   "forks": 642,
+   "open_issues": 88,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 9632,
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "signals": {
+    "age_days": 2.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 1.8,
+    "stars_per_day_recent": 66.7,
+    "lifetime_stars_per_day": 3354.66,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.94,
+   "score_explain": [
+    "V=0.02: хвост 66.7 зв/сут против штатных 3354.7 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-07",
+   "repo": "janestreet/agent_skills",
+   "url": "https://github.com/janestreet/agent_skills",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 16050,
+   "forks": 1072,
+   "open_issues": 4,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4,
+   "description": "Agent skills",
+   "topics": [],
+   "signals": {
+    "age_days": 31.4,
+    "last_push_days_ago": 4,
+    "stars_in_window": 3,
+    "window_h": 1.3,
+    "stars_per_day_recent": 57.4,
+    "lifetime_stars_per_day": 511.48,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.87,
+   "score_explain": [
+    "V=0.11: хвост 57.4 зв/сут против штатных 511.5 (x0)",
+    "N=1.0: репо 31 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-04",
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "first_seen_at": "2026-12-05T01:56:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 133496,
+   "forks": 14651,
+   "open_issues": 303,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2075,
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page"
+   ],
+   "signals": {
+    "age_days": 248.4,
+    "last_push_days_ago": 2,
+    "stars_in_window": 4,
+    "window_h": 3.3,
+    "stars_per_day_recent": 29.0,
+    "lifetime_stars_per_day": 537.45,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.64,
+   "score_explain": [
+    "V=0.03: хвост 29.0 зв/сут против штатных 537.4 (x0)",
+    "N=0.2: репо 248 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T05:56:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
