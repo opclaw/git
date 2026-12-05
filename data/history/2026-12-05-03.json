@@ -1,0 +1,400 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-05T03:26:06Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-04-23",
+  "to": "2026-12-05-2",
+  "watch_events": 686,
+  "repos": 632,
+  "actors": 624,
+  "ring_accounts": 2,
+  "api_calls": 7,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261205-04",
+   "repo": "MisaZhu/ewokos",
+   "url": "https://github.com/MisaZhu/ewokos",
+   "first_seen_at": "2026-12-05T03:26:06Z",
+   "channel": "gh_archive_watch",
+   "stars": 1060,
+   "forks": 630,
+   "open_issues": 2,
+   "language": "C",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 288548,
+   "description": "A microkernel os for edge computing and AI, well ported on many platforms",
+   "topics": [],
+   "signals": {
+    "age_days": 3211.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 0.33,
+    "acceleration": 288.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.64,
+   "score_explain": [
+    "V=3.40: хвост 144.0 зв/сут против штатных 0.3 (x288)",
+    "N=0.2: репо 3212 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T07:26:06Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-07",
+   "repo": "iffiX/neutrino",
+   "url": "https://github.com/iffiX/neutrino",
+   "first_seen_at": "2026-12-05T03:26:06Z",
+   "channel": "gh_archive_watch",
+   "stars": 252,
+   "forks": 17,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 227371,
+   "description": "Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat bots and local models all integrated together. Install and use them from your phone or laptop anywhere.",
+   "topics": [
+    "ai-coding",
+    "ai-gateway",
+    "ai-tools",
+    "astrbot",
+    "claude-code",
+    "cliproxyapi"
+   ],
+   "signals": {
+    "age_days": 97.0,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 49.1,
+    "lifetime_stars_per_day": 2.6,
+    "acceleration": 18.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.45,
+   "score_explain": [
+    "V=1.79: хвост 49.1 зв/сут против штатных 2.6 (x19)",
+    "N=0.6: репо 97 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T07:26:06Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-05",
+   "repo": "keklick1337/silent-hill-pc",
+   "url": "https://github.com/keklick1337/silent-hill-pc",
+   "first_seen_at": "2026-12-05T03:26:06Z",
+   "channel": "gh_archive_watch",
+   "stars": 317,
+   "forks": 80,
+   "open_issues": 1,
+   "language": "C++",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 15634,
+   "description": "A from-scratch engine that plays Silent Hill",
+   "topics": [
+    "konami",
+    "port",
+    "silent-hill",
+    "silenthill"
+   ],
+   "signals": {
+    "age_days": 11.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 28.22,
+    "acceleration": 5.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.99,
+   "score_explain": [
+    "V=1.81: хвост 144.0 зв/сут против штатных 28.2 (x5)",
+    "N=1.0: репо 11 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T07:26:06Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-06",
+   "repo": "VUILabsAI/Luna-Translator",
+   "url": "https://github.com/VUILabsAI/Luna-Translator",
+   "first_seen_at": "2026-12-05T03:26:06Z",
+   "channel": "gh_archive_watch",
+   "stars": 3808,
+   "forks": 33,
+   "open_issues": 5,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 5510,
+   "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+   "topics": [
+    "live-captions",
+    "live-translation",
+    "real-time-translation",
+    "simultaneous-interpretation",
+    "simultaneous-translation",
+    "speech-to-speech-translation"
+   ],
+   "signals": {
+    "age_days": 37.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.0,
+    "stars_per_day_recent": 72.0,
+    "lifetime_stars_per_day": 100.93,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.33,
+   "score_explain": [
+    "V=0.54: хвост 72.0 зв/сут против штатных 100.9 (x1)",
+    "N=1.0: репо 38 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T07:26:06Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-03",
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "first_seen_at": "2026-12-05T03:26:06Z",
+   "channel": "gh_archive_watch",
+   "stars": 7923,
+   "forks": 647,
+   "open_issues": 88,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 9632,
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "signals": {
+    "age_days": 2.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.7,
+    "stars_per_day_recent": 25.7,
+    "lifetime_stars_per_day": 3319.5,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.93,
+   "score_explain": [
+    "V=0.01: хвост 25.7 зв/сут против штатных 3319.5 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T07:26:06Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-02",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-05T03:26:06Z",
+   "channel": "gh_archive_watch",
+   "stars": 156665,
+   "forks": 10063,
+   "open_issues": 10927,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4392918,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 263.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.1,
+    "stars_per_day_recent": 31.4,
+    "lifetime_stars_per_day": 595.69,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.71,
+   "score_explain": [
+    "V=0.03: хвост 31.4 зв/сут против штатных 595.7 (x0)",
+    "N=0.2: репо 263 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T07:26:06Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-01",
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "first_seen_at": "2026-12-05T03:26:06Z",
+   "channel": "gh_archive_watch",
+   "stars": 133566,
+   "forks": 14656,
+   "open_issues": 303,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2075,
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page"
+   ],
+   "signals": {
+    "age_days": 248.5,
+    "last_push_days_ago": 2,
+    "stars_in_window": 4,
+    "window_h": 1.2,
+    "stars_per_day_recent": 77.0,
+    "lifetime_stars_per_day": 537.6,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.69,
+   "score_explain": [
+    "V=0.08: хвост 77.0 зв/сут против штатных 537.6 (x0)",
+    "N=0.2: репо 248 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T07:26:06Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
