@@ -1,0 +1,549 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-05T19:24:28Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-05-15",
+  "to": "2026-12-05-18",
+  "watch_events": 637,
+  "repos": 571,
+  "actors": 609,
+  "ring_accounts": 0,
+  "api_calls": 10,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261205-06",
+   "repo": "JackdawCondense33/exitlag",
+   "url": "https://github.com/JackdawCondense33/exitlag",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 192,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 668,
+   "description": "Exitlag 3.1, pre-configured environment for seamless desktop software utility deployment in 2026.",
+   "topics": [
+    "arma3",
+    "exit-lag-30-days-trial-update",
+    "exitlag-full-booster",
+    "exitlag-guide",
+    "exitlag-install",
+    "exitlag-setup"
+   ],
+   "signals": {
+    "age_days": 166.0,
+    "last_push_days_ago": 4,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 1.16,
+    "acceleration": 166.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.25,
+   "score_explain": [
+    "V=3.07: хвост 192.0 зв/сут против штатных 1.2 (x166)",
+    "N=0.6: репо 166 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-01",
+   "repo": "awarexone/AXguard",
+   "url": "https://github.com/awarexone/AXguard",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 824,
+   "forks": 130,
+   "open_issues": 5,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1561,
+   "description": "Open-source AI security tool to scan and fix vulnerabilities in your vibe-coded projects before you ship. AXguard by AwareXone.",
+   "topics": [
+    "ai-agent-security",
+    "ai-penetration-testing",
+    "ai-security",
+    "application-security",
+    "appsec",
+    "awarexone"
+   ],
+   "signals": {
+    "age_days": 82.1,
+    "last_push_days_ago": 32,
+    "stars_in_window": 9,
+    "window_h": 3.0,
+    "stars_per_day_recent": 71.0,
+    "lifetime_stars_per_day": 10.04,
+    "acceleration": 7.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.89,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.0,
+   "score_explain": [
+    "V=1.25: хвост 71.0 зв/сут против штатных 10.0 (x7)",
+    "N=0.6: репо 82 дн от роду",
+    "C=0.0: пуш 32 дн назад",
+    "fit=0.89 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-07",
+   "repo": "microsoft/FreeHand",
+   "url": "https://github.com/microsoft/FreeHand",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 2345,
+   "forks": 182,
+   "open_issues": 65,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 11039,
+   "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+   "topics": [
+    "agent-harness",
+    "agentopt",
+    "ai-agents",
+    "cli",
+    "coding-agent",
+    "llm-agents"
+   ],
+   "signals": {
+    "age_days": 18.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.1,
+    "stars_per_day_recent": 31.2,
+    "lifetime_stars_per_day": 127.25,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.3,
+   "score_explain": [
+    "V=0.22: хвост 31.2 зв/сут против штатных 127.2 (x0)",
+    "N=1.0: репо 18 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-05",
+   "repo": "xerj-org/xerj",
+   "url": "https://github.com/xerj-org/xerj",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 23944,
+   "forks": 1398,
+   "open_issues": 141,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 611664,
+   "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+   "topics": [
+    "agent-memory",
+    "ai-agents",
+    "bm25",
+    "claude-code",
+    "cli",
+    "code-search"
+   ],
+   "signals": {
+    "age_days": 158.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 2.6,
+    "stars_per_day_recent": 45.8,
+    "lifetime_stars_per_day": 150.95,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.15,
+   "score_explain": [
+    "V=0.16: хвост 45.8 зв/сут против штатных 151.0 (x0)",
+    "N=0.6: репо 159 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-03",
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 5321,
+   "forks": 503,
+   "open_issues": 15,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 91,
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "topics": [],
+   "signals": {
+    "age_days": 140.2,
+    "last_push_days_ago": 42,
+    "stars_in_window": 6,
+    "window_h": 2.5,
+    "stars_per_day_recent": 56.6,
+    "lifetime_stars_per_day": 37.95,
+    "acceleration": 1.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.07,
+   "score_explain": [
+    "V=0.55: хвост 56.6 зв/сут против штатных 37.9 (x1)",
+    "N=0.6: репо 140 дн от роду",
+    "C=0.0: пуш 42 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-08",
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 5146,
+   "forks": 181,
+   "open_issues": 59,
+   "language": "Rust",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 45250,
+   "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "topics": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows"
+   ],
+   "signals": {
+    "age_days": 54.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 37.0,
+    "lifetime_stars_per_day": 94.77,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.92,
+   "score_explain": [
+    "V=0.33: хвост 37.0 зв/сут против штатных 94.8 (x0)",
+    "N=0.6: репо 54 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-04",
+   "repo": "openai/mcpfs",
+   "url": "https://github.com/openai/mcpfs",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 1230,
+   "forks": 58,
+   "open_issues": 1,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 121,
+   "description": "MCP Filesystem Tools",
+   "topics": [],
+   "signals": {
+    "age_days": 3.9,
+    "last_push_days_ago": 3,
+    "stars_in_window": 6,
+    "window_h": 3.5,
+    "stars_per_day_recent": 40.9,
+    "lifetime_stars_per_day": 319.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.86,
+   "score_explain": [
+    "V=0.12: хвост 40.9 зв/сут против штатных 319.0 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-02",
+   "repo": "gamingwithhomie/larp",
+   "url": "https://github.com/gamingwithhomie/larp",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 786,
+   "forks": 121,
+   "open_issues": 90,
+   "language": "HLSL",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 8569,
+   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 2.7,
+    "stars_per_day_recent": 71.1,
+    "lifetime_stars_per_day": 1572.0,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.76,
+   "score_explain": [
+    "V=0.04: хвост 71.1 зв/сут против штатных 1572.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-09",
+   "repo": "VGLALALA/ReVictory-RDNA3",
+   "url": "https://github.com/VGLALALA/ReVictory-RDNA3",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 232,
+   "forks": 54,
+   "open_issues": 39,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 119324,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 3.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.3,
+    "stars_per_day_recent": 31.7,
+    "lifetime_stars_per_day": 60.31,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.42: хвост 31.7 зв/сут против штатных 60.3 (x1)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261205-10",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-05T19:24:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 158040,
+   "forks": 10185,
+   "open_issues": 11103,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4421412,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 263.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.0,
+    "stars_per_day_recent": 24.4,
+    "lifetime_stars_per_day": 599.4,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.02: хвост 24.4 зв/сут против штатных 599.4 (x0)",
+    "N=0.2: репо 264 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-05T23:24:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
