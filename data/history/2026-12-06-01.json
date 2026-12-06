@@ -1,0 +1,381 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-06T01:47:40Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-05-21",
+  "to": "2026-12-06-0",
+  "watch_events": 521,
+  "repos": 474,
+  "actors": 482,
+  "ring_accounts": 1,
+  "api_calls": 7,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261206-05",
+   "repo": "EmblemWarlock/roblox-shadow",
+   "url": "https://github.com/EmblemWarlock/roblox-shadow",
+   "first_seen_at": "2026-12-06T01:47:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 203,
+   "forks": 27,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 94,
+   "description": "PHANTOM 2026 — Roblox tool pack featuring aimbot, \"ESP and full skin changer\", with optimized GPU-friendly visuals.",
+   "topics": [
+    "directx-11",
+    "directx-12",
+    "hack",
+    "keyless",
+    "roblox",
+    "roblox-afk-farm"
+   ],
+   "signals": {
+    "age_days": 11.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.3,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 17.62,
+    "acceleration": 8.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.82,
+   "score_explain": [
+    "V=2.22: хвост 144.0 зв/сут против штатных 17.6 (x8)",
+    "N=1.0: репо 12 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T05:47:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-06",
+   "repo": "ArcherEsteem/GTA6-Vice-City-PC-Port",
+   "url": "https://github.com/ArcherEsteem/GTA6-Vice-City-PC-Port",
+   "first_seen_at": "2026-12-06T01:47:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 112,
+   "forks": 27,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 5,
+   "description": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input, and runtime compatibility.",
+   "topics": [
+    "controller-support",
+    "game-porting",
+    "grand-theft-auto-6",
+    "graphics-optimization",
+    "gta-vi",
+    "gta6"
+   ],
+   "signals": {
+    "age_days": 3.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 45.3,
+    "lifetime_stars_per_day": 29.82,
+    "acceleration": 1.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-infra",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.26,
+   "score_explain": [
+    "V=0.92: хвост 45.3 зв/сут против штатных 29.8 (x2)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-infra",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T05:47:40Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-02",
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "first_seen_at": "2026-12-06T01:47:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 9870,
+   "forks": 790,
+   "open_issues": 141,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 10686,
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "signals": {
+    "age_days": 3.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 1.7,
+    "stars_per_day_recent": 100.7,
+    "lifetime_stars_per_day": 2974.29,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.95,
+   "score_explain": [
+    "V=0.03: хвост 100.7 зв/сут против штатных 2974.3 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T05:47:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-03",
+   "repo": "openai/mcpfs",
+   "url": "https://github.com/openai/mcpfs",
+   "first_seen_at": "2026-12-06T01:47:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 1726,
+   "forks": 85,
+   "open_issues": 24,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 121,
+   "description": "MCP Filesystem Tools",
+   "topics": [],
+   "signals": {
+    "age_days": 4.1,
+    "last_push_days_ago": 4,
+    "stars_in_window": 4,
+    "window_h": 2.2,
+    "stars_per_day_recent": 43.0,
+    "lifetime_stars_per_day": 418.74,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.10: хвост 43.0 зв/сут против штатных 418.7 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T05:47:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-04",
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "first_seen_at": "2026-12-06T01:47:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 6099,
+   "forks": 537,
+   "open_issues": 15,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 91,
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "topics": [],
+   "signals": {
+    "age_days": 140.5,
+    "last_push_days_ago": 42,
+    "stars_in_window": 4,
+    "window_h": 3.6,
+    "stars_per_day_recent": 26.5,
+    "lifetime_stars_per_day": 43.41,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.29: хвост 26.5 зв/сут против штатных 43.4 (x1)",
+    "N=0.6: репо 140 дн от роду",
+    "C=0.0: пуш 42 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T05:47:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-07",
+   "repo": "janestreet/agent_skills",
+   "url": "https://github.com/janestreet/agent_skills",
+   "first_seen_at": "2026-12-06T01:47:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 16711,
+   "forks": 1109,
+   "open_issues": 4,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4,
+   "description": "Agent skills",
+   "topics": [],
+   "signals": {
+    "age_days": 32.4,
+    "last_push_days_ago": 5,
+    "stars_in_window": 3,
+    "window_h": 3.5,
+    "stars_per_day_recent": 20.7,
+    "lifetime_stars_per_day": 516.2,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.81,
+   "score_explain": [
+    "V=0.04: хвост 20.7 зв/сут против штатных 516.2 (x0)",
+    "N=1.0: репо 32 дн от роду",
+    "C=1.0: пуш 5 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T05:47:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-01",
+   "repo": "gamingwithhomie/larp",
+   "url": "https://github.com/gamingwithhomie/larp",
+   "first_seen_at": "2026-12-06T01:47:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 2224,
+   "forks": 371,
+   "open_issues": 360,
+   "language": "HLSL",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 14599,
+   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "topics": [],
+   "signals": {
+    "age_days": 0.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 10,
+    "window_h": 2.9,
+    "stars_per_day_recent": 82.5,
+    "lifetime_stars_per_day": 3646.09,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.02: хвост 82.5 зв/сут против штатных 3646.1 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T05:47:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
