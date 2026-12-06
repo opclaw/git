@@ -1,0 +1,923 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-06T19:05:40Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-06-15",
+  "to": "2026-12-06-18",
+  "watch_events": 723,
+  "repos": 608,
+  "actors": 673,
+  "ring_accounts": 3,
+  "api_calls": 17,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261206-01",
+   "repo": "synthient/public-research",
+   "url": "https://github.com/synthient/public-research",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 134,
+   "forks": 13,
+   "open_issues": 0,
+   "language": "Go",
+   "license": null,
+   "archived": false,
+   "size_kb": 207053,
+   "description": "Open source research and talks on threat intelligence, fingerprinting, and fraud detection.",
+   "topics": [
+    "botnet",
+    "botnet-detection",
+    "cybersecurity",
+    "fingerprinting",
+    "fraud-detection",
+    "internet-measurement"
+   ],
+   "signals": {
+    "age_days": 775.2,
+    "last_push_days_ago": 6,
+    "stars_in_window": 46,
+    "window_h": 0.1,
+    "stars_per_day_recent": 2208.0,
+    "lifetime_stars_per_day": 0.17,
+    "acceleration": 4416.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 4.83,
+   "score_explain": [
+    "V=5.04: хвост 2208.0 зв/сут против штатных 0.2 (x4416)",
+    "N=0.2: репо 775 дн от роду",
+    "C=1.0: пуш 6 дн назад",
+    "fit=0.5 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-10",
+   "repo": "cloutlab-studio/cloutfox",
+   "url": "https://github.com/cloutlab-studio/cloutfox",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 78,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 8554,
+   "description": "Free open-source anti-detect browser profile manager on Camoufox: fingerprints, proxies, WireGuard, MCP for AI agents",
+   "topics": [
+    "antidetect",
+    "browser-profiles",
+    "camoufox",
+    "fingerprint",
+    "mcp",
+    "multi-account"
+   ],
+   "signals": {
+    "age_days": 37.7,
+    "last_push_days_ago": 2,
+    "stars_in_window": 3,
+    "window_h": 1.1,
+    "stars_per_day_recent": 63.2,
+    "lifetime_stars_per_day": 2.07,
+    "acceleration": 30.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 4.02,
+   "score_explain": [
+    "V=3.45: хвост 63.2 зв/сут против штатных 2.1 (x31)",
+    "N=1.0: репо 38 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-09",
+   "repo": "mrnote-ai/MRNote",
+   "url": "https://github.com/mrnote-ai/MRNote",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 136,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 133752,
+   "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+   "topics": [
+    "ai",
+    "app",
+    "crdt",
+    "docx",
+    "editor",
+    "electron"
+   ],
+   "signals": {
+    "age_days": 4.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 31.9,
+    "acceleration": 4.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.36,
+   "score_explain": [
+    "V=1.71: хвост 144.0 зв/сут против штатных 31.9 (x5)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-03",
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 10411,
+   "forks": 772,
+   "open_issues": 56,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 199418,
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "topics": [],
+   "signals": {
+    "age_days": 177.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.7,
+    "stars_per_day_recent": 131.1,
+    "lifetime_stars_per_day": 58.68,
+    "acceleration": 2.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.33,
+   "score_explain": [
+    "V=0.70: хвост 131.1 зв/сут против штатных 58.7 (x2)",
+    "N=0.6: репо 177 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-06",
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 19061,
+   "forks": 1389,
+   "open_issues": 234,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 492869,
+   "description": "The Open Standard for Generative UI",
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript"
+   ],
+   "signals": {
+    "age_days": 734.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.0,
+    "stars_per_day_recent": 32.4,
+    "lifetime_stars_per_day": 25.96,
+    "acceleration": 1.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.22,
+   "score_explain": [
+    "V=0.49: хвост 32.4 зв/сут против штатных 26.0 (x1)",
+    "N=0.2: репо 734 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-12",
+   "repo": "remotion-dev/remotion",
+   "url": "https://github.com/remotion-dev/remotion",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 78007,
+   "forks": 6776,
+   "open_issues": 188,
+   "language": "TypeScript",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 4484556,
+   "description": "🎥      Make videos programmatically with React",
+   "topics": [
+    "javascript",
+    "react",
+    "video"
+   ],
+   "signals": {
+    "age_days": 2357.0,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 47.9,
+    "lifetime_stars_per_day": 33.1,
+    "acceleration": 1.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.1,
+   "score_explain": [
+    "V=0.54: хвост 47.9 зв/сут против штатных 33.1 (x1)",
+    "N=0.2: репо 2357 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-13",
+   "repo": "trimstray/the-book-of-secret-knowledge",
+   "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 264049,
+   "forks": 15065,
+   "open_issues": 191,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1748,
+   "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "bsd",
+    "cheatsheets",
+    "devops",
+    "guidelines"
+   ],
+   "signals": {
+    "age_days": 3088.3,
+    "last_push_days_ago": 747,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 47.5,
+    "lifetime_stars_per_day": 85.5,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.92,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.03,
+   "score_explain": [
+    "V=0.27: хвост 47.5 зв/сут против штатных 85.5 (x1)",
+    "N=0.2: репо 3088 дн от роду",
+    "C=0.0: пуш 747 дн назад",
+    "fit=0.92 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-14",
+   "repo": "Raphire/Win11Debloat",
+   "url": "https://github.com/Raphire/Win11Debloat",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 64734,
+   "forks": 2899,
+   "open_issues": 33,
+   "language": "PowerShell",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3940,
+   "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
+   "topics": [
+    "automated",
+    "bloatware",
+    "bloatware-removal",
+    "cleanup",
+    "cli",
+    "debloat"
+   ],
+   "signals": {
+    "age_days": 2230.9,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 43.0,
+    "lifetime_stars_per_day": 29.02,
+    "acceleration": 1.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.01,
+   "score_explain": [
+    "V=0.55: хвост 43.0 зв/сут против штатных 29.0 (x1)",
+    "N=0.2: репо 2231 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-11",
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 317595,
+   "forks": 46515,
+   "open_issues": 294,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 64962,
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm"
+   ],
+   "signals": {
+    "age_days": 322.8,
+    "last_push_days_ago": 4,
+    "stars_in_window": 3,
+    "window_h": 1.3,
+    "stars_per_day_recent": 56.7,
+    "lifetime_stars_per_day": 984.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.96,
+   "score_explain": [
+    "V=0.03: хвост 56.7 зв/сут против штатных 984.0 (x0)",
+    "N=0.2: репо 323 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-02",
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 53421,
+   "forks": 6156,
+   "open_issues": 2360,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 159911,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "topics": [],
+   "signals": {
+    "age_days": 73.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 3.4,
+    "stars_per_day_recent": 42.2,
+    "lifetime_stars_per_day": 730.78,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.03: хвост 42.2 зв/сут против штатных 730.8 (x0)",
+    "N=0.6: репо 73 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-08",
+   "repo": "ibelick/skills",
+   "url": "https://github.com/ibelick/skills",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 1524,
+   "forks": 56,
+   "open_issues": 0,
+   "language": "Markdown",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 305,
+   "description": "Making things with agents.",
+   "topics": [
+    "skills"
+   ],
+   "signals": {
+    "age_days": 6.5,
+    "last_push_days_ago": 2,
+    "stars_in_window": 4,
+    "window_h": 3.4,
+    "stars_per_day_recent": 28.0,
+    "lifetime_stars_per_day": 236.23,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.11: хвост 28.0 зв/сут против штатных 236.2 (x0)",
+    "N=1.0: репо 6 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-04",
+   "repo": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 491261,
+   "forks": 118585,
+   "open_issues": 1282,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 290269,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp"
+   ],
+   "signals": {
+    "age_days": 236.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.0,
+    "stars_per_day_recent": 47.5,
+    "lifetime_stars_per_day": 2074.93,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.01: хвост 47.5 зв/сут против штатных 2074.9 (x0)",
+    "N=0.2: репо 237 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-05",
+   "repo": "gamingwithhomie/larp",
+   "url": "https://github.com/gamingwithhomie/larp",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 5037,
+   "forks": 905,
+   "open_issues": 1040,
+   "language": "HLSL",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 16765,
+   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "topics": [],
+   "signals": {
+    "age_days": 1.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.4,
+    "stars_per_day_recent": 40.3,
+    "lifetime_stars_per_day": 3784.91,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.73,
+   "score_explain": [
+    "V=0.01: хвост 40.3 зв/сут против штатных 3784.9 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-17",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 159902,
+   "forks": 10309,
+   "open_issues": 11257,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4489468,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 264.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.8,
+    "stars_per_day_recent": 25.3,
+    "lifetime_stars_per_day": 604.2,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.02: хвост 25.3 зв/сут против штатных 604.2 (x0)",
+    "N=0.2: репо 265 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-16",
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 7045,
+   "forks": 604,
+   "open_issues": 16,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 91,
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "topics": [],
+   "signals": {
+    "age_days": 141.2,
+    "last_push_days_ago": 43,
+    "stars_in_window": 3,
+    "window_h": 2.0,
+    "stars_per_day_recent": 35.9,
+    "lifetime_stars_per_day": 49.89,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.18,
+   "lead_score": 0.65,
+   "score_explain": [
+    "V=0.33: хвост 35.9 зв/сут против штатных 49.9 (x1)",
+    "N=0.6: репо 141 дн от роду",
+    "C=0.0: пуш 43 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-15",
+   "repo": "Nutlope/hallmark",
+   "url": "https://github.com/Nutlope/hallmark",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 67717,
+   "forks": 3794,
+   "open_issues": 86,
+   "language": "CSS",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 233523,
+   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+   "topics": [],
+   "signals": {
+    "age_days": 222.9,
+    "last_push_days_ago": 25,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 40.5,
+    "lifetime_stars_per_day": 303.76,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.61,
+   "score_explain": [
+    "V=0.08: хвост 40.5 зв/сут против штатных 303.8 (x0)",
+    "N=0.2: репо 223 дн от роду",
+    "C=0.5: пуш 25 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261206-07",
+   "repo": "lukasz-madon/awesome-remote-job",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "first_seen_at": "2026-12-06T19:05:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 52342,
+   "forks": 5103,
+   "open_issues": 237,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 1205,
+   "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "list"
+   ],
+   "signals": {
+    "age_days": 4356.8,
+    "last_push_days_ago": 76,
+    "stars_in_window": 4,
+    "window_h": 3.2,
+    "stars_per_day_recent": 29.6,
+    "lifetime_stars_per_day": 12.01,
+    "acceleration": 2.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.48,
+   "score_explain": [
+    "V=0.75: хвост 29.6 зв/сут против штатных 12.0 (x2)",
+    "N=0.2: репо 4357 дн от роду",
+    "C=0.0: пуш 76 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-06T23:05:40Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
