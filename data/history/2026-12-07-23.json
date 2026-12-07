@@ -1,0 +1,605 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-07T23:58:09Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-07-19",
+  "to": "2026-12-07-22",
+  "watch_events": 463,
+  "repos": 412,
+  "actors": 442,
+  "ring_accounts": 2,
+  "api_calls": 11,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261207-01",
+   "repo": "Trianglechahearth/auslogics-boostspeed2026",
+   "url": "https://github.com/Trianglechahearth/auslogics-boostspeed2026",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 110,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Go",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5,
+   "description": "Auslogics BoostSpeed 14 (2026) – Advanced PC optimization and tune-up software for cleaning junk files, improving Windows performance, optimizing HDDs and SSDs, and maintaining system stability.",
+   "topics": [
+    "auslogics",
+    "auslogics-2026",
+    "auslogics-boostspeed",
+    "auslogics-boostspeed-2026",
+    "auslogics-crack",
+    "auslogics-disk-defrag-pro-64-bit"
+   ],
+   "signals": {
+    "age_days": 9.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 0.2,
+    "stars_per_day_recent": 240.0,
+    "lifetime_stars_per_day": 12.19,
+    "acceleration": 19.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.46,
+   "score_explain": [
+    "V=3.03: хвост 240.0 зв/сут против штатных 12.2 (x20)",
+    "N=1.0: репо 9 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-05",
+   "repo": "Dpro-at/Girru",
+   "url": "https://github.com/Dpro-at/Girru",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 1724,
+   "forks": 67,
+   "open_issues": 32,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 313015,
+   "description": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+   "topics": [
+    "ai-agent",
+    "ai-agents",
+    "ai-assistant",
+    "ai-assistant-offline",
+    "ai-automation",
+    "ai-memory"
+   ],
+   "signals": {
+    "age_days": 556.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.7,
+    "stars_per_day_recent": 36.2,
+    "lifetime_stars_per_day": 3.1,
+    "acceleration": 11.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.29,
+   "score_explain": [
+    "V=1.52: хвост 36.2 зв/сут против штатных 3.1 (x12)",
+    "N=0.2: репо 557 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-07",
+   "repo": "microsoft/FreeHand",
+   "url": "https://github.com/microsoft/FreeHand",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 5871,
+   "forks": 406,
+   "open_issues": 171,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10591,
+   "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+   "topics": [
+    "agent-harness",
+    "agentopt",
+    "ai-agents",
+    "cli",
+    "coding-agent",
+    "llm-agents"
+   ],
+   "signals": {
+    "age_days": 20.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.6,
+    "stars_per_day_recent": 123.3,
+    "lifetime_stars_per_day": 284.75,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.43,
+   "score_explain": [
+    "V=0.36: хвост 123.3 зв/сут против штатных 284.7 (x0)",
+    "N=1.0: репо 21 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-02",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 160523,
+   "forks": 16880,
+   "open_issues": 91,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9283,
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line"
+   ],
+   "signals": {
+    "age_days": 372.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.4,
+    "stars_per_day_recent": 66.3,
+    "lifetime_stars_per_day": 430.92,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.05,
+   "score_explain": [
+    "V=0.09: хвост 66.3 зв/сут против штатных 430.9 (x0)",
+    "N=0.2: репо 373 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-03",
+   "repo": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 34168,
+   "forks": 12354,
+   "open_issues": 120,
+   "language": "Go",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 23184,
+   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker"
+   ],
+   "signals": {
+    "age_days": 60.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.3,
+    "stars_per_day_recent": 41.3,
+    "lifetime_stars_per_day": 568.39,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.04,
+   "score_explain": [
+    "V=0.04: хвост 41.3 зв/сут против штатных 568.4 (x0)",
+    "N=0.6: репо 60 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-09",
+   "repo": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 2334,
+   "forks": 225,
+   "open_issues": 8,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 310687,
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "browser-games",
+    "edtech",
+    "game-based-learning",
+    "game-development"
+   ],
+   "signals": {
+    "age_days": 1.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 78.4,
+    "lifetime_stars_per_day": 1310.02,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.99,
+   "score_explain": [
+    "V=0.06: хвост 78.4 зв/сут против штатных 1310.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-08",
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 318501,
+   "forks": 46635,
+   "open_issues": 297,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 64984,
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm"
+   ],
+   "signals": {
+    "age_days": 324.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 84.6,
+    "lifetime_stars_per_day": 983.14,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.05: хвост 84.6 зв/сут против штатных 983.1 (x0)",
+    "N=0.2: репо 324 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-04",
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 56165,
+   "forks": 6514,
+   "open_issues": 2485,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 165369,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "topics": [],
+   "signals": {
+    "age_days": 74.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.6,
+    "stars_per_day_recent": 36.4,
+    "lifetime_stars_per_day": 755.88,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.03: хвост 36.4 зв/сут против штатных 755.9 (x0)",
+    "N=0.6: репо 74 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-06",
+   "repo": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 1453,
+   "forks": 129,
+   "open_issues": 4,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 12572,
+   "description": "An Agent Skill for making pixel art games and animations",
+   "topics": [],
+   "signals": {
+    "age_days": 4.0,
+    "last_push_days_ago": 2,
+    "stars_in_window": 4,
+    "window_h": 3.6,
+    "stars_per_day_recent": 26.7,
+    "lifetime_stars_per_day": 366.72,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.82,
+   "score_explain": [
+    "V=0.07: хвост 26.7 зв/сут против штатных 366.7 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-11",
+   "repo": "larpcity/larp",
+   "url": "https://github.com/larpcity/larp",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 9246,
+   "forks": 1623,
+   "open_issues": 796,
+   "language": "HLSL",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 23318,
+   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "topics": [],
+   "signals": {
+    "age_days": 2.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.2,
+    "stars_per_day_recent": 33.3,
+    "lifetime_stars_per_day": 3648.9,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.01: хвост 33.3 зв/сут против штатных 3648.9 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-10",
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "first_seen_at": "2026-12-07T23:58:09Z",
+   "channel": "gh_archive_watch",
+   "stars": 341994,
+   "forks": 29036,
+   "open_issues": 240,
+   "language": "Shell",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2632,
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "topics": [],
+   "signals": {
+    "age_days": 307.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.1,
+    "stars_per_day_recent": 64.1,
+    "lifetime_stars_per_day": 1112.07,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.63,
+   "score_explain": [
+    "V=0.03: хвост 64.1 зв/сут против штатных 1112.1 (x0)",
+    "N=0.2: репо 308 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T03:58:09Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
