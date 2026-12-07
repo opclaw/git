@@ -1,0 +1,427 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-07T01:25:14Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-06-21",
+  "to": "2026-12-07-0",
+  "watch_events": 547,
+  "repos": 509,
+  "actors": 504,
+  "ring_accounts": 3,
+  "api_calls": 8,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261207-01",
+   "repo": "github/gitignore",
+   "url": "https://github.com/github/gitignore",
+   "first_seen_at": "2026-12-07T01:25:14Z",
+   "channel": "gh_archive_watch",
+   "stars": 176709,
+   "forks": 81955,
+   "open_issues": 19,
+   "language": null,
+   "license": "CC0-1.0",
+   "archived": false,
+   "size_kb": 3309,
+   "description": "A collection of useful .gitignore templates",
+   "topics": [
+    "git",
+    "gitignore"
+   ],
+   "signals": {
+    "age_days": 5872.2,
+    "last_push_days_ago": 2,
+    "stars_in_window": 5,
+    "window_h": 0.2,
+    "stars_per_day_recent": 240.0,
+    "lifetime_stars_per_day": 30.09,
+    "acceleration": 8.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.41,
+   "score_explain": [
+    "V=1.32: хвост 240.0 зв/сут против штатных 30.1 (x8)",
+    "N=0.2: репо 5872 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-07T05:25:14Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-02",
+   "repo": "microsoft/vscode",
+   "url": "https://github.com/microsoft/vscode",
+   "first_seen_at": "2026-12-07T01:25:14Z",
+   "channel": "gh_archive_watch",
+   "stars": 195729,
+   "forks": 43890,
+   "open_issues": 21910,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1787258,
+   "description": "Visual Studio Code",
+   "topics": [
+    "editor",
+    "electron",
+    "microsoft",
+    "typescript",
+    "visual-studio-code"
+   ],
+   "signals": {
+    "age_days": 4112.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.3,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 47.6,
+    "acceleration": 4.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.1,
+   "score_explain": [
+    "V=0.97: хвост 192.0 зв/сут против штатных 47.6 (x4)",
+    "N=0.2: репо 4112 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-07T05:25:14Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-08",
+   "repo": "egorov1998/acronis-cyber-backup-16",
+   "url": "https://github.com/egorov1998/acronis-cyber-backup-16",
+   "first_seen_at": "2026-12-07T01:25:14Z",
+   "channel": "gh_archive_watch",
+   "stars": 155,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 249,
+   "description": "Acronis Cyber Backup 16: enterprise backup and disaster recovery suite for Windows 10/11, with full image backups, granular file recovery, Active Protection ransomware defense and cloud and local destination support for IT admins and small business servers.",
+   "topics": [
+    "acronis-cyber-backup-16",
+    "acronis-cyber-backup-16-download",
+    "acronis-cyber-backup-16-free",
+    "acronis-cyber-backup-16-installer",
+    "acronis-cyber-backup-16-setup",
+    "acronis-cyber-backup-16-windows"
+   ],
+   "signals": {
+    "age_days": 3.1,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 3.7,
+    "stars_per_day_recent": 19.4,
+    "lifetime_stars_per_day": 49.46,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.1,
+   "score_explain": [
+    "V=0.33: хвост 19.4 зв/сут против штатных 49.5 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-07T05:25:14Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-03",
+   "repo": "ibelick/skills",
+   "url": "https://github.com/ibelick/skills",
+   "first_seen_at": "2026-12-07T01:25:14Z",
+   "channel": "gh_archive_watch",
+   "stars": 1782,
+   "forks": 67,
+   "open_issues": 1,
+   "language": "Markdown",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 305,
+   "description": "Making things with agents.",
+   "topics": [
+    "skills"
+   ],
+   "signals": {
+    "age_days": 6.7,
+    "last_push_days_ago": 2,
+    "stars_in_window": 3,
+    "window_h": 1.1,
+    "stars_per_day_recent": 65.7,
+    "lifetime_stars_per_day": 265.38,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.93,
+   "score_explain": [
+    "V=0.22: хвост 65.7 зв/сут против штатных 265.4 (x0)",
+    "N=1.0: репо 7 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-07T05:25:14Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-07",
+   "repo": "supermochi64/earth64",
+   "url": "https://github.com/supermochi64/earth64",
+   "first_seen_at": "2026-12-07T01:25:14Z",
+   "channel": "gh_archive_watch",
+   "stars": 24,
+   "forks": 4,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 18372,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.1,
+    "stars_per_day_recent": 34.3,
+    "lifetime_stars_per_day": 48.0,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.85,
+   "score_explain": [
+    "V=0.54: хвост 34.3 зв/сут против штатных 48.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-07T05:25:14Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-05",
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "first_seen_at": "2026-12-07T01:25:14Z",
+   "channel": "gh_archive_watch",
+   "stars": 53940,
+   "forks": 6213,
+   "open_issues": 2405,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 159911,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "topics": [],
+   "signals": {
+    "age_days": 73.4,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 40.8,
+    "lifetime_stars_per_day": 735.23,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.03: хвост 40.8 зв/сут против штатных 735.2 (x0)",
+    "N=0.6: репо 73 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-07T05:25:14Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-06",
+   "repo": "gamingwithhomie/larp",
+   "url": "https://github.com/larpcity/larp",
+   "first_seen_at": "2026-12-07T01:25:14Z",
+   "channel": "gh_archive_watch",
+   "stars": 5918,
+   "forks": 1079,
+   "open_issues": 898,
+   "language": "HLSL",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 18695,
+   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "topics": [],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 38.3,
+    "lifetime_stars_per_day": 3711.76,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.01: хвост 38.3 зв/сут против штатных 3711.8 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-07T05:25:14Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261207-04",
+   "repo": "togg53192-cmd/jailbreaks",
+   "url": "https://github.com/togg53192-cmd/jailbreaks",
+   "first_seen_at": "2026-12-07T01:25:14Z",
+   "channel": "gh_archive_watch",
+   "stars": 25793,
+   "forks": 5569,
+   "open_issues": 65,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 422,
+   "description": "LIST OF ALL MY JAILBREAKS",
+   "topics": [],
+   "signals": {
+    "age_days": 171.3,
+    "last_push_days_ago": 2,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 44.7,
+    "lifetime_stars_per_day": 150.58,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.5,
+   "score_explain": [
+    "V=0.16: хвост 44.7 зв/сут против штатных 150.6 (x0)",
+    "N=0.6: репо 171 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-07T05:25:14Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
