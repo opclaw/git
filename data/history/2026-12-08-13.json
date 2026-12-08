@@ -1,0 +1,1326 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-08T13:29:26Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-08-9",
+  "to": "2026-12-08-12",
+  "watch_events": 1005,
+  "repos": 847,
+  "actors": 944,
+  "ring_accounts": 2,
+  "api_calls": 11,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261208-11",
+   "repo": "flink776/rust-recoil-script",
+   "url": "https://github.com/flink776/rust-recoil-script",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 34,
+   "forks": 6,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 17,
+   "description": "Rust No Recoil Script & AK Macro — Rust No Recoil Script & AK Macro Script, Cheat, Hack & Executor 2026",
+   "topics": [
+    "rust-recoil",
+    "rust-recoil-2026",
+    "rust-recoil-download",
+    "rust-recoil-esp",
+    "rust-recoil-free",
+    "rust-recoil-mod"
+   ],
+   "signals": {
+    "age_days": 1.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 34.66,
+    "acceleration": 4.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.37,
+   "score_explain": [
+    "V=1.64: хвост 144.0 зв/сут против штатных 34.7 (x4)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-06",
+   "repo": "webhooky24/spider-man-2-pc-trainer",
+   "url": "https://github.com/webhooky24/spider-man-2-pc-trainer",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 37,
+   "forks": 1,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 18,
+   "description": "Spider Man 2 Trainer, Save Editor & Overlay for Windows 10/11 (x64) — spider man 2 trainer, spider man 2 save editor, item spawner, overlay & portable build.",
+   "topics": [
+    "pc-trainer",
+    "portable",
+    "save-editor",
+    "spider-man-2",
+    "spider-man-2-overlay",
+    "spider-man-2-portable"
+   ],
+   "signals": {
+    "age_days": 0.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 46.08,
+    "acceleration": 4.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.34,
+   "score_explain": [
+    "V=1.64: хвост 192.0 зв/сут против штатных 46.1 (x4)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-12",
+   "repo": "romeonilsson138/geckolib-mod",
+   "url": "https://github.com/romeonilsson138/geckolib-mod",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 98,
+   "forks": 11,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 20,
+   "description": "Geckolib Cheat, Trainer, Mod Menu & ESP Overlay (v2.5.4 Windows 10/11 x64) — Cheats, Hack, Aimbot, Wallhack, Script & Free Download 2026.",
+   "topics": [
+    "geckolib",
+    "geckolib-2026",
+    "geckolib-download",
+    "geckolib-esp",
+    "geckolib-free",
+    "geckolib-mod"
+   ],
+   "signals": {
+    "age_days": 1.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 80.85,
+    "acceleration": 1.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.81,
+   "score_explain": [
+    "V=1.02: хвост 144.0 зв/сут против штатных 80.9 (x2)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-15",
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 8938,
+   "forks": 1807,
+   "open_issues": 24,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 330179,
+   "description": "Autonomous Hacking Agent for Red Team",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai"
+   ],
+   "signals": {
+    "age_days": 550.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.3,
+    "stars_per_day_recent": 55.0,
+    "lifetime_stars_per_day": 16.25,
+    "acceleration": 3.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.58,
+   "score_explain": [
+    "V=0.89: хвост 55.0 зв/сут против штатных 16.3 (x3)",
+    "N=0.2: репо 550 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-21",
+   "repo": "xuliang2024/video-watermark-remover",
+   "url": "https://github.com/xuliang2024/video-watermark-remover",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 878,
+   "forks": 111,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 14054,
+   "description": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing.",
+   "topics": [
+    "ai-watermark-remover",
+    "hardsub",
+    "inpainting",
+    "logo-remover",
+    "remove-watermark-from-video",
+    "short-drama"
+   ],
+   "signals": {
+    "age_days": 13.6,
+    "last_push_days_ago": 7,
+    "stars_in_window": 3,
+    "window_h": 2.2,
+    "stars_per_day_recent": 32.8,
+    "lifetime_stars_per_day": 64.5,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.46,
+   "score_explain": [
+    "V=0.41: хвост 32.8 зв/сут против штатных 64.5 (x1)",
+    "N=1.0: репо 14 дн от роду",
+    "C=1.0: пуш 7 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-08",
+   "repo": "emacs596/docker-k8s-ops-mcp",
+   "url": "https://github.com/emacs596/docker-k8s-ops-mcp",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 86,
+   "forks": 6,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 16,
+   "description": "Docker Compose & Kubernetes Cluster Operations MCP Server Cheat, Trainer, Mod Menu & ESP Overlay (v2.5.4 Windows 10/11 x64) — Cheats, Hack, Aimbot, Wallhack, Script & Free Download 2026.",
+   "topics": [
+    "docker-k8s-ops-mcp",
+    "docker-k8s-ops-mcp-2026",
+    "docker-k8s-ops-mcp-download",
+    "docker-k8s-ops-mcp-esp",
+    "docker-k8s-ops-mcp-free",
+    "docker-k8s-ops-mcp-mod"
+   ],
+   "signals": {
+    "age_days": 1.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.6,
+    "stars_per_day_recent": 59.0,
+    "lifetime_stars_per_day": 68.05,
+    "acceleration": 0.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.45,
+   "score_explain": [
+    "V=0.62: хвост 59.0 зв/сут против штатных 68.0 (x1)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-14",
+   "repo": "SeoyeonSanders/valorant-colorbot",
+   "url": "https://github.com/SeoyeonSanders/valorant-colorbot",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 146,
+   "forks": 12,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 20,
+   "description": "Valorant Colorbot — Performance Optimized Valorant Colorbot, Triggerbot & ESP",
+   "topics": [
+    "arduino-colorbot",
+    "colorbot",
+    "valorant",
+    "valorant-cheat",
+    "valorant-colorbot",
+    "valorant-esp"
+   ],
+   "signals": {
+    "age_days": 1.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 115.59,
+    "acceleration": 1.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.45,
+   "score_explain": [
+    "V=0.81: хвост 144.0 зв/сут против штатных 115.6 (x1)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-04",
+   "repo": "microsoft/FreeHand",
+   "url": "https://github.com/microsoft/FreeHand",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 7281,
+   "forks": 502,
+   "open_issues": 204,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10591,
+   "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+   "topics": [
+    "agent-harness",
+    "agentopt",
+    "ai-agents",
+    "cli",
+    "coding-agent",
+    "llm-agents"
+   ],
+   "signals": {
+    "age_days": 21.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 1.7,
+    "stars_per_day_recent": 87.1,
+    "lifetime_stars_per_day": 343.74,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.31,
+   "score_explain": [
+    "V=0.23: хвост 87.1 зв/сут против штатных 343.7 (x0)",
+    "N=1.0: репо 21 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-16",
+   "repo": "sMorse92/roll-a-stickman-script",
+   "url": "https://github.com/sMorse92/roll-a-stickman-script",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 105,
+   "forks": 14,
+   "open_issues": 0,
+   "language": "Lua",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 14,
+   "description": "Roll A Stickman! Roblox Cheat, Script, Keyless Executor & Hack Hub (v2.5.4 Windows 10/11 x64) — Auto Farm, ESP, Aimbot, Teleport & Mod Menu 2026.",
+   "topics": [
+    "roll-a-stickman",
+    "roll-a-stickman-2026",
+    "roll-a-stickman-download",
+    "roll-a-stickman-esp",
+    "roll-a-stickman-free",
+    "roll-a-stickman-mod"
+   ],
+   "signals": {
+    "age_days": 1.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 49.4,
+    "lifetime_stars_per_day": 83.53,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.31,
+   "score_explain": [
+    "V=0.46: хвост 49.4 зв/сут против штатных 83.5 (x1)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-18",
+   "repo": "callback22/voxel-wars-script",
+   "url": "https://github.com/callback22/voxel-wars-script",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 108,
+   "forks": 18,
+   "open_issues": 0,
+   "language": "Lua",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 14,
+   "description": "Voxel Wars Roblox Cheat, Script, Keyless Executor & Hack Hub (v2.5.4 Windows 10/11 x64) — Auto Farm, ESP, Aimbot, Teleport & Mod Menu 2026.",
+   "topics": [
+    "voxel-wars",
+    "voxel-wars-2026",
+    "voxel-wars-download",
+    "voxel-wars-esp",
+    "voxel-wars-free",
+    "voxel-wars-mod"
+   ],
+   "signals": {
+    "age_days": 1.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 48.5,
+    "lifetime_stars_per_day": 85.89,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.29,
+   "score_explain": [
+    "V=0.45: хвост 48.5 зв/сут против штатных 85.9 (x1)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-20",
+   "repo": "hypervisor42/comfyui-hunyuan-video-workflow",
+   "url": "https://github.com/hypervisor42/comfyui-hunyuan-video-workflow",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 97,
+   "forks": 18,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 17,
+   "description": "ComfyUI HunyuanVideo 1.5 & LTX-Video Fast Image-to-Video Nodes Cheat, Trainer, Mod Menu & ESP Overlay (v2.5.4 Windows 10/11 x64) — Cheats, Hack, Aimbot, Wallhack, Script & Free Download 2026.",
+   "topics": [
+    "comfyui-hunyuan-vide",
+    "comfyui-hunyuan-vide-2026",
+    "comfyui-hunyuan-vide-download",
+    "comfyui-hunyuan-vide-esp",
+    "comfyui-hunyuan-vide-free",
+    "comfyui-hunyuan-vide-mod"
+   ],
+   "signals": {
+    "age_days": 1.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 38.1,
+    "lifetime_stars_per_day": 76.66,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.28,
+   "score_explain": [
+    "V=0.40: хвост 38.1 зв/сут против штатных 76.7 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-13",
+   "repo": "stokerclang843/apex-legends-cheat",
+   "url": "https://github.com/stokerclang843/apex-legends-cheat",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 222,
+   "forks": 100,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 27,
+   "description": "Apex Legends Cheat — Apex Legends External ESP, Glow, Recoil & Radar SDK",
+   "topics": [
+    "apex",
+    "apex-cheat",
+    "apex-esp",
+    "apex-external",
+    "apex-legends",
+    "apex-legends-cheat"
+   ],
+   "signals": {
+    "age_days": 1.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 226.32,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.15,
+   "score_explain": [
+    "V=0.49: хвост 144.0 зв/сут против штатных 226.3 (x1)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-22",
+   "repo": "paperclipai/paperclip",
+   "url": "https://github.com/paperclipai/paperclip",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 120390,
+   "forks": 20088,
+   "open_issues": 6745,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 597032,
+   "description": "The open-source app everyone uses to manage agents at work",
+   "topics": [
+    "acpx",
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "ai-engineering"
+   ],
+   "signals": {
+    "age_days": 280.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.5,
+    "stars_per_day_recent": 29.1,
+    "lifetime_stars_per_day": 428.53,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.98,
+   "score_explain": [
+    "V=0.04: хвост 29.1 зв/сут против штатных 428.5 (x0)",
+    "N=0.2: репо 281 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-17",
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 319055,
+   "forks": 46729,
+   "open_issues": 295,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 64984,
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm"
+   ],
+   "signals": {
+    "age_days": 324.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 49.1,
+    "lifetime_stars_per_day": 983.14,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.95,
+   "score_explain": [
+    "V=0.03: хвост 49.1 зв/сут против штатных 983.1 (x0)",
+    "N=0.2: репо 325 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-19",
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 12520,
+   "forks": 1055,
+   "open_issues": 77,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 208975,
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "topics": [],
+   "signals": {
+    "age_days": 179.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 39.2,
+    "lifetime_stars_per_day": 69.87,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.94,
+   "score_explain": [
+    "V=0.27: хвост 39.2 зв/сут против штатных 69.9 (x1)",
+    "N=0.6: репо 179 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-23",
+   "repo": "liebridunin1973/meshmuse",
+   "url": "https://github.com/liebridunin1973/meshmuse",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 735,
+   "forks": 10,
+   "open_issues": 11,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5203,
+   "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "topics": [
+    "3d-modeling",
+    "ai-3d",
+    "ai-assistant",
+    "automation",
+    "blender",
+    "blender-addon"
+   ],
+   "signals": {
+    "age_days": 1.5,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.7,
+    "stars_per_day_recent": 26.5,
+    "lifetime_stars_per_day": 487.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.94,
+   "score_explain": [
+    "V=0.05: хвост 26.5 зв/сут против штатных 487.0 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-09",
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 9646,
+   "forks": 926,
+   "open_issues": 26,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 91,
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "topics": [],
+   "signals": {
+    "age_days": 143.0,
+    "last_push_days_ago": 45,
+    "stars_in_window": 4,
+    "window_h": 2.0,
+    "stars_per_day_recent": 47.2,
+    "lifetime_stars_per_day": 67.47,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.86,
+   "score_explain": [
+    "V=0.32: хвост 47.2 зв/сут против штатных 67.5 (x1)",
+    "N=0.6: репо 143 дн от роду",
+    "C=0.0: пуш 45 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-05",
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 57299,
+   "forks": 6646,
+   "open_issues": 2496,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 167837,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "topics": [],
+   "signals": {
+    "age_days": 74.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 3.6,
+    "stars_per_day_recent": 33.5,
+    "lifetime_stars_per_day": 765.34,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.03: хвост 33.5 зв/сут против штатных 765.3 (x0)",
+    "N=0.6: репо 75 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-10",
+   "repo": "QwinkleTee/fastsh",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 568,
+   "forks": 28,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1365,
+   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "topics": [],
+   "signals": {
+    "age_days": 2.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.8,
+    "stars_per_day_recent": 25.4,
+    "lifetime_stars_per_day": 266.06,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.81,
+   "score_explain": [
+    "V=0.09: хвост 25.4 зв/сут против штатных 266.1 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-07",
+   "repo": "finchsyscall87/rust-cheat",
+   "url": "https://github.com/finchsyscall87/rust-cheat",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 301,
+   "forks": 145,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 25,
+   "description": "Rust Cheat — Rust External DMA ESP, Recoil Script & Player Radar",
+   "topics": [
+    "external-cheat",
+    "rust",
+    "rust-cheat",
+    "rust-dma",
+    "rust-esp",
+    "rust-external"
+   ],
+   "signals": {
+    "age_days": 1.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.4,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 306.84,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.8,
+   "score_explain": [
+    "V=0.49: хвост 192.0 зв/сут против штатных 306.8 (x1)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-24",
+   "repo": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 108503,
+   "forks": 11429,
+   "open_issues": 19,
+   "language": "Python",
+   "license": "BSD-3-Clause",
+   "archived": false,
+   "size_kb": 18382,
+   "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+   "topics": [
+    "ai",
+    "ai-scraping",
+    "automation",
+    "crawler",
+    "crawling",
+    "crawling-python"
+   ],
+   "signals": {
+    "age_days": 785.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.4,
+    "stars_per_day_recent": 21.2,
+    "lifetime_stars_per_day": 138.1,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.09: хвост 21.2 зв/сут против штатных 138.1 (x0)",
+    "N=0.2: репо 786 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-02",
+   "repo": "larpcity/larp",
+   "url": "https://github.com/larpcity/larp",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 10809,
+   "forks": 1827,
+   "open_issues": 1117,
+   "language": "HLSL",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 27828,
+   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "topics": [],
+   "signals": {
+    "age_days": 3.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 2.7,
+    "stars_per_day_recent": 72.4,
+    "lifetime_stars_per_day": 3489.81,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.76,
+   "score_explain": [
+    "V=0.02: хвост 72.4 зв/сут против штатных 3489.8 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-01",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 165540,
+   "forks": 10631,
+   "open_issues": 11993,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4597729,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 266.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 11,
+    "window_h": 3.4,
+    "stars_per_day_recent": 76.6,
+    "lifetime_stars_per_day": 621.36,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.07: хвост 76.6 зв/сут против штатных 621.4 (x0)",
+    "N=0.2: репо 266 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261208-03",
+   "repo": "endpoint527/cs2-external-cheat",
+   "url": "https://github.com/endpoint527/cs2-external-cheat",
+   "first_seen_at": "2026-12-08T13:29:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 487,
+   "forks": 288,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 31,
+   "description": "CS2 external cheat",
+   "topics": [
+    "counter-strike-2",
+    "cs2",
+    "cs2-cheat",
+    "cs2-esp",
+    "cs2-external",
+    "cs2-external-cheat"
+   ],
+   "signals": {
+    "age_days": 1.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 0.8,
+    "stars_per_day_recent": 201.3,
+    "lifetime_stars_per_day": 385.36,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.42: хвост 201.3 зв/сут против штатных 385.4 (x1)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-08T17:29:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
