@@ -1,31 +1,31 @@
 {
  "schema": "radar/leads.v1",
- "generated_at": "2026-12-08T22:14:56Z",
+ "generated_at": "2026-12-09T00:51:32Z",
  "window": {
   "hours": 4,
-  "from": "2026-12-08-18",
-  "to": "2026-12-08-21",
-  "watch_events": 504,
-  "repos": 476,
-  "actors": 460,
-  "ring_accounts": 3,
-  "api_calls": 2,
+  "from": "2026-12-08-20",
+  "to": "2026-12-08-23",
+  "watch_events": 460,
+  "repos": 431,
+  "actors": 432,
+  "ring_accounts": 1,
+  "api_calls": 5,
   "authenticated": true
  },
  "leads": [
   {
-   "lead_id": "L-20261208-02",
+   "lead_id": "L-20261209-03",
    "repo": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
-   "first_seen_at": "2026-12-08T22:14:56Z",
+   "first_seen_at": "2026-12-09T00:51:32Z",
    "channel": "gh_archive_watch",
-   "stars": 13879,
-   "forks": 1138,
-   "open_issues": 135,
+   "stars": 13984,
+   "forks": 1153,
+   "open_issues": 136,
    "language": "Rust",
    "license": "GPL-3.0",
    "archived": false,
-   "size_kb": 20496,
+   "size_kb": 20500,
    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "topics": [
     "3d",
@@ -36,12 +36,12 @@
     "mcp"
    ],
    "signals": {
-    "age_days": 6.2,
+    "age_days": 6.3,
     "last_push_days_ago": 0,
     "stars_in_window": 3,
     "window_h": 0.7,
     "stars_per_day_recent": 104.9,
-    "lifetime_stars_per_day": 2249.17,
+    "lifetime_stars_per_day": 2226.94,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -51,7 +51,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 0.96,
    "score_explain": [
-    "V=0.05: хвост 104.9 зв/сут против штатных 2249.2 (x0)",
+    "V=0.05: хвост 104.9 зв/сут против штатных 2226.9 (x0)",
     "N=1.0: репо 6 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.74 -> PS-infer",
@@ -60,7 +60,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-09T02:14:56Z",
+    "sla_deadline": "2026-12-09T04:51:32Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -70,27 +70,79 @@
    }
   },
   {
-   "lead_id": "L-20261208-01",
+   "lead_id": "L-20261209-01",
+   "repo": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "first_seen_at": "2026-12-09T00:51:32Z",
+   "channel": "gh_archive_watch",
+   "stars": 676,
+   "forks": 102,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 583,
+   "description": "Curated list of awesome Claude trading resources.",
+   "topics": [
+    "algorithmic-trading",
+    "claude"
+   ],
+   "signals": {
+    "age_days": 0.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 2.5,
+    "stars_per_day_recent": 47.7,
+    "lifetime_stars_per_day": 1160.52,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.04: хвост 47.7 зв/сут против штатных 1160.5 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T04:51:32Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-05",
    "repo": "larpcity/larp",
    "url": "https://github.com/larpcity/larp",
-   "first_seen_at": "2026-12-08T22:14:56Z",
+   "first_seen_at": "2026-12-09T00:51:32Z",
    "channel": "gh_archive_watch",
-   "stars": 11829,
-   "forks": 1988,
-   "open_issues": 1108,
+   "stars": 12035,
+   "forks": 2015,
+   "open_issues": 1162,
    "language": "HLSL",
    "license": "GPL-3.0",
    "archived": false,
-   "size_kb": 28112,
+   "size_kb": 28346,
    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
    "topics": [],
    "signals": {
-    "age_days": 3.5,
+    "age_days": 3.6,
     "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 2.6,
-    "stars_per_day_recent": 36.4,
-    "lifetime_stars_per_day": 3416.57,
+    "stars_in_window": 3,
+    "window_h": 2.2,
+    "stars_per_day_recent": 33.3,
+    "lifetime_stars_per_day": 3370.21,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -100,8 +152,8 @@
    "manipulation_risk": 0.0,
    "lead_score": 0.75,
    "score_explain": [
-    "V=0.01: хвост 36.4 зв/сут против штатных 3416.6 (x0)",
-    "N=1.0: репо 3 дн от роду",
+    "V=0.01: хвост 33.3 зв/сут против штатных 3370.2 (x0)",
+    "N=1.0: репо 4 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.48 -> PS-web",
     "M=0.0: self-star 0.0, кольца 0.0"
@@ -109,7 +161,117 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-09T02:14:56Z",
+    "sla_deadline": "2026-12-09T04:51:32Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-04",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-09T00:51:32Z",
+   "channel": "gh_archive_watch",
+   "stars": 166453,
+   "forks": 10705,
+   "open_issues": 12210,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4620178,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 266.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.1,
+    "stars_per_day_recent": 34.6,
+    "lifetime_stars_per_day": 623.67,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.71,
+   "score_explain": [
+    "V=0.03: хвост 34.6 зв/сут против штатных 623.7 (x0)",
+    "N=0.2: репо 267 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T04:51:32Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-02",
+   "repo": "google/anneal",
+   "url": "https://github.com/google/anneal",
+   "first_seen_at": "2026-12-09T00:51:32Z",
+   "channel": "gh_archive_watch",
+   "stars": 801,
+   "forks": 24,
+   "open_issues": 532,
+   "language": "Lean",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 312251,
+   "description": "Formal verification for Rust programs in Lean 4",
+   "topics": [
+    "formal-verification",
+    "lean4",
+    "rust",
+    "verification"
+   ],
+   "signals": {
+    "age_days": 14.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.8,
+    "stars_per_day_recent": 25.5,
+    "lifetime_stars_per_day": 56.14,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.37: хвост 25.5 зв/сут против штатных 56.1 (x0)",
+    "N=1.0: репо 14 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T04:51:32Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
