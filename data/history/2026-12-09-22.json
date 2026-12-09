@@ -1,0 +1,568 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-09T22:18:03Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-09-18",
+  "to": "2026-12-09-21",
+  "watch_events": 543,
+  "repos": 495,
+  "actors": 533,
+  "ring_accounts": 0,
+  "api_calls": 10,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261209-05",
+   "repo": "FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux",
+   "url": "https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 220,
+   "forks": 17,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 4881,
+   "description": "ID card, passport and driver license recognition for Linux: OCR, MRZ reading and ID document liveness detection. On-premise / on-device, fully offline. FaceOnLive.",
+   "topics": [
+    "docker",
+    "document-liveness",
+    "document-recognition",
+    "driver-license",
+    "ekyc",
+    "faceonlive"
+   ],
+   "signals": {
+    "age_days": 1862.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 59.8,
+    "lifetime_stars_per_day": 0.12,
+    "acceleration": 119.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.27,
+   "score_explain": [
+    "V=2.88: хвост 59.8 зв/сут против штатных 0.1 (x120)",
+    "N=0.2: репо 1863 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-07",
+   "repo": "zed-industries/gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 3296,
+   "forks": 51,
+   "open_issues": 243,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 24071,
+   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "topics": [
+    "cross-platform",
+    "desktop",
+    "framework",
+    "gpu",
+    "gpu-acceleration",
+    "gpui"
+   ],
+   "signals": {
+    "age_days": 1633.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 41.6,
+    "lifetime_stars_per_day": 2.02,
+    "acceleration": 20.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.83,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.48,
+   "score_explain": [
+    "V=1.84: хвост 41.6 зв/сут против штатных 2.0 (x21)",
+    "N=0.2: репо 1633 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.83 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-01",
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 6243,
+   "forks": 944,
+   "open_issues": 42,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 82409,
+   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "topics": [
+    "agent",
+    "ai-chat",
+    "ai-studio",
+    "all-in-one",
+    "coding-agent",
+    "desktop-app"
+   ],
+   "signals": {
+    "age_days": 260.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 1.9,
+    "stars_per_day_recent": 64.1,
+    "lifetime_stars_per_day": 24.01,
+    "acceleration": 2.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.66,
+   "score_explain": [
+    "V=0.78: хвост 64.1 зв/сут против штатных 24.0 (x3)",
+    "N=0.2: репо 260 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-08",
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 20554,
+   "forks": 1941,
+   "open_issues": 73,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 173618,
+   "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+   "topics": [
+    "agent",
+    "coze",
+    "deepseek",
+    "dify",
+    "dingtalk",
+    "discord"
+   ],
+   "signals": {
+    "age_days": 1463.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.0,
+    "stars_per_day_recent": 35.7,
+    "lifetime_stars_per_day": 14.04,
+    "acceleration": 2.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.66,
+   "score_explain": [
+    "V=0.76: хвост 35.7 зв/сут против штатных 14.0 (x3)",
+    "N=0.2: репо 1464 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-04",
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 15745,
+   "forks": 1277,
+   "open_issues": 147,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 23230,
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "signals": {
+    "age_days": 7.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 3.5,
+    "stars_per_day_recent": 34.3,
+    "lifetime_stars_per_day": 2195.07,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.93,
+   "score_explain": [
+    "V=0.02: хвост 34.3 зв/сут против штатных 2195.1 (x0)",
+    "N=1.0: репо 7 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-06",
+   "repo": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 494647,
+   "forks": 119124,
+   "open_issues": 1254,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 298969,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp"
+   ],
+   "signals": {
+    "age_days": 239.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.3,
+    "stars_per_day_recent": 54.1,
+    "lifetime_stars_per_day": 2061.94,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.02: хвост 54.1 зв/сут против штатных 2061.9 (x0)",
+    "N=0.2: репо 240 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-10",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 169257,
+   "forks": 10869,
+   "open_issues": 12542,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4676372,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 267.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.1,
+    "stars_per_day_recent": 23.1,
+    "lifetime_stars_per_day": 632.07,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.02: хвост 23.1 зв/сут против штатных 632.1 (x0)",
+    "N=0.2: репо 268 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-02",
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 335460,
+   "forks": 29953,
+   "open_issues": 231,
+   "language": "Shell",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 8490,
+   "description": "An agentic skills framework & software development methodology that works.",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills"
+   ],
+   "signals": {
+    "age_days": 426.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 2.1,
+    "stars_per_day_recent": 57.5,
+    "lifetime_stars_per_day": 787.27,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.63,
+   "score_explain": [
+    "V=0.04: хвост 57.5 зв/сут против штатных 787.3 (x0)",
+    "N=0.2: репо 426 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-09",
+   "repo": "google/anneal",
+   "url": "https://github.com/google/anneal",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 2616,
+   "forks": 64,
+   "open_issues": 530,
+   "language": "Lean",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 315560,
+   "description": "Formal verification for Rust programs in Lean 4",
+   "topics": [
+    "formal-verification",
+    "lean4",
+    "rust",
+    "verification"
+   ],
+   "signals": {
+    "age_days": 15.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.8,
+    "stars_per_day_recent": 25.7,
+    "lifetime_stars_per_day": 172.54,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.48,
+   "score_explain": [
+    "V=0.14: хвост 25.7 зв/сут против штатных 172.5 (x0)",
+    "N=1.0: репо 15 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-03",
+   "repo": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "first_seen_at": "2026-12-09T22:18:03Z",
+   "channel": "gh_archive_watch",
+   "stars": 1224,
+   "forks": 247,
+   "open_issues": 33,
+   "language": "C++",
+   "license": null,
+   "archived": false,
+   "size_kb": 773,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 2.1,
+    "stars_per_day_recent": 56.0,
+    "lifetime_stars_per_day": 2448.0,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.09,
+   "score_explain": [
+    "V=0.02: хвост 56.0 зв/сут против штатных 2448.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-10T02:18:03Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
