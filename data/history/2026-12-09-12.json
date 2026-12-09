@@ -1,0 +1,741 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-09T12:57:25Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-09-8",
+  "to": "2026-12-09-11",
+  "watch_events": 727,
+  "repos": 651,
+  "actors": 697,
+  "ring_accounts": 2,
+  "api_calls": 14,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261209-08",
+   "repo": "FaceOnLive/IDV-Agent",
+   "url": "https://github.com/FaceOnLive/IDV-Agent",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 747,
+   "forks": 255,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": null,
+   "archived": false,
+   "size_kb": 139552,
+   "description": "IDV-Agent: identity verification use cases for AI agents and apps. Face liveness, face recognition (1:1 and 1:N), age verification, ID document checks and end-to-end ID verification. Web, server and mobile starting points.",
+   "topics": [
+    "age-verification",
+    "ai-agents",
+    "anti-spoofing",
+    "ballerine",
+    "biometrics",
+    "document-verification"
+   ],
+   "signals": {
+    "age_days": 1013.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 0.74,
+    "acceleration": 195.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.33,
+   "score_explain": [
+    "V=3.17: хвост 144.0 зв/сут против штатных 0.7 (x195)",
+    "N=0.2: репо 1013 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-03",
+   "repo": "kaaleksandr/dotnetversionsgo",
+   "url": "https://github.com/kaaleksandr/dotnetversionsgo",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 161,
+   "forks": 2,
+   "open_issues": 0,
+   "language": "Go",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 81,
+   "description": "Command line tool that shows the currently installed \"classic\" .NET versions in your system ",
+   "topics": [],
+   "signals": {
+    "age_days": 1427.2,
+    "last_push_days_ago": 1166,
+    "stars_in_window": 4,
+    "window_h": 1.2,
+    "stars_per_day_recent": 81.8,
+    "lifetime_stars_per_day": 0.11,
+    "acceleration": 163.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.17,
+   "score_explain": [
+    "V=3.06: хвост 81.8 зв/сут против штатных 0.1 (x164)",
+    "N=0.2: репо 1427 дн от роду",
+    "C=0.0: пуш 1166 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-02",
+   "repo": "mrnote-ai/MRNote",
+   "url": "https://github.com/mrnote-ai/MRNote",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 1171,
+   "forks": 121,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 187365,
+   "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+   "topics": [
+    "ai",
+    "app",
+    "crdt",
+    "docx",
+    "editor",
+    "electron"
+   ],
+   "signals": {
+    "age_days": 7.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 10,
+    "window_h": 1.8,
+    "stars_per_day_recent": 131.3,
+    "lifetime_stars_per_day": 167.1,
+    "acceleration": 0.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.37,
+   "score_explain": [
+    "V=0.58: хвост 131.3 зв/сут против штатных 167.1 (x1)",
+    "N=1.0: репо 7 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-01",
+   "repo": "AgenticOrgLab/ExecOrchestra",
+   "url": "https://github.com/AgenticOrgLab/ExecOrchestra",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 3212,
+   "forks": 20,
+   "open_issues": 9,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 9907,
+   "description": "Heterogeneous Resource Routing and Orchestration",
+   "topics": [],
+   "signals": {
+    "age_days": 27.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 11,
+    "window_h": 1.4,
+    "stars_per_day_recent": 190.7,
+    "lifetime_stars_per_day": 118.85,
+    "acceleration": 1.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.31,
+   "score_explain": [
+    "V=0.96: хвост 190.7 зв/сут против штатных 118.8 (x2)",
+    "N=1.0: репо 27 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-12",
+   "repo": "nateherkai/scroll-craft",
+   "url": "https://github.com/nateherkai/scroll-craft",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 5983,
+   "forks": 835,
+   "open_issues": 33,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10220,
+   "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+   "topics": [
+    "accessibility",
+    "agent-skills",
+    "ai-web-design",
+    "anthropic",
+    "claude-code",
+    "claude-code-plugin"
+   ],
+   "signals": {
+    "age_days": 108.9,
+    "last_push_days_ago": 69,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 38.0,
+    "lifetime_stars_per_day": 54.94,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.22,
+   "score_explain": [
+    "V=0.32: хвост 38.0 зв/сут против штатных 54.9 (x1)",
+    "N=0.6: репо 109 дн от роду",
+    "C=0.0: пуш 69 дн назад",
+    "fit=1.0 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-10",
+   "repo": "QwinkleTee/fastsh",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 1184,
+   "forks": 73,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3544,
+   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "topics": [],
+   "signals": {
+    "age_days": 3.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 45.3,
+    "lifetime_stars_per_day": 380.39,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.86,
+   "score_explain": [
+    "V=0.11: хвост 45.3 зв/сут против штатных 380.4 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-07",
+   "repo": "antostanislav/LoL-League-of-Legend",
+   "url": "https://github.com/antostanislav/LoL-League-of-Legend",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 119,
+   "forks": 2,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 59715,
+   "description": "league-of-legends, lol, champion guide, champion builds, runes, item builds, gaming, python game assistant,riot games",
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 238.0,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.47: хвост 144.0 зв/сут против штатных 238.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-09",
+   "repo": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 2522,
+   "forks": 367,
+   "open_issues": 7,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 1380,
+   "description": "Curated list of awesome Claude trading resources.",
+   "topics": [
+    "algorithmic-trading",
+    "claude"
+   ],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 88.4,
+    "lifetime_stars_per_day": 2321.04,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.04: хвост 88.4 зв/сут против штатных 2321.0 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-14",
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 14069,
+   "forks": 1183,
+   "open_issues": 87,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 203637,
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "topics": [],
+   "signals": {
+    "age_days": 180.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.7,
+    "stars_per_day_recent": 26.3,
+    "lifetime_stars_per_day": 78.09,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.17: хвост 26.3 зв/сут против штатных 78.1 (x0)",
+    "N=0.2: репо 180 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-05",
+   "repo": "larpcity/larp",
+   "url": "https://github.com/larpcity/larp",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 13244,
+   "forks": 2133,
+   "open_issues": 1330,
+   "language": "HLSL",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 30852,
+   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "topics": [],
+   "signals": {
+    "age_days": 4.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.0,
+    "stars_per_day_recent": 32.2,
+    "lifetime_stars_per_day": 3250.0,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.01: хвост 32.2 зв/сут против штатных 3250.0 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-04",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 168449,
+   "forks": 10817,
+   "open_issues": 12386,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4658017,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 267.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.9,
+    "stars_per_day_recent": 32.6,
+    "lifetime_stars_per_day": 629.96,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.71,
+   "score_explain": [
+    "V=0.03: хвост 32.6 зв/сут против штатных 630.0 (x0)",
+    "N=0.2: репо 267 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-11",
+   "repo": "colbymchenry/codegraph",
+   "url": "https://github.com/colbymchenry/codegraph",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 79923,
+   "forks": 5347,
+   "open_issues": 337,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 76096,
+   "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+   "topics": [],
+   "signals": {
+    "age_days": 324.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 42.8,
+    "lifetime_stars_per_day": 246.19,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.68,
+   "score_explain": [
+    "V=0.10: хвост 42.8 зв/сут против штатных 246.2 (x0)",
+    "N=0.2: репо 325 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-06",
+   "repo": "google/anneal",
+   "url": "https://github.com/google/anneal",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 1924,
+   "forks": 49,
+   "open_issues": 540,
+   "language": "Lean",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 314765,
+   "description": "Formal verification for Rust programs in Lean 4",
+   "topics": [
+    "formal-verification",
+    "lean4",
+    "rust",
+    "verification"
+   ],
+   "signals": {
+    "age_days": 14.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.7,
+    "stars_per_day_recent": 26.0,
+    "lifetime_stars_per_day": 130.24,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.52,
+   "score_explain": [
+    "V=0.18: хвост 26.0 зв/сут против штатных 130.2 (x0)",
+    "N=1.0: репо 15 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261209-13",
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "first_seen_at": "2026-12-09T12:57:25Z",
+   "channel": "gh_archive_watch",
+   "stars": 206174,
+   "forks": 24146,
+   "open_issues": 1623,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 6003,
+   "description": "Public repository for Agent Skills",
+   "topics": [
+    "agent-skills"
+   ],
+   "signals": {
+    "age_days": 442.9,
+    "last_push_days_ago": 4,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 37.9,
+    "lifetime_stars_per_day": 465.53,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.36,
+   "score_explain": [
+    "V=0.05: хвост 37.9 зв/сут против штатных 465.5 (x0)",
+    "N=0.2: репо 443 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-09T16:57:25Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
