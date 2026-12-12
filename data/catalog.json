@@ -177,7 +177,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 199,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "akitaonrails/ai-memory": {
 "repo": "akitaonrails/ai-memory",
@@ -1029,7 +1029,7 @@
 "repo": "cloudflare/security-audit-skill",
 "url": "https://github.com/cloudflare/security-audit-skill",
 "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-"stars": 85036.0,
+"stars": 85792.0,
 "spd": 279.1,
 "score": 0.98,
 "fit": 0.7,
@@ -1038,8 +1038,8 @@
 "license": "MIT",
 "language": "JavaScript",
 "first_seen": "2026-10-20T10:23:05Z",
-"last_seen": "2026-12-11T21:15:37Z",
-"hits": 86,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 87,
 "in_tg": false,
 "status": "active"
 },
@@ -1389,7 +1389,7 @@
 "repo": "stablyai/orca",
 "url": "https://github.com/stablyai/orca",
 "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-"stars": 176102.0,
+"stars": 176765.0,
 "spd": 378.1,
 "score": 0.82,
 "fit": 0.61,
@@ -1398,8 +1398,8 @@
 "license": "MIT",
 "language": "TypeScript",
 "first_seen": "2026-10-20T15:17:36Z",
-"last_seen": "2026-12-12T04:21:40Z",
-"hits": 109,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 110,
 "in_tg": false,
 "status": "active"
 },
@@ -1659,7 +1659,7 @@
 "repo": "sindresorhus/awesome",
 "url": "https://github.com/sindresorhus/awesome",
 "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-"stars": 547867.0,
+"stars": 551377.0,
 "spd": 144.0,
 "score": 0.53,
 "fit": 0.0,
@@ -1668,10 +1668,10 @@
 "license": "CC0-1.0",
 "language": "",
 "first_seen": "2026-10-20T19:30:26Z",
-"last_seen": "2026-12-05T12:29:32Z",
-"hits": 34,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 35,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "AhmadHassan-BTed/NaSuno": {
 "repo": "AhmadHassan-BTed/NaSuno",
@@ -4035,7 +4035,7 @@
 "repo": "pingdotgg/t3code",
 "url": "https://github.com/pingdotgg/t3code",
 "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-"stars": 96929.0,
+"stars": 97563.0,
 "spd": 144.0,
 "score": 0.98,
 "fit": 0.74,
@@ -4044,8 +4044,8 @@
 "license": "MIT",
 "language": "TypeScript",
 "first_seen": "2026-10-23T12:46:08Z",
-"last_seen": "2026-12-11T21:15:37Z",
-"hits": 100,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 101,
 "in_tg": false,
 "status": "active"
 },
@@ -7094,8 +7094,8 @@
 "Edge0-AI/Edge0": {
 "repo": "Edge0-AI/Edge0",
 "url": "https://github.com/Edge0-AI/Edge0",
-"description": "Run 35B MoE models in ~2.5 GB of RAM. Weights stream from SSD; a trained router predicts loads a step ahead. Mac, iPhone, Android, Windows supported",
-"stars": 10052.0,
+"description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
+"stars": 11833.0,
 "spd": 192.5,
 "score": 1.65,
 "fit": 0.89,
@@ -7104,10 +7104,10 @@
 "license": "Apache-2.0",
 "language": "C++",
 "first_seen": "2026-10-29T09:34:46Z",
-"last_seen": "2026-11-12T03:44:13Z",
-"hits": 2,
-"in_tg": false,
-"status": "cooled"
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 3,
+"in_tg": true,
+"status": "active"
 },
 "Nicovic17/vanish_webcam": {
 "repo": "Nicovic17/vanish_webcam",
@@ -8679,7 +8679,7 @@
 "repo": "ccch1mneyyy/dsh-Go",
 "url": "https://github.com/ccch1mneyyy/dsh-Go",
 "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-"stars": 47356.0,
+"stars": 48269.0,
 "spd": 144.0,
 "score": 1.04,
 "fit": 0.74,
@@ -8688,8 +8688,8 @@
 "license": "AGPL-3.0",
 "language": "Dart",
 "first_seen": "2026-10-30T15:12:18Z",
-"last_seen": "2026-12-12T04:21:40Z",
-"hits": 56,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 57,
 "in_tg": false,
 "status": "active"
 },
@@ -8787,7 +8787,7 @@
 "repo": "anthropics/skills",
 "url": "https://github.com/anthropics/skills",
 "description": "Public repository for Agent Skills",
-"stars": 206174.0,
+"stars": 207240.0,
 "spd": 144.0,
 "score": 0.46,
 "fit": 0.52,
@@ -8796,10 +8796,10 @@
 "license": null,
 "language": "Python",
 "first_seen": "2026-10-30T15:12:18Z",
-"last_seen": "2026-12-09T12:57:33Z",
-"hits": 24,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 25,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "jamixm4-crypto/natbypass": {
 "repo": "jamixm4-crypto/natbypass",
@@ -21236,7 +21236,7 @@
 "first_seen": "2026-11-11T22:52:10Z",
 "last_seen": "2026-11-15T01:13:11Z",
 "hits": 8,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "siyahandloom/jv16-powertools-desktop": {
@@ -21362,7 +21362,7 @@
 "first_seen": "2026-11-12T03:44:13Z",
 "last_seen": "2026-12-02T17:38:16Z",
 "hits": 13,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "agentes-chat/agentes-chat": {
@@ -21380,7 +21380,7 @@
 "first_seen": "2026-11-12T03:44:13Z",
 "last_seen": "2026-11-12T03:44:13Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "DeskLabs-OpenSource/DeskVoice": {
@@ -21398,7 +21398,7 @@
 "first_seen": "2026-11-12T03:44:13Z",
 "last_seen": "2026-11-12T03:44:13Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "op7418/guizang-game-skill": {
@@ -21416,7 +21416,7 @@
 "first_seen": "2026-11-12T03:44:13Z",
 "last_seen": "2026-11-12T03:44:13Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "K3leiYT/cool-record-edit": {
@@ -21549,7 +21549,7 @@
 "repo": "h4ckf0r0day/obscura",
 "url": "https://github.com/h4ckf0r0day/obscura",
 "description": "The headless browser for AI agents and web scraping",
-"stars": 34050,
+"stars": 40427.0,
 "spd": 66.1,
 "score": 0.78,
 "fit": 0.52,
@@ -21558,10 +21558,10 @@
 "license": "Apache-2.0",
 "language": "Rust",
 "first_seen": "2026-11-13T01:22:43Z",
-"last_seen": "2026-11-13T01:22:43Z",
-"hits": 1,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 2,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "fetchai/innovation-lab-examples": {
 "repo": "fetchai/innovation-lab-examples",
@@ -23163,7 +23163,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 8,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "actionhero/keryx": {
 "repo": "actionhero/keryx",
@@ -32727,7 +32727,7 @@
 "repo": "magnitudedev/magnitude",
 "url": "https://github.com/magnitudedev/magnitude",
 "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-"stars": 16701.0,
+"stars": 17933.0,
 "spd": 131.1,
 "score": 1.33,
 "fit": 0.52,
@@ -32736,10 +32736,10 @@
 "license": "Apache-2.0",
 "language": "Rust",
 "first_seen": "2026-11-26T01:51:41Z",
-"last_seen": "2026-12-11T04:14:08Z",
-"hits": 7,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 8,
 "in_tg": true,
-"status": "cooled"
+"status": "active"
 },
 "gloriavolkov/gotomeeting": {
 "repo": "gloriavolkov/gotomeeting",
@@ -33621,7 +33621,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 5,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "Pixel679-cmyk/windows-titlebar-blur-customizer": {
 "repo": "Pixel679-cmyk/windows-titlebar-blur-customizer",
@@ -35535,7 +35535,7 @@
 "repo": "twobirdsfly/Hentai-Park",
 "url": "https://github.com/twobirdsfly/Hentai-Park",
 "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-"stars": 8389.0,
+"stars": 8932.0,
 "spd": 68.1,
 "score": 1.77,
 "fit": 0.74,
@@ -35544,8 +35544,8 @@
 "license": "AGPL-3.0",
 "language": "TypeScript",
 "first_seen": "2026-11-28T09:55:59Z",
-"last_seen": "2026-12-12T04:21:40Z",
-"hits": 4,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 5,
 "in_tg": true,
 "status": "active"
 },
@@ -37353,7 +37353,7 @@
 "repo": "gelenmedya/rustyfiles",
 "url": "https://github.com/gelenmedya/rustyfiles",
 "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-"stars": 4988.0,
+"stars": 6751.0,
 "spd": 84.4,
 "score": 1.45,
 "fit": 0.48,
@@ -37362,10 +37362,10 @@
 "license": "MIT",
 "language": "Rust",
 "first_seen": "2026-11-29T10:41:58Z",
-"last_seen": "2026-12-09T06:59:42Z",
-"hits": 3,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 4,
 "in_tg": true,
-"status": "cooled"
+"status": "active"
 },
 "realidkroo/Mochy-Music": {
 "repo": "realidkroo/Mochy-Music",
@@ -40263,7 +40263,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 5,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "Consciousnesstefeel/cinema-4d": {
 "repo": "Consciousnesstefeel/cinema-4d",
@@ -40611,7 +40611,7 @@
 "repo": "Ray-lea/Argus",
 "url": "https://github.com/Ray-lea/Argus",
 "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-"stars": 13325.0,
+"stars": 15323.0,
 "spd": 144.0,
 "score": 1.52,
 "fit": 0.48,
@@ -40620,10 +40620,10 @@
 "license": "AGPL-3.0",
 "language": "Rust",
 "first_seen": "2026-12-05T12:29:32Z",
-"last_seen": "2026-12-11T04:14:08Z",
-"hits": 10,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 11,
 "in_tg": true,
-"status": "cooled"
+"status": "active"
 },
 "unslothai/unsloth": {
 "repo": "unslothai/unsloth",
@@ -41379,7 +41379,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 3,
 "in_tg": true,
-"status": "active"
+"status": "cooled"
 },
 "xuliang2024/video-watermark-remover": {
 "repo": "xuliang2024/video-watermark-remover",
@@ -41739,13 +41739,13 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 3,
 "in_tg": true,
-"status": "active"
+"status": "cooled"
 },
 "tiann/iDroid": {
 "repo": "tiann/iDroid",
 "url": "https://github.com/tiann/iDroid",
 "description": "Open an app. You're in iOS.",
-"stars": 8400.0,
+"stars": 9072.0,
 "spd": 97.3,
 "score": 0.39,
 "fit": 0.0,
@@ -41754,8 +41754,8 @@
 "license": "GPL-3.0",
 "language": "C++",
 "first_seen": "2026-12-09T22:18:09Z",
-"last_seen": "2026-12-12T04:21:40Z",
-"hits": 7,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 8,
 "in_tg": false,
 "status": "active"
 },
@@ -41889,7 +41889,7 @@
 "repo": "Koimsurai/Arke",
 "url": "https://github.com/Koimsurai/Arke",
 "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-"stars": 10129.0,
+"stars": 10619.0,
 "spd": 70.0,
 "score": 0.93,
 "fit": 0.5,
@@ -41898,8 +41898,8 @@
 "license": "AGPL-3.0",
 "language": "Rust",
 "first_seen": "2026-12-10T19:55:26Z",
-"last_seen": "2026-12-12T04:21:40Z",
-"hits": 3,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 4,
 "in_tg": false,
 "status": "active"
 },
@@ -42009,7 +42009,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 2,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "ampdonortrolley/antimicrox-Enhanced": {
 "repo": "ampdonortrolley/antimicrox-Enhanced",
@@ -42063,7 +42063,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 2,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "51bodila/all-uncensored-ai": {
 "repo": "51bodila/all-uncensored-ai",
@@ -42177,7 +42177,7 @@
 "repo": "skuza-oss/vodka",
 "url": "https://github.com/skuza-oss/vodka",
 "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-"stars": 3243.0,
+"stars": 4338.0,
 "spd": 117.9,
 "score": 0.54,
 "fit": 0.0,
@@ -42186,8 +42186,8 @@
 "license": "GPL-3.0",
 "language": "HLSL",
 "first_seen": "2026-12-11T04:14:08Z",
-"last_seen": "2026-12-11T21:15:37Z",
-"hits": 3,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 4,
 "in_tg": false,
 "status": "active"
 },
@@ -42207,7 +42207,7 @@
 "last_seen": "2026-12-12T04:21:40Z",
 "hits": 2,
 "in_tg": true,
-"status": "new"
+"status": "active"
 },
 "juansebsol/re-pixel": {
 "repo": "juansebsol/re-pixel",
@@ -42225,7 +42225,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 1,
 "in_tg": true,
-"status": "new"
+"status": "cooled"
 },
 "hyscaler/HyScribe": {
 "repo": "hyscaler/HyScribe",
@@ -42243,7 +42243,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "VictorTaelin/OptMem": {
 "repo": "VictorTaelin/OptMem",
@@ -42261,7 +42261,7 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "QwenLM/Qwen-SVG": {
 "repo": "QwenLM/Qwen-SVG",
@@ -42279,23 +42279,23 @@
 "last_seen": "2026-12-11T10:25:56Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "ACE-Music/ACE-Music-V1-Flash": {
 "repo": "ACE-Music/ACE-Music-V1-Flash",
 "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
 "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-"stars": 197,
-"spd": 27.2,
-"score": 1.19,
+"stars": 731.0,
+"spd": 144.0,
+"score": 1.34,
 "fit": 1.0,
 "risk": 0.0,
 "ps": "PS-ml",
 "license": "Apache-2.0",
 "language": "Python",
 "first_seen": "2026-12-11T21:15:37Z",
-"last_seen": "2026-12-11T21:15:37Z",
-"hits": 1,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 2,
 "in_tg": true,
 "status": "new"
 },
@@ -42303,17 +42303,17 @@
 "repo": "mksglu/context-mode",
 "url": "https://github.com/mksglu/context-mode",
 "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-"stars": 36629,
-"spd": 23.0,
-"score": 0.85,
+"stars": 37338.0,
+"spd": 27.7,
+"score": 0.87,
 "fit": 0.74,
 "risk": 0.0,
 "ps": "PS-infer",
 "license": "NOASSERTION",
 "language": "JavaScript",
 "first_seen": "2026-12-11T21:15:37Z",
-"last_seen": "2026-12-11T21:15:37Z",
-"hits": 1,
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 2,
 "in_tg": false,
 "status": "new"
 },
@@ -42349,6 +42349,96 @@
 "language": "Python",
 "first_seen": "2026-12-12T04:21:40Z",
 "last_seen": "2026-12-12T04:21:40Z",
+"hits": 1,
+"in_tg": false,
+"status": "new"
+},
+"heardlabs/heard": {
+"repo": "heardlabs/heard",
+"url": "https://github.com/heardlabs/heard",
+"description": "Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or ",
+"stars": 2274,
+"spd": 51.2,
+"score": 1.76,
+"fit": 0.76,
+"risk": 0.0,
+"ps": "PS-dev",
+"license": "Apache-2.0",
+"language": "Python",
+"first_seen": "2026-12-12T11:22:36Z",
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 1,
+"in_tg": true,
+"status": "new"
+},
+"sherwinvishesh/Intelligent-Model-Router": {
+"repo": "sherwinvishesh/Intelligent-Model-Router",
+"url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+"description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+"stars": 366,
+"spd": 21.7,
+"score": 1.7,
+"fit": 0.96,
+"risk": 0.0,
+"ps": "PS-infer",
+"license": "Apache-2.0",
+"language": "Python",
+"first_seen": "2026-12-12T11:22:36Z",
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 1,
+"in_tg": true,
+"status": "new"
+},
+"Kanvis-chen/kanvis-studio-3.0": {
+"repo": "Kanvis-chen/kanvis-studio-3.0",
+"url": "https://github.com/Kanvis-chen/kanvis-studio-3.0",
+"description": "Kanvis Studio 3.0 workbench snapshot for editable motion-layer reconstruction of the 50-effects tutorial promo.",
+"stars": 125,
+"spd": 20.3,
+"score": 1.33,
+"fit": 0.43,
+"risk": 0.0,
+"ps": "PS-doc",
+"license": "MIT",
+"language": "TypeScript",
+"first_seen": "2026-12-12T11:22:36Z",
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 1,
+"in_tg": true,
+"status": "new"
+},
+"Cpuflohammer/caplabss": {
+"repo": "Cpuflohammer/caplabss",
+"url": "https://github.com/Cpuflohammer/caplabss",
+"description": "",
+"stars": 67,
+"spd": 144.0,
+"score": 1.06,
+"fit": 0.48,
+"risk": 0.0,
+"ps": "PS-infra",
+"license": null,
+"language": "C++",
+"first_seen": "2026-12-12T11:22:36Z",
+"last_seen": "2026-12-12T11:22:36Z",
+"hits": 1,
+"in_tg": false,
+"status": "new"
+},
+"storytold/pdfcraft": {
+"repo": "storytold/pdfcraft",
+"url": "https://github.com/storytold/pdfcraft",
+"description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+"stars": 22966,
+"spd": 25.3,
+"score": 0.68,
+"fit": 0.45,
+"risk": 0.0,
+"ps": "PS-dev",
+"license": "Apache-2.0",
+"language": "Rust",
+"first_seen": "2026-12-12T11:22:36Z",
+"last_seen": "2026-12-12T11:22:36Z",
 "hits": 1,
 "in_tg": false,
 "status": "new"
