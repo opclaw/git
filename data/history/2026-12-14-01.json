@@ -1,0 +1,825 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-14T01:08:33Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-13-21",
+  "to": "2026-12-14-0",
+  "watch_events": 539,
+  "repos": 458,
+  "actors": 511,
+  "ring_accounts": 0,
+  "api_calls": 15,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261214-08",
+   "repo": "akshaykdm40-debug/solana-sniper-bot",
+   "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 111,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 327,
+   "description": "Solana Sniper Bot scans blocks, auto-buys filtered launches, and shows live safety checks.",
+   "topics": [
+    "memecoin",
+    "memecoin-bot",
+    "memecoinbot",
+    "memecoins",
+    "pumpdotfun",
+    "raydium-bot"
+   ],
+   "signals": {
+    "age_days": 4.1,
+    "last_push_days_ago": 4,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 26.89,
+    "acceleration": 5.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.16,
+   "score_explain": [
+    "V=1.85: хвост 144.0 зв/сут против штатных 26.9 (x5)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-09",
+   "repo": "Palomoysua0509/hyperliquid-trade-bot",
+   "url": "https://github.com/Palomoysua0509/hyperliquid-trade-bot",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 110,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 306,
+   "description": "Rebuild trader ROI, PnL, win rate and drawdown with Hyperliquid Trade Bot.",
+   "topics": [
+    "copytrading-hyperliquid",
+    "dca-bot",
+    "defi-automation",
+    "defi-bot",
+    "defi-bots",
+    "free-defi-bot"
+   ],
+   "signals": {
+    "age_days": 4.1,
+    "last_push_days_ago": 4,
+    "stars_in_window": 3,
+    "window_h": 0.6,
+    "stars_per_day_recent": 120.3,
+    "lifetime_stars_per_day": 26.61,
+    "acceleration": 4.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.95,
+   "score_explain": [
+    "V=1.71: хвост 120.3 зв/сут против штатных 26.6 (x5)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-10",
+   "repo": "gtechx21/zenith-image-generator",
+   "url": "https://github.com/gtechx21/zenith-image-generator",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 110,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 330,
+   "description": "Generate images from text prompts with automatic API token rotation and selectable aspect ratios.",
+   "topics": [
+    "biome",
+    "cloudflare",
+    "gitee-ai",
+    "huggingface",
+    "image-generation-ai",
+    "modelscope"
+   ],
+   "signals": {
+    "age_days": 4.1,
+    "last_push_days_ago": 4,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 80.8,
+    "lifetime_stars_per_day": 26.66,
+    "acceleration": 3.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.85,
+   "score_explain": [
+    "V=1.39: хвост 80.8 зв/сут против штатных 26.7 (x3)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-11",
+   "repo": "prebodakumarasinghe-coder/quicksnip-ocr-utility",
+   "url": "https://github.com/prebodakumarasinghe-coder/quicksnip-ocr-utility",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 110,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 319,
+   "description": "QuickSnip OCR Utility captures screen regions and extracts editable text via Tesseract.",
+   "topics": [
+    "google-alternative",
+    "google-lens",
+    "google-lens-alternative",
+    "image",
+    "image-recognition",
+    "image-search"
+   ],
+   "signals": {
+    "age_days": 4.1,
+    "last_push_days_ago": 4,
+    "stars_in_window": 3,
+    "window_h": 1.4,
+    "stars_per_day_recent": 51.1,
+    "lifetime_stars_per_day": 26.63,
+    "acceleration": 1.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.56,
+   "score_explain": [
+    "V=1.07: хвост 51.1 зв/сут против штатных 26.6 (x2)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-13",
+   "repo": "LOOSER113/gocryptotrader-bot",
+   "url": "https://github.com/LOOSER113/gocryptotrader-bot",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 110,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 498,
+   "description": "GoCryptoTrader Bot automates trades across exchanges, backtests strategies, and tracks portfolios.",
+   "topics": [
+    "cryptocurrency",
+    "exchange",
+    "go"
+   ],
+   "signals": {
+    "age_days": 4.1,
+    "last_push_days_ago": 4,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 42.3,
+    "lifetime_stars_per_day": 26.6,
+    "acceleration": 1.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.29,
+   "score_explain": [
+    "V=0.95: хвост 42.3 зв/сут против штатных 26.6 (x2)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-03",
+   "repo": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 1868,
+   "forks": 169,
+   "open_issues": 16,
+   "language": "C",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 2166,
+   "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy"
+   ],
+   "signals": {
+    "age_days": 11.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 1.8,
+    "stars_per_day_recent": 91.1,
+    "lifetime_stars_per_day": 161.51,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.26,
+   "score_explain": [
+    "V=0.45: хвост 91.1 зв/сут против штатных 161.5 (x1)",
+    "N=1.0: репо 12 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-02",
+   "repo": "FixJoinerShape/Lossless-Scaling-2026",
+   "url": "https://github.com/FixJoinerShape/Lossless-Scaling-2026",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 55,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 166,
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "topics": [
+    "lossless-scal-download",
+    "lossless-scaling-patched"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 1.6,
+    "stars_per_day_recent": 106.4,
+    "lifetime_stars_per_day": 110.0,
+    "acceleration": 1.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.2,
+   "score_explain": [
+    "V=0.68: хвост 106.4 зв/сут против штатных 110.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-01",
+   "repo": "gelenmedya/rustyfiles",
+   "url": "https://github.com/gelenmedya/rustyfiles",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 9101,
+   "forks": 543,
+   "open_issues": 616,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 152935,
+   "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+   "topics": [
+    "archive-manager",
+    "desktop-app",
+    "dual-pane",
+    "explorer-alternative",
+    "file-browser",
+    "file-explorer"
+   ],
+   "signals": {
+    "age_days": 36.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 10,
+    "window_h": 3.0,
+    "stars_per_day_recent": 80.9,
+    "lifetime_stars_per_day": 251.3,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.98,
+   "score_explain": [
+    "V=0.28: хвост 80.9 зв/сут против штатных 251.3 (x0)",
+    "N=1.0: репо 36 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-05",
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 11699,
+   "forks": 1514,
+   "open_issues": 35,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 29992,
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "topics": [],
+   "signals": {
+    "age_days": 63.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 3.8,
+    "stars_per_day_recent": 37.9,
+    "lifetime_stars_per_day": 183.14,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.94,
+   "score_explain": [
+    "V=0.11: хвост 37.9 зв/сут против штатных 183.1 (x0)",
+    "N=0.6: репо 64 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-15",
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 23525,
+   "forks": 1826,
+   "open_issues": 227,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 30819,
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "signals": {
+    "age_days": 11.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.1,
+    "stars_per_day_recent": 23.0,
+    "lifetime_stars_per_day": 2083.47,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.93,
+   "score_explain": [
+    "V=0.01: хвост 23.0 зв/сут против штатных 2083.5 (x0)",
+    "N=1.0: репо 11 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-06",
+   "repo": "MemoryRookTunnel/Lossless-Scaling-Desktop",
+   "url": "https://github.com/MemoryRookTunnel/Lossless-Scaling-Desktop",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 275,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 166,
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "topics": [
+    "lossless-scal-download",
+    "lossless-scaling-patched"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 0.0,
+    "stars_per_day_recent": 240.0,
+    "lifetime_stars_per_day": 550.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.92,
+   "score_explain": [
+    "V=0.36: хвост 240.0 зв/сут против штатных 550.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-04",
+   "repo": "rokartur/rscode",
+   "url": "https://github.com/rokartur/rscode",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 4836,
+   "forks": 273,
+   "open_issues": 135,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 1331639,
+   "description": "Visual Studio Code, rebuilt in Rust",
+   "topics": [],
+   "signals": {
+    "age_days": 18.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 2.9,
+    "stars_per_day_recent": 57.0,
+    "lifetime_stars_per_day": 259.65,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.9,
+   "score_explain": [
+    "V=0.20: хвост 57.0 зв/сут против штатных 259.6 (x0)",
+    "N=1.0: репо 19 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-07",
+   "repo": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 87042,
+   "forks": 6390,
+   "open_issues": 174,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1096,
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "topics": [],
+   "signals": {
+    "age_days": 178.5,
+    "last_push_days_ago": 4,
+    "stars_in_window": 4,
+    "window_h": 2.1,
+    "stars_per_day_recent": 45.2,
+    "lifetime_stars_per_day": 487.74,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.88,
+   "score_explain": [
+    "V=0.05: хвост 45.2 зв/сут против штатных 487.7 (x0)",
+    "N=0.6: репо 178 дн от роду",
+    "C=1.0: пуш 4 дн назад",
+    "fit=0.7 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-14",
+   "repo": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 51874,
+   "forks": 2166,
+   "open_issues": 1553,
+   "language": "Dart",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 1131860,
+   "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+   "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness"
+   ],
+   "signals": {
+    "age_days": 49.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 37.8,
+    "lifetime_stars_per_day": 1043.59,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.85,
+   "score_explain": [
+    "V=0.04: хвост 37.8 зв/сут против штатных 1043.6 (x0)",
+    "N=0.6: репо 50 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261214-12",
+   "repo": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "first_seen_at": "2026-12-14T01:08:33Z",
+   "channel": "gh_archive_watch",
+   "stars": 498438,
+   "forks": 119746,
+   "open_issues": 1144,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 318508,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp"
+   ],
+   "signals": {
+    "age_days": 244.0,
+    "last_push_days_ago": -1,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 45.7,
+    "lifetime_stars_per_day": 2042.68,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.01: хвост 45.7 зв/сут против штатных 2042.7 (x0)",
+    "N=0.2: репо 244 дн от роду",
+    "C=1.0: пуш -1 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-14T05:08:33Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
