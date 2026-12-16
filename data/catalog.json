@@ -74,8 +74,8 @@
 "KnifeLemon/Filee": {
 "repo": "KnifeLemon/Filee",
 "url": "https://github.com/KnifeLemon/Filee",
-"description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-"stars": 34698.0,
+"description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+"stars": 36935.0,
 "spd": 144.0,
 "score": 1.31,
 "fit": 0.96,
@@ -84,10 +84,10 @@
 "license": "MIT",
 "language": "C#",
 "first_seen": "2026-10-19T20:57:58Z",
-"last_seen": "2026-12-08T10:46:44Z",
-"hits": 39,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 40,
 "in_tg": true,
-"status": "cooled"
+"status": "active"
 },
 "YuJunZhiXue/dsh-purge": {
 "repo": "YuJunZhiXue/dsh-purge",
@@ -345,7 +345,7 @@
 "repo": "mattpocock/skills",
 "url": "https://github.com/mattpocock/skills",
 "description": "Skills for Real Engineers. Straight from my .agents directory.",
-"stars": 348634.0,
+"stars": 349092.0,
 "spd": 1104.0,
 "score": 0.87,
 "fit": 0.52,
@@ -354,8 +354,8 @@
 "license": "MIT",
 "language": "Shell",
 "first_seen": "2026-10-19T20:57:58Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 66,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 67,
 "in_tg": false,
 "status": "active"
 },
@@ -903,7 +903,7 @@
 "repo": "Niko1221/Strata",
 "url": "https://github.com/Niko1221/Strata",
 "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-"stars": 63685.0,
+"stars": 64651.0,
 "spd": 191.8,
 "score": 1.04,
 "fit": 0.74,
@@ -912,10 +912,10 @@
 "license": "MIT",
 "language": "C++",
 "first_seen": "2026-10-20T10:23:05Z",
-"last_seen": "2026-12-15T05:31:34Z",
-"hits": 42,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 43,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "storytold/photocraft": {
 "repo": "storytold/photocraft",
@@ -1029,7 +1029,7 @@
 "repo": "cloudflare/security-audit-skill",
 "url": "https://github.com/cloudflare/security-audit-skill",
 "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-"stars": 87842.0,
+"stars": 88192.0,
 "spd": 279.1,
 "score": 0.98,
 "fit": 0.7,
@@ -1038,8 +1038,8 @@
 "license": "MIT",
 "language": "JavaScript",
 "first_seen": "2026-10-20T10:23:05Z",
-"last_seen": "2026-12-15T12:51:06Z",
-"hits": 92,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 93,
 "in_tg": false,
 "status": "active"
 },
@@ -1389,7 +1389,7 @@
 "repo": "stablyai/orca",
 "url": "https://github.com/stablyai/orca",
 "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-"stars": 186917.0,
+"stars": 187962.0,
 "spd": 378.1,
 "score": 0.82,
 "fit": 0.61,
@@ -1398,8 +1398,8 @@
 "license": "MIT",
 "language": "TypeScript",
 "first_seen": "2026-10-20T15:17:36Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 118,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 119,
 "in_tg": false,
 "status": "active"
 },
@@ -1857,7 +1857,7 @@
 "repo": "heygen-com/hyperframes",
 "url": "https://github.com/heygen-com/hyperframes",
 "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-"stars": 107280.0,
+"stars": 107909.0,
 "spd": 912.0,
 "score": 1.58,
 "fit": 0.96,
@@ -1866,8 +1866,8 @@
 "license": "Apache-2.0",
 "language": "TypeScript",
 "first_seen": "2026-10-21T01:28:35Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 44,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 45,
 "in_tg": true,
 "status": "active"
 },
@@ -6806,20 +6806,20 @@
 "horizon-rust/horizon": {
 "repo": "horizon-rust/horizon",
 "url": "https://github.com/horizon-rust/horizon",
-"description": "Minecraft: Java Edition 26.3 rewritten from scratch in Rust, checked against vanilla with 281 differential harnesses. Get it with the Horizon launcher.",
-"stars": 9933.0,
-"spd": 85.9,
+"description": "Minecraft 26.3 rewritten in Rust.",
+"stars": 14535.0,
+"spd": 144.0,
 "score": 1.07,
 "fit": 0.5,
 "risk": 0.0,
 "ps": "PS-ml",
-"license": "MIT",
+"license": "NOASSERTION",
 "language": "Rust",
 "first_seen": "2026-10-28T13:14:37Z",
-"last_seen": "2026-11-15T08:15:57Z",
-"hits": 8,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 9,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "Developer-Y/cs-video-courses": {
 "repo": "Developer-Y/cs-video-courses",
@@ -6963,7 +6963,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 7,
 "in_tg": true,
-"status": "active"
+"status": "cooled"
 },
 "milind-soni/OpenMausBot": {
 "repo": "milind-soni/OpenMausBot",
@@ -8679,7 +8679,7 @@
 "repo": "ccch1mneyyy/dsh-Go",
 "url": "https://github.com/ccch1mneyyy/dsh-Go",
 "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-"stars": 57526.0,
+"stars": 58369.0,
 "spd": 144.0,
 "score": 1.04,
 "fit": 0.74,
@@ -8688,8 +8688,8 @@
 "license": "AGPL-3.0",
 "language": "Dart",
 "first_seen": "2026-10-30T15:12:18Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 67,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 68,
 "in_tg": false,
 "status": "active"
 },
@@ -24152,7 +24152,7 @@
 "first_seen": "2026-11-16T07:44:36Z",
 "last_seen": "2026-11-16T18:04:57Z",
 "hits": 2,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "Continuum-AI-Corp/OrcaRouter-Lite": {
@@ -24170,7 +24170,7 @@
 "first_seen": "2026-11-16T07:44:36Z",
 "last_seen": "2026-11-20T17:41:38Z",
 "hits": 2,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "brave-shell-07/izotope-rx-11-desktop": {
@@ -24188,7 +24188,7 @@
 "first_seen": "2026-11-16T07:44:36Z",
 "last_seen": "2026-11-18T10:31:59Z",
 "hits": 2,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "the-ava-ward/visual-studio-pro-desktop": {
@@ -24350,7 +24350,7 @@
 "first_seen": "2026-11-16T11:47:20Z",
 "last_seen": "2026-11-16T11:47:20Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "ShayanAbbas1/dbdelve": {
@@ -24368,7 +24368,7 @@
 "first_seen": "2026-11-16T11:47:20Z",
 "last_seen": "2026-11-16T11:47:20Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "DosukaSOL/PushFPS": {
@@ -24386,7 +24386,7 @@
 "first_seen": "2026-11-16T11:47:20Z",
 "last_seen": "2026-11-16T11:47:20Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "jingyaogong/minimind": {
@@ -33621,7 +33621,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 9,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "Pixel679-cmyk/windows-titlebar-blur-customizer": {
 "repo": "Pixel679-cmyk/windows-titlebar-blur-customizer",
@@ -37353,7 +37353,7 @@
 "repo": "gelenmedya/rustyfiles",
 "url": "https://github.com/gelenmedya/rustyfiles",
 "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-"stars": 12109.0,
+"stars": 12627.0,
 "spd": 114.1,
 "score": 1.45,
 "fit": 0.48,
@@ -37362,8 +37362,8 @@
 "license": "MIT",
 "language": "Rust",
 "first_seen": "2026-11-29T10:41:58Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 9,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 10,
 "in_tg": true,
 "status": "active"
 },
@@ -40611,7 +40611,7 @@
 "repo": "Ray-lea/Argus",
 "url": "https://github.com/Ray-lea/Argus",
 "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-"stars": 21884.0,
+"stars": 22464.0,
 "spd": 144.0,
 "score": 1.52,
 "fit": 0.48,
@@ -40620,8 +40620,8 @@
 "license": "AGPL-3.0",
 "language": "Rust",
 "first_seen": "2026-12-05T12:29:32Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 17,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 18,
 "in_tg": true,
 "status": "active"
 },
@@ -41529,7 +41529,7 @@
 "repo": "wrong-nebula/sculta",
 "url": "https://github.com/wrong-nebula/sculta",
 "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-"stars": 28799.0,
+"stars": 29384.0,
 "spd": 104.9,
 "score": 0.96,
 "fit": 0.74,
@@ -41538,8 +41538,8 @@
 "license": "GPL-3.0",
 "language": "Rust",
 "first_seen": "2026-12-08T22:14:59Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 14,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 15,
 "in_tg": false,
 "status": "active"
 },
@@ -41757,7 +41757,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 13,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "FaceOnLive/Face-Recognition-SDK-Linux": {
 "repo": "FaceOnLive/Face-Recognition-SDK-Linux",
@@ -42177,7 +42177,7 @@
 "repo": "skuza-oss/vodka",
 "url": "https://github.com/skuza-oss/vodka",
 "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-"stars": 9336.0,
+"stars": 11989.0,
 "spd": 117.9,
 "score": 0.54,
 "fit": 0.0,
@@ -42186,10 +42186,10 @@
 "license": "GPL-3.0",
 "language": "HLSL",
 "first_seen": "2026-12-11T04:14:08Z",
-"last_seen": "2026-12-14T15:52:30Z",
-"hits": 9,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 10,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "XiaomingX/ai-money-maker-handbook": {
 "repo": "XiaomingX/ai-money-maker-handbook",
@@ -42663,7 +42663,7 @@
 "repo": "LewisOrton/tailremote",
 "url": "https://github.com/LewisOrton/tailremote",
 "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-"stars": 7843.0,
+"stars": 8448.0,
 "spd": 141.6,
 "score": 1.32,
 "fit": 0.65,
@@ -42672,8 +42672,8 @@
 "license": "AGPL-3.0",
 "language": "C",
 "first_seen": "2026-12-13T18:16:22Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 5,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 6,
 "in_tg": true,
 "status": "active"
 },
@@ -42699,26 +42699,26 @@
 "repo": "Hithink-Tech-Org/Financial-API",
 "url": "https://github.com/Hithink-Tech-Org/Financial-API",
 "description": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock mark",
-"stars": 5482,
-"spd": 38.4,
-"score": 1.23,
+"stars": 6305.0,
+"spd": 56.6,
+"score": 1.32,
 "fit": 0.74,
 "risk": 0.0,
 "ps": "PS-infer",
 "license": "MIT",
 "language": "HTML",
 "first_seen": "2026-12-13T18:16:22Z",
-"last_seen": "2026-12-13T18:16:22Z",
-"hits": 1,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 2,
 "in_tg": true,
-"status": "cooled"
+"status": "active"
 },
 "rokartur/rscode": {
 "repo": "rokartur/rscode",
 "url": "https://github.com/rokartur/rscode",
 "description": "Visual Studio Code, rebuilt in Rust",
-"stars": 10092.0,
-"spd": 100.6,
+"stars": 11431.0,
+"spd": 144.0,
 "score": 0.98,
 "fit": 0.48,
 "risk": 0.0,
@@ -42726,8 +42726,8 @@
 "license": "Apache-2.0",
 "language": "Rust",
 "first_seen": "2026-12-13T18:16:22Z",
-"last_seen": "2026-12-15T12:51:06Z",
-"hits": 5,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 6,
 "in_tg": false,
 "status": "active"
 },
@@ -42879,7 +42879,7 @@
 "repo": "danieldaeschle/rusty-teams",
 "url": "https://github.com/danieldaeschle/rusty-teams",
 "description": "A fast, native Microsoft Teams chat client.",
-"stars": 624,
+"stars": 2297.0,
 "spd": 48.0,
 "score": 1.63,
 "fit": 0.48,
@@ -42888,10 +42888,10 @@
 "license": "MIT",
 "language": "Rust",
 "first_seen": "2026-12-14T08:09:31Z",
-"last_seen": "2026-12-14T08:09:31Z",
-"hits": 1,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 2,
 "in_tg": true,
-"status": "cooled"
+"status": "active"
 },
 "NVlabs/nanolize": {
 "repo": "NVlabs/nanolize",
@@ -43215,7 +43215,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "FaceClimberLive/lumion": {
 "repo": "FaceClimberLive/lumion",
@@ -43233,7 +43233,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "mustafa-soylu-full-stack-developer/sos-signal": {
 "repo": "mustafa-soylu-full-stack-developer/sos-signal",
@@ -43251,7 +43251,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "CementServant/blox-fruits-script": {
 "repo": "CementServant/blox-fruits-script",
@@ -43269,7 +43269,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "borderdriverexalt/trx-drainer-bot": {
 "repo": "borderdriverexalt/trx-drainer-bot",
@@ -43287,7 +43287,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "ohmdataharbor/acorn-tv": {
 "repo": "ohmdataharbor/acorn-tv",
@@ -43305,7 +43305,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "Inletiareactor/metatrader": {
 "repo": "Inletiareactor/metatrader",
@@ -43323,7 +43323,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "rastogianant999-dev/dropbox-config": {
 "repo": "rastogianant999-dev/dropbox-config",
@@ -43341,7 +43341,7 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "doorlessai/explainer-video": {
 "repo": "doorlessai/explainer-video",
@@ -43359,13 +43359,13 @@
 "last_seen": "2026-12-15T12:51:06Z",
 "hits": 1,
 "in_tg": true,
-"status": "new"
+"status": "cooled"
 },
 "walidboulanouar/freefall": {
 "repo": "walidboulanouar/freefall",
 "url": "https://github.com/walidboulanouar/freefall",
 "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-"stars": 10181.0,
+"stars": 14064.0,
 "spd": 222.6,
 "score": 1.14,
 "fit": 1.0,
@@ -43374,10 +43374,10 @@
 "license": "MIT",
 "language": "Python",
 "first_seen": "2026-12-15T12:51:06Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 3,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 4,
 "in_tg": true,
-"status": "new"
+"status": "active"
 },
 "keklick1337/7zip-extended": {
 "repo": "keklick1337/7zip-extended",
@@ -43419,8 +43419,8 @@
 "repo": "saadkamal/opensky",
 "url": "https://github.com/saadkamal/opensky",
 "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-"stars": 1243,
-"spd": 33.4,
+"stars": 1688.0,
+"spd": 36.5,
 "score": 1.12,
 "fit": 0.96,
 "risk": 0.0,
@@ -43428,8 +43428,8 @@
 "license": "MIT",
 "language": "JavaScript",
 "first_seen": "2026-12-16T06:40:33Z",
-"last_seen": "2026-12-16T06:40:33Z",
-"hits": 1,
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 2,
 "in_tg": true,
 "status": "new"
 },
@@ -43483,6 +43483,78 @@
 "language": "TypeScript",
 "first_seen": "2026-12-16T06:40:33Z",
 "last_seen": "2026-12-16T06:40:33Z",
+"hits": 1,
+"in_tg": false,
+"status": "new"
+},
+"anaskhichi470-cmyk/Anime-Hent-Generation-AI-PC": {
+"repo": "anaskhichi470-cmyk/Anime-Hent-Generation-AI-PC",
+"url": "https://github.com/anaskhichi470-cmyk/Anime-Hent-Generation-AI-PC",
+"description": "Anime/Hentai AI Generator is an AI-powered tool for creating anime-style images and artwork from text prompts. It allows users to generate unique characters, scenes, and illustrations with customizabl",
+"stars": 74,
+"spd": 144.0,
+"score": 1.96,
+"fit": 0.74,
+"risk": 0.0,
+"ps": "PS-infer",
+"license": "MIT",
+"language": "",
+"first_seen": "2026-12-16T13:40:46Z",
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 1,
+"in_tg": true,
+"status": "new"
+},
+"DEEIX-AI/Winc": {
+"repo": "DEEIX-AI/Winc",
+"url": "https://github.com/DEEIX-AI/Winc",
+"description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+"stars": 3988,
+"spd": 31.0,
+"score": 1.21,
+"fit": 0.76,
+"risk": 0.0,
+"ps": "PS-dev",
+"license": "GPL-3.0",
+"language": "Rust",
+"first_seen": "2026-12-16T13:40:46Z",
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 1,
+"in_tg": true,
+"status": "new"
+},
+"ycnaFancy/dshlauncher": {
+"repo": "ycnaFancy/dshlauncher",
+"url": "https://github.com/ycnaFancy/dshlauncher",
+"description": "",
+"stars": 189,
+"spd": 29.2,
+"score": 0.86,
+"fit": 0.0,
+"risk": 0.0,
+"ps": "PS-unknown",
+"license": "MIT",
+"language": "C#",
+"first_seen": "2026-12-16T13:40:46Z",
+"last_seen": "2026-12-16T13:40:46Z",
+"hits": 1,
+"in_tg": false,
+"status": "new"
+},
+"ossu/computer-science": {
+"repo": "ossu/computer-science",
+"url": "https://github.com/ossu/computer-science",
+"description": "🎓 Path to a free self-taught education in Computer Science!",
+"stars": 213572,
+"spd": 26.8,
+"score": 0.83,
+"fit": 0.48,
+"risk": 0.0,
+"ps": "PS-infra",
+"license": "MIT",
+"language": "HTML",
+"first_seen": "2026-12-16T13:40:46Z",
+"last_seen": "2026-12-16T13:40:46Z",
 "hits": 1,
 "in_tg": false,
 "status": "new"
