@@ -1,0 +1,561 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-17T15:58:04Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-17-11",
+  "to": "2026-12-17-14",
+  "watch_events": 722,
+  "repos": 655,
+  "actors": 684,
+  "ring_accounts": 1,
+  "api_calls": 10,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261217-06",
+   "repo": "mergesun2005/arturia-efx-fragments",
+   "url": "https://github.com/mergesun2005/arturia-efx-fragments",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 80,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 665,
+   "description": "For sound designers and electronic musicians, Arturia Efx Fragments is the granular effect plugin that reshapes samples into evolving textures and rhythmic grains.",
+   "topics": [
+    "analog",
+    "arturia",
+    "arturia-5",
+    "arturia-dx7-v-tutorial",
+    "arturia-dx7-v-windows-11",
+    "arturia-efx"
+   ],
+   "signals": {
+    "age_days": 1.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 46.03,
+    "acceleration": 3.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.01,
+   "score_explain": [
+    "V=1.42: хвост 144.0 зв/сут против штатных 46.0 (x3)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-07",
+   "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+   "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 350,
+   "forks": 0,
+   "open_issues": 2,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 531,
+   "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+   "topics": [
+    "adult-ai",
+    "ai-futa-generator",
+    "ai-girfriend-call",
+    "ai-girl",
+    "ai-girlfriend",
+    "ai-image-generator-free"
+   ],
+   "signals": {
+    "age_days": 2.0,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 176.33,
+    "acceleration": 0.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.3,
+   "score_explain": [
+    "V=0.60: хвост 144.0 зв/сут против штатных 176.3 (x1)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-08",
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 18781,
+   "forks": 3203,
+   "open_issues": 95,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 340399,
+   "description": "Autonomous Hacking Agent for Red Team",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai"
+   ],
+   "signals": {
+    "age_days": 559.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 39.6,
+    "lifetime_stars_per_day": 33.59,
+    "acceleration": 1.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.2,
+   "score_explain": [
+    "V=0.47: хвост 39.6 зв/сут против штатных 33.6 (x1)",
+    "N=0.2: репо 559 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-01",
+   "repo": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 24110,
+   "forks": 4311,
+   "open_issues": 1567,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 13695,
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux"
+   ],
+   "signals": {
+    "age_days": 2.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 9,
+    "window_h": 3.0,
+    "stars_per_day_recent": 72.3,
+    "lifetime_stars_per_day": 9054.25,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.01: хвост 72.3 зв/сут против штатных 9054.2 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-04",
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 30991,
+   "forks": 2364,
+   "open_issues": 286,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 31160,
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "signals": {
+    "age_days": 14.9,
+    "last_push_days_ago": 3,
+    "stars_in_window": 4,
+    "window_h": 1.8,
+    "stars_per_day_recent": 53.4,
+    "lifetime_stars_per_day": 2078.68,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.94,
+   "score_explain": [
+    "V=0.03: хвост 53.4 зв/сут против штатных 2078.7 (x0)",
+    "N=1.0: репо 15 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-03",
+   "repo": "SirilLM/siri-llm",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 1338,
+   "forks": 166,
+   "open_issues": 14,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1627,
+   "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "topics": [],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 3.0,
+    "stars_per_day_recent": 48.1,
+    "lifetime_stars_per_day": 1238.06,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.81,
+   "score_explain": [
+    "V=0.04: хвост 48.1 зв/сут против штатных 1238.1 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-10",
+   "repo": "yushu-ing/MacOverseas",
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 405,
+   "forks": 27,
+   "open_issues": 1,
+   "language": "Swift",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5634,
+   "description": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）",
+   "topics": [
+    "cat-app",
+    "liquid-glass",
+    "macos",
+    "swiftui"
+   ],
+   "signals": {
+    "age_days": 1.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.3,
+    "stars_per_day_recent": 21.5,
+    "lifetime_stars_per_day": 300.94,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.81,
+   "score_explain": [
+    "V=0.07: хвост 21.5 зв/сут против штатных 300.9 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-09",
+   "repo": "janestreet/agent_skills",
+   "url": "https://github.com/janestreet/agent_skills",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 20124,
+   "forks": 1385,
+   "open_issues": 5,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4,
+   "description": "Agent skills",
+   "topics": [],
+   "signals": {
+    "age_days": 44.0,
+    "last_push_days_ago": 17,
+    "stars_in_window": 3,
+    "window_h": 2.9,
+    "stars_per_day_recent": 25.0,
+    "lifetime_stars_per_day": 457.74,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.05: хвост 25.0 зв/сут против штатных 457.7 (x0)",
+    "N=1.0: репо 44 дн от роду",
+    "C=0.5: пуш 17 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-02",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 191339,
+   "forks": 12343,
+   "open_issues": 14104,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5379596,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 275.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 2.9,
+    "stars_per_day_recent": 57.1,
+    "lifetime_stars_per_day": 694.46,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.73,
+   "score_explain": [
+    "V=0.05: хвост 57.1 зв/сут против штатных 694.5 (x0)",
+    "N=0.2: репо 276 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261217-05",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "first_seen_at": "2026-12-17T15:58:04Z",
+   "channel": "gh_archive_watch",
+   "stars": 72143,
+   "forks": 7083,
+   "open_issues": 65,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 85433,
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents"
+   ],
+   "signals": {
+    "age_days": 412.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.1,
+    "stars_per_day_recent": 46.2,
+    "lifetime_stars_per_day": 175.07,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.72,
+   "score_explain": [
+    "V=0.14: хвост 46.2 зв/сут против штатных 175.1 (x0)",
+    "N=0.2: репо 412 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-17T19:58:04Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
