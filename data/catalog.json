@@ -12038,7 +12038,7 @@
 "first_seen": "2026-11-02T23:59:46Z",
 "last_seen": "2026-11-17T19:39:55Z",
 "hits": 7,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "InukaAsith/TwinDesk": {
@@ -24710,7 +24710,7 @@
 "first_seen": "2026-11-17T19:39:55Z",
 "last_seen": "2026-11-17T19:39:55Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "leoanardomacxs/minecraft-bedrock-hacked-client": {
@@ -24746,7 +24746,7 @@
 "first_seen": "2026-11-17T19:39:55Z",
 "last_seen": "2026-11-17T19:39:55Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "Swastik610-tech/overwolf-patcher": {
@@ -41367,7 +41367,7 @@
 "repo": "BitterSecurity/Decepticon",
 "url": "https://github.com/BitterSecurity/Decepticon",
 "description": "Autonomous Hacking Agent for Red Team",
-"stars": 18781.0,
+"stars": 19015.0,
 "spd": 144.0,
 "score": 1.8,
 "fit": 0.74,
@@ -41376,8 +41376,8 @@
 "license": "Apache-2.0",
 "language": "Python",
 "first_seen": "2026-12-08T13:29:34Z",
-"last_seen": "2026-12-17T15:58:11Z",
-"hits": 10,
+"last_seen": "2026-12-17T20:27:39Z",
+"hits": 11,
 "in_tg": true,
 "status": "active"
 },
@@ -43365,7 +43365,7 @@
 "repo": "walidboulanouar/freefall",
 "url": "https://github.com/walidboulanouar/freefall",
 "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-"stars": 24853.0,
+"stars": 25112.0,
 "spd": 222.6,
 "score": 1.14,
 "fit": 1.0,
@@ -43374,8 +43374,8 @@
 "license": "MIT",
 "language": "Python",
 "first_seen": "2026-12-15T12:51:06Z",
-"last_seen": "2026-12-17T19:08:40Z",
-"hits": 12,
+"last_seen": "2026-12-17T20:27:39Z",
+"hits": 13,
 "in_tg": true,
 "status": "active"
 },
@@ -43419,7 +43419,7 @@
 "repo": "saadkamal/opensky",
 "url": "https://github.com/saadkamal/opensky",
 "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-"stars": 4588.0,
+"stars": 4645.0,
 "spd": 62.4,
 "score": 1.13,
 "fit": 0.96,
@@ -43428,8 +43428,8 @@
 "license": "MIT",
 "language": "JavaScript",
 "first_seen": "2026-12-16T06:40:33Z",
-"last_seen": "2026-12-17T19:08:40Z",
-"hits": 5,
+"last_seen": "2026-12-17T20:27:39Z",
+"hits": 6,
 "in_tg": true,
 "status": "active"
 },
@@ -43653,7 +43653,7 @@
 "repo": "lymvista/DeskDive",
 "url": "https://github.com/lymvista/DeskDive",
 "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-"stars": 2096.0,
+"stars": 2139.0,
 "spd": 70.1,
 "score": 1.16,
 "fit": 0.96,
@@ -43662,8 +43662,8 @@
 "license": "Apache-2.0",
 "language": "Rust",
 "first_seen": "2026-12-16T18:08:33Z",
-"last_seen": "2026-12-17T19:08:40Z",
-"hits": 4,
+"last_seen": "2026-12-17T20:27:39Z",
+"hits": 5,
 "in_tg": true,
 "status": "active"
 },
@@ -43833,7 +43833,7 @@
 "repo": "shanraisshan/claude-code-best-practice",
 "url": "https://github.com/shanraisshan/claude-code-best-practice",
 "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-"stars": 72288.0,
+"stars": 72343.0,
 "spd": 52.8,
 "score": 0.74,
 "fit": 0.52,
@@ -43842,8 +43842,8 @@
 "license": "MIT",
 "language": "HTML",
 "first_seen": "2026-12-16T22:06:18Z",
-"last_seen": "2026-12-17T19:08:40Z",
-"hits": 4,
+"last_seen": "2026-12-17T20:27:39Z",
+"hits": 5,
 "in_tg": false,
 "status": "new"
 },
@@ -44205,6 +44205,24 @@
 "last_seen": "2026-12-17T19:08:40Z",
 "hits": 1,
 "in_tg": false,
+"status": "new"
+},
+"shan-sanchez/eastwest-voices-of-soul": {
+"repo": "shan-sanchez/eastwest-voices-of-soul",
+"url": "https://github.com/shan-sanchez/eastwest-voices-of-soul",
+"description": "Eastwest Voices Of Soul is a soul and gospel vocal sample library for music production on Windows. Includes lead vocal phrases, ad-lib and harmony multisamples, and word-building patches.",
+"stars": 105,
+"spd": 40.6,
+"score": 1.01,
+"fit": 0.52,
+"risk": 0.18,
+"ps": "PS-infer",
+"license": "NOASSERTION",
+"language": "Rust",
+"first_seen": "2026-12-17T20:27:39Z",
+"last_seen": "2026-12-17T20:27:39Z",
+"hits": 1,
+"in_tg": true,
 "status": "new"
 }
 }
