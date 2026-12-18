@@ -1,0 +1,892 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-18T04:30:08Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-18-0",
+  "to": "2026-12-18-3",
+  "watch_events": 803,
+  "repos": 707,
+  "actors": 757,
+  "ring_accounts": 1,
+  "api_calls": 16,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261218-03",
+   "repo": "arkanapatrick/AI-Waifu-Generator",
+   "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 502,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 7,
+   "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+   "topics": [
+    "ai-chatbot",
+    "ai-chatbots",
+    "anime-api",
+    "anime-dl",
+    "anime-kai",
+    "anime-sama-fr"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 1.1,
+    "stars_per_day_recent": 151.7,
+    "lifetime_stars_per_day": 1004.0,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.19,
+   "score_explain": [
+    "V=0.14: хвост 151.7 зв/сут против штатных 1004.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-12",
+   "repo": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 2393,
+   "forks": 287,
+   "open_issues": 60,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 10349,
+   "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "topics": [
+    "codex",
+    "computer-use",
+    "computer-use-agent",
+    "deepseek",
+    "desktop-agent",
+    "desktop-automation"
+   ],
+   "signals": {
+    "age_days": 2.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.3,
+    "stars_per_day_recent": 56.9,
+    "lifetime_stars_per_day": 860.55,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.14,
+   "score_explain": [
+    "V=0.06: хвост 56.9 зв/сут против штатных 860.6 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-02",
+   "repo": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 26742,
+   "forks": 4711,
+   "open_issues": 1676,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 11482,
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux"
+   ],
+   "signals": {
+    "age_days": 3.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 3.6,
+    "stars_per_day_recent": 53.6,
+    "lifetime_stars_per_day": 8395.95,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.01: хвост 53.6 зв/сут против штатных 8395.9 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-16",
+   "repo": "zlab-princeton-internal/writing-guide",
+   "url": "https://github.com/zlab-princeton-internal/writing-guide",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 1605,
+   "forks": 113,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 29,
+   "description": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
+   "topics": [],
+   "signals": {
+    "age_days": 256.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.1,
+    "stars_per_day_recent": 23.4,
+    "lifetime_stars_per_day": 6.26,
+    "acceleration": 3.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.93: хвост 23.4 зв/сут против штатных 6.3 (x4)",
+    "N=0.2: репо 256 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-11",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 7695,
+   "forks": 550,
+   "open_issues": 3,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 15699,
+   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "topics": [
+    "agent-skill",
+    "agent-tools",
+    "agentic-engineering",
+    "ai-agent-skills",
+    "ai-code-review",
+    "ai-coding-agent"
+   ],
+   "signals": {
+    "age_days": 24.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 60.0,
+    "lifetime_stars_per_day": 311.22,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.09,
+   "score_explain": [
+    "V=0.18: хвост 60.0 зв/сут против штатных 311.2 (x0)",
+    "N=1.0: репо 25 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-06",
+   "repo": "yetone/magpie",
+   "url": "https://github.com/yetone/magpie",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 49963,
+   "forks": 4707,
+   "open_issues": 7149,
+   "language": "Go",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 578092,
+   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+   "topics": [
+    "ai-agents",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "deepseek"
+   ],
+   "signals": {
+    "age_days": 85.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.0,
+    "stars_per_day_recent": 48.7,
+    "lifetime_stars_per_day": 584.33,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.05,
+   "score_explain": [
+    "V=0.05: хвост 48.7 зв/сут против штатных 584.3 (x0)",
+    "N=0.6: репо 86 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-07",
+   "repo": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 45284,
+   "forks": 16278,
+   "open_issues": 216,
+   "language": "Go",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 33529,
+   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker"
+   ],
+   "signals": {
+    "age_days": 70.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.0,
+    "stars_per_day_recent": 47.0,
+    "lifetime_stars_per_day": 644.13,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.04,
+   "score_explain": [
+    "V=0.04: хвост 47.0 зв/сут против штатных 644.1 (x0)",
+    "N=0.6: репо 70 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-04",
+   "repo": "anbianpatrick/AI-Manga-Girl-Generator",
+   "url": "https://github.com/anbianpatrick/AI-Manga-Girl-Generator",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 495,
+   "forks": 1,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 7,
+   "description": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss",
+   "topics": [
+    "9anime",
+    "ai-chatbot",
+    "anime-dl",
+    "anime-sama-fr",
+    "animebot",
+    "animepahe"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 1.2,
+    "stars_per_day_recent": 122.6,
+    "lifetime_stars_per_day": 970.23,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.12: хвост 122.6 зв/сут против штатных 970.2 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-15",
+   "repo": "farion1231/cc-switch",
+   "url": "https://github.com/farion1231/cc-switch",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 162206,
+   "forks": 10528,
+   "open_issues": 796,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 135916,
+   "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+   "topics": [
+    "ai-tools",
+    "claude-code",
+    "codex",
+    "deepseek-harness",
+    "desktop-app",
+    "grok"
+   ],
+   "signals": {
+    "age_days": 500.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.9,
+    "stars_per_day_recent": 24.6,
+    "lifetime_stars_per_day": 324.03,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.83,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.87,
+   "score_explain": [
+    "V=0.04: хвост 24.6 зв/сут против штатных 324.0 (x0)",
+    "N=0.2: репо 501 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.83 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-14",
+   "repo": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 61952,
+   "forks": 2401,
+   "open_issues": 1741,
+   "language": "Dart",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 1199872,
+   "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+   "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness"
+   ],
+   "signals": {
+    "age_days": 53.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 37.2,
+    "lifetime_stars_per_day": 1150.51,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.03: хвост 37.2 зв/сут против штатных 1150.5 (x0)",
+    "N=0.6: репо 54 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-10",
+   "repo": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 10408,
+   "forks": 873,
+   "open_issues": 66,
+   "language": "C",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 2227,
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy"
+   ],
+   "signals": {
+    "age_days": 15.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 61.7,
+    "lifetime_stars_per_day": 662.68,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.82,
+   "score_explain": [
+    "V=0.09: хвост 61.7 зв/сут против штатных 662.7 (x0)",
+    "N=1.0: репо 16 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-08",
+   "repo": "SirilLM/siri-llm",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 1691,
+   "forks": 212,
+   "open_issues": 24,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1166,
+   "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "topics": [],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.8,
+    "stars_per_day_recent": 34.6,
+    "lifetime_stars_per_day": 1054.9,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.8,
+   "score_explain": [
+    "V=0.03: хвост 34.6 зв/сут против штатных 1054.9 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-09",
+   "repo": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 503099,
+   "forks": 120423,
+   "open_issues": 1052,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 352896,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp"
+   ],
+   "signals": {
+    "age_days": 248.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.1,
+    "stars_per_day_recent": 64.0,
+    "lifetime_stars_per_day": 2027.38,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.02: хвост 64.0 зв/сут против штатных 2027.4 (x0)",
+    "N=0.2: репо 248 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-01",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 192481,
+   "forks": 12439,
+   "open_issues": 14201,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5420524,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 276.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 10,
+    "window_h": 3.4,
+    "stars_per_day_recent": 70.1,
+    "lifetime_stars_per_day": 697.29,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.73,
+   "score_explain": [
+    "V=0.06: хвост 70.1 зв/сут против штатных 697.3 (x0)",
+    "N=0.2: репо 276 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-13",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 72713,
+   "forks": 7106,
+   "open_issues": 69,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 85436,
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents"
+   ],
+   "signals": {
+    "age_days": 412.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 44.8,
+    "lifetime_stars_per_day": 176.23,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.72,
+   "score_explain": [
+    "V=0.14: хвост 44.8 зв/сут против штатных 176.2 (x0)",
+    "N=0.2: репо 413 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261218-05",
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "first_seen_at": "2026-12-18T04:30:08Z",
+   "channel": "gh_archive_watch",
+   "stars": 351068,
+   "forks": 29763,
+   "open_issues": 229,
+   "language": "Shell",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2759,
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "topics": [],
+   "signals": {
+    "age_days": 317.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 2.1,
+    "stars_per_day_recent": 56.5,
+    "lifetime_stars_per_day": 1104.97,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.62,
+   "score_explain": [
+    "V=0.03: хвост 56.5 зв/сут против штатных 1105.0 (x0)",
+    "N=0.2: репо 318 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-18T08:30:08Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
