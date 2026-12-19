@@ -1,0 +1,1653 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-19T00:16:35Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-18-20",
+  "to": "2026-12-18-23",
+  "watch_events": 858,
+  "repos": 692,
+  "actors": 718,
+  "ring_accounts": 11,
+  "api_calls": 30,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261219-08",
+   "repo": "DistributorBurst/valorant-nova",
+   "url": "https://github.com/DistributorBurst/valorant-nova",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 333,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 3,
+   "description": "Valorant NOVA — external overlay with ESP, aimbot, wallhack, triggerbot, and FPS optimization tools. Undetected Vanguard bypass. Free.",
+   "topics": [
+    "free-valorant-hack-2026",
+    "val-aimbot-2026",
+    "valorant-aim-hack",
+    "valorant-aim-hack-v2",
+    "valorant-cheat-2026",
+    "valorant-crosshair-hack"
+   ],
+   "signals": {
+    "age_days": 67.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 4.91,
+    "acceleration": 39.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.41,
+   "score_explain": [
+    "V=2.22: хвост 192.0 зв/сут против штатных 4.9 (x39)",
+    "N=0.6: репо 68 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-02",
+   "repo": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 1351,
+   "forks": 255,
+   "open_issues": 35,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 12875,
+   "description": "The #1 Open Source Pentest Harness",
+   "topics": [
+    "agents",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "llm",
+    "pentest"
+   ],
+   "signals": {
+    "age_days": 209.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 3.3,
+    "stars_per_day_recent": 50.8,
+    "lifetime_stars_per_day": 6.44,
+    "acceleration": 7.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.96,
+   "score_explain": [
+    "V=1.31: хвост 50.8 зв/сут против штатных 6.4 (x8)",
+    "N=0.2: репо 210 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-27",
+   "repo": "PopostAI/popost",
+   "url": "https://github.com/PopostAI/popost",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 4753,
+   "forks": 405,
+   "open_issues": 1,
+   "language": "HTML",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 16694,
+   "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "carousel-generator",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 29.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 58.7,
+    "lifetime_stars_per_day": 160.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.39,
+   "score_explain": [
+    "V=0.31: хвост 58.7 зв/сут против штатных 160.0 (x0)",
+    "N=1.0: репо 30 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-17",
+   "repo": "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools",
+   "url": "https://github.com/Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 336,
+   "description": "Generate uncensored adult stills and clips from prompts; animate a selected frame.",
+   "topics": [
+    "adult-api",
+    "ai-animation-generator",
+    "ai-chatbot",
+    "ai-futa-generator",
+    "ai-futanari-generator",
+    "ai-image-generator-free"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.3,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.15,
+   "score_explain": [
+    "V=0.43: хвост 144.0 зв/сут против штатных 266.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-28",
+   "repo": "Okihu71/tracktion-waveform-13-free",
+   "url": "https://github.com/Okihu71/tracktion-waveform-13-free",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 265,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 675,
+   "description": "Edits multitrack audio with recording, MIDI and mixing tools in the Windows desktop DAW Tracktion Waveform 13 Free.",
+   "topics": [
+    "13-free",
+    "audio",
+    "beginner-biotek-2",
+    "daw",
+    "juce",
+    "midi"
+   ],
+   "signals": {
+    "age_days": 3.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 48.1,
+    "lifetime_stars_per_day": 86.23,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.08,
+   "score_explain": [
+    "V=0.44: хвост 48.1 зв/сут против штатных 86.2 (x1)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-03",
+   "repo": "apoorva14s/ark-survival-ascended-nsfw-mod",
+   "url": "https://github.com/apoorva14s/ark-survival-ascended-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 368,
+   "description": "Ark Survival Ascended Nsfw Mod toggles optional nudity for adult survivors and NPCs",
+   "topics": [
+    "ark-survival-ascended-nsfw",
+    "ark-survival-ascended-nsfw-mod",
+    "ark-survival-ascended-nsfw-mod-download",
+    "ark-survival-ascended-nsfw-models-download",
+    "rule34xxx"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 0.9,
+    "stars_per_day_recent": 167.3,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.85,
+   "score_explain": [
+    "V=0.49: хвост 167.3 зв/сут против штатных 266.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-14",
+   "repo": "jonathanmuller/NoModem",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 2329,
+   "forks": 199,
+   "open_issues": 3,
+   "language": "C",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 863,
+   "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "topics": [],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 1418.18,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.10: хвост 144.0 зв/сут против штатных 1418.2 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-23",
+   "repo": "sidharthvbabu/monster-hunter-wilds-reframework-download",
+   "url": "https://github.com/sidharthvbabu/monster-hunter-wilds-reframework-download",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 399,
+   "description": "Monster Hunter Wilds REFramework exposes game objects and tunes FOV for script modders",
+   "topics": [
+    "cmake",
+    "configuration",
+    "cpp",
+    "directx-11",
+    "directx-12",
+    "imgui"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.7,
+    "stars_per_day_recent": 108.2,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.34: хвост 108.2 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-15",
+   "repo": "izzymeker23/batman-arkham-knight-nsfw-mod",
+   "url": "https://github.com/izzymeker23/batman-arkham-knight-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 367,
+   "description": "Swap adult NPC models and choose costumes to control Arkham Knight appearances.",
+   "topics": [
+    "batman-arkham-knight",
+    "batman-arkham-knight-nsfw",
+    "batman-arkham-knight-nsfw-mod",
+    "batman-arkham-knight-nsfw-mod-download",
+    "batman-arkham-knight-nsfw-models-download",
+    "rule34xxx"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.5,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.8,
+   "score_explain": [
+    "V=0.43: хвост 144.0 зв/сут против штатных 266.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-16",
+   "repo": "abboumlikdj21-blip/eve-online-venolen-radar",
+   "url": "https://github.com/abboumlikdj21-blip/eve-online-venolen-radar",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 284,
+   "description": "Plot intel reports and route risk overlays on a live star map",
+   "topics": [
+    "alarm-system",
+    "chat-log-parser",
+    "eve",
+    "eve-companion",
+    "eve-intel",
+    "eve-map"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.8,
+   "score_explain": [
+    "V=0.43: хвост 144.0 зв/сут против штатных 266.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-21",
+   "repo": "oneplus154/red-dead-redemption-2-nsfw-mod",
+   "url": "https://github.com/oneplus154/red-dead-redemption-2-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 342,
+   "description": "Toggle adult character nudity and restore outfits at will in Red Dead Redemption 2.",
+   "topics": [
+    "red-dead-redemption-2-nsfw",
+    "red-dead-redemption-2-nsfw-mod",
+    "red-dead-redemption-2-nsfw-mod-download",
+    "red-dead-redemption-2-nsfw-models-download",
+    "rule34xxx"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.6,
+    "stars_per_day_recent": 122.3,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.76,
+   "score_explain": [
+    "V=0.38: хвост 122.3 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-22",
+   "repo": "vkmuhammedfahad-code/the-witcher-3-wild-hunt-nsfw-mod",
+   "url": "https://github.com/vkmuhammedfahad-code/the-witcher-3-wild-hunt-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 375,
+   "description": "Toggle optional nudity layers per character and keep clothed looks separate in The Witcher 3.",
+   "topics": [
+    "rule34xxx",
+    "the-witcher-3-wild-hunt",
+    "the-witcher-3-wild-hunt-nsfw",
+    "the-witcher-3-wild-hunt-nsfw-mod",
+    "the-witcher-3-wild-hunt-nsfw-mod-download",
+    "the-witcher-3-wild-hunt-nsfw-models-download"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.6,
+    "stars_per_day_recent": 121.2,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.75,
+   "score_explain": [
+    "V=0.38: хвост 121.2 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-04",
+   "repo": "arysyo/black-desert-online-nsfw-mod",
+   "url": "https://github.com/arysyo/black-desert-online-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 341,
+   "description": "Black Desert Online Nsfw Mod toggles mature adult appearances for characters and NPCs.",
+   "topics": [
+    "black-desert-online",
+    "black-desert-online-nsfw",
+    "black-desert-online-nsfw-mod",
+    "black-desert-online-nsfw-mod-download",
+    "black-desert-online-nsfw-models-download",
+    "rule34xxx"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.4,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.25
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.14,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.54: хвост 192.0 зв/сут против штатных 266.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.14: self-star 0.0, кольца 0.25"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-07",
+   "repo": "yb819952-prog/pathfinder-wrath-of-the-righteous-nsfw-mod",
+   "url": "https://github.com/yb819952-prog/pathfinder-wrath-of-the-righteous-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 394,
+   "description": "Rebuild companion looks and toggle adult-only nudity in Wrath of the Righteous.",
+   "topics": [
+    "pathfinder-wrath-of-the",
+    "pathfinder-wrath-of-the-nsfw",
+    "pathfinder-wrath-of-the-nsfw-mod",
+    "pathfinder-wrath-of-the-nsfw-mod-download",
+    "pathfinder-wrath-of-the-nsfw-models-download",
+    "rule34xxx"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.4,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.25
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.14,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.54: хвост 192.0 зв/сут против штатных 266.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.14: self-star 0.0, кольца 0.25"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-19",
+   "repo": "erpvyapariworks-stack/eve-online-noren-helper",
+   "url": "https://github.com/erpvyapariworks-stack/eve-online-noren-helper",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 298,
+   "description": "Watch Local and alliance intel, flagging hostiles on a live star map with alarms.",
+   "topics": [
+    "alarm-system",
+    "chat-log-parser",
+    "eve",
+    "eve-companion",
+    "eve-intel",
+    "eve-map"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.5,
+    "stars_per_day_recent": 132.7,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.40: хвост 132.7 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-11",
+   "repo": "washusaini94-coder/clair-obscur-expedition-33-nsfw-mod",
+   "url": "https://github.com/washusaini94-coder/clair-obscur-expedition-33-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 353,
+   "description": "Dress each Expedition 33 companion separately in nude, semi-nude, or underwear looks.",
+   "topics": [
+    "clair-obscur-expedition-33",
+    "clair-obscur-expedition-33-nsfw",
+    "clair-obscur-expedition-33-nsfw-mod",
+    "clair-obscur-expedition-33-nsfw-mod-download",
+    "clair-obscur-expedition-33-nsfw-models-download",
+    "rule34xxx"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.0,
+    "stars_per_day_recent": 100.5,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.25
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.14,
+   "lead_score": 0.69,
+   "score_explain": [
+    "V=0.32: хвост 100.5 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.14: self-star 0.0, кольца 0.25"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-25",
+   "repo": "jainulmohammedthahir-glitch/squad-aio-menu-salemar",
+   "url": "https://github.com/jainulmohammedthahir-glitch/squad-aio-menu-salemar",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 344,
+   "description": "Outline enemy infantry and vehicles through cover with Squad Aio Menu Salemar.",
+   "topics": [
+    "squad-admin",
+    "squad-game",
+    "squad-rcon",
+    "squad-server"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 95.2,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.69,
+   "score_explain": [
+    "V=0.31: хвост 95.2 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-26",
+   "repo": "muharseptian/bdo-helper-lejaren",
+   "url": "https://github.com/muharseptian/bdo-helper-lejaren",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 298,
+   "description": "Scan rotations to spot dense packs, elite spawns; track loot and timers.",
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 85.6,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.67,
+   "score_explain": [
+    "V=0.28: хвост 85.6 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-30",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 73558,
+   "forks": 7145,
+   "open_issues": 74,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 85511,
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents"
+   ],
+   "signals": {
+    "age_days": 413.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.6,
+    "stars_per_day_recent": 27.7,
+    "lifetime_stars_per_day": 177.93,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.67,
+   "score_explain": [
+    "V=0.09: хвост 27.7 зв/сут против штатных 177.9 (x0)",
+    "N=0.2: репо 413 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-24",
+   "repo": "NaimPoirier/baldur-s-gate-3-nsfw-mod",
+   "url": "https://github.com/NaimPoirier/baldur-s-gate-3-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 376,
+   "description": "Toggle adult character models for select NPCs and player characters in BG3.",
+   "topics": [
+    "baldur-s-gate-3",
+    "baldur-s-gate-3-nsfw",
+    "baldur-s-gate-3-nsfw-mod",
+    "baldur-s-gate-3-nsfw-mod-download",
+    "baldur-s-gate-3-nsfw-models-download",
+    "rule34xxx"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.7,
+    "stars_per_day_recent": 107.1,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.18,
+   "lead_score": 0.65,
+   "score_explain": [
+    "V=0.34: хвост 107.1 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-18",
+   "repo": "Vikingian/7-days-to-die-mod-manager",
+   "url": "https://github.com/Vikingian/7-days-to-die-mod-manager",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 132,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 374,
+   "description": "Install a 7 Days To Die modlet and see load order in its Mod Manager",
+   "topics": [
+    "7-days-offline",
+    "7-days-to-die",
+    "7-days-to-die-config-editor",
+    "7-days-to-die-mod-manager",
+    "7-days-to-die-mod-manager-windows",
+    "7-days-to-die-offline"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.1,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 264.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.18,
+   "lead_score": 0.55,
+   "score_explain": [
+    "V=0.44: хвост 144.0 зв/сут против штатных 264.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-09",
+   "repo": "bonaventure-web/7-days-to-die-save-editor",
+   "url": "https://github.com/bonaventure-web/7-days-to-die-save-editor",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 339,
+   "description": "7 Days To Die Save Editor adjusts survivor skills and perks offline.",
+   "topics": [
+    "7-days-offline",
+    "7-days-to-die",
+    "7-days-to-die-config-editor",
+    "7-days-to-die-offline",
+    "7-days-to-die-profile-manager",
+    "7-days-to-die-save-editor"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.9,
+    "stars_per_day_recent": 109.4,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.25
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.14,
+   "lead_score": 0.54,
+   "score_explain": [
+    "V=0.34: хвост 109.4 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.14: self-star 0.0, кольца 0.25"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-20",
+   "repo": "kalwanimanansh-droid/palworld-server-manager-bevelen",
+   "url": "https://github.com/kalwanimanansh-droid/palworld-server-manager-bevelen",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 367,
+   "description": "Create Palworld servers and broadcast RCON notices with scheduled backups and restarts.",
+   "topics": [
+    "dedicated-server",
+    "palworld",
+    "palworld-config-editor",
+    "palworld-offline",
+    "palworld-profile-manager",
+    "palworld-save-editor"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.5,
+    "stars_per_day_recent": 131.7,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.18,
+   "lead_score": 0.52,
+   "score_explain": [
+    "V=0.40: хвост 131.7 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-01",
+   "repo": "anthropics/rattle",
+   "url": "https://github.com/anthropics/rattle",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 8194,
+   "forks": 402,
+   "open_issues": 52,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 151161,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 1.4,
+    "last_push_days_ago": 1,
+    "stars_in_window": 30,
+    "window_h": 3.8,
+    "stars_per_day_recent": 189.5,
+    "lifetime_stars_per_day": 5942.17,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.39,
+   "score_explain": [
+    "V=0.03: хвост 189.5 зв/сут против штатных 5942.2 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-29",
+   "repo": "skuza-oss/vodka",
+   "url": "https://github.com/skuza-oss/vodka",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 14094,
+   "forks": 1662,
+   "open_issues": 2995,
+   "language": "HLSL",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 29739,
+   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "topics": [],
+   "signals": {
+    "age_days": 12.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.6,
+    "stars_per_day_recent": 27.9,
+    "lifetime_stars_per_day": 1162.13,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.39,
+   "score_explain": [
+    "V=0.02: хвост 27.9 зв/сут против штатных 1162.1 (x0)",
+    "N=1.0: репо 12 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-05",
+   "repo": "juangabriiel2023-hash/dayz-matamir",
+   "url": "https://github.com/juangabriiel2023-hash/dayz-matamir",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 328,
+   "description": "Organize DayZ admin scripts and launch customized servers from one prepared workspace.",
+   "topics": [
+    "batch",
+    "batch-script",
+    "dayz",
+    "enforce-script",
+    "enscript",
+    "init-script"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.4,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.25
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.14,
+   "lead_score": 0.36,
+   "score_explain": [
+    "V=0.54: хвост 192.0 зв/сут против штатных 266.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.14: self-star 0.0, кольца 0.25"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-12",
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 209509,
+   "forks": 24529,
+   "open_issues": 1642,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 6426,
+   "description": "Public repository for Agent Skills",
+   "topics": [
+    "agent-skills"
+   ],
+   "signals": {
+    "age_days": 452.3,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.4,
+    "stars_per_day_recent": 40.8,
+    "lifetime_stars_per_day": 463.16,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.36,
+   "score_explain": [
+    "V=0.05: хвост 40.8 зв/сут против штатных 463.2 (x0)",
+    "N=0.2: репо 452 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-10",
+   "repo": "sujalkumar200520-tech/horizon-forbidden-west-nsfw-mod",
+   "url": "https://github.com/sujalkumar200520-tech/horizon-forbidden-west-nsfw-mod",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 349,
+   "description": "Toggle optional adult-only nudity on Horizon Forbidden West NPCs and characters.",
+   "topics": [
+    "horizon-forbidden-west",
+    "horizon-forbidden-west-nsfw",
+    "horizon-forbidden-west-nsfw-mod",
+    "horizon-forbidden-west-nsfw-mod-download",
+    "horizon-forbidden-west-nsfw-models-download",
+    "rule34xxx"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.9,
+    "stars_per_day_recent": 102.9,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.75
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.41,
+   "lead_score": 0.22,
+   "score_explain": [
+    "V=0.33: хвост 102.9 зв/сут против штатных 266.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.41: self-star 0.0, кольца 0.75"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-06",
+   "repo": "adityakusumawijaya/efootball-fps-limit-and-vsync-patcher",
+   "url": "https://github.com/adityakusumawijaya/efootball-fps-limit-and-vsync-patcher",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 133,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 379,
+   "description": "Set eFootball FPS caps and toggle VSync to balance tearing and latency.",
+   "topics": [
+    "efootball",
+    "game",
+    "microsoftstore",
+    "patcher",
+    "steam",
+    "vsync"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.2,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 266.0,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.5
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.28,
+   "lead_score": 0.19,
+   "score_explain": [
+    "V=0.54: хвост 192.0 зв/сут против штатных 266.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.28: self-star 0.0, кольца 0.5"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261219-13",
+   "repo": "MURAD135/AgeBloom",
+   "url": "https://github.com/MURAD135/AgeBloom",
+   "first_seen_at": "2026-12-19T00:16:35Z",
+   "channel": "gh_archive_watch",
+   "stars": 717,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 14,
+   "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+   "topics": [],
+   "signals": {
+    "age_days": 3.4,
+    "last_push_days_ago": 3,
+    "stars_in_window": 4,
+    "window_h": 2.6,
+    "stars_per_day_recent": 37.3,
+    "lifetime_stars_per_day": 208.59,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.19,
+   "score_explain": [
+    "V=0.16: хвост 37.3 зв/сут против штатных 208.6 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-19T04:16:35Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
