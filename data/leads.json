@@ -1,15 +1,15 @@
 {
  "schema": "radar/leads.v1",
- "generated_at": "2026-12-20T18:38:42Z",
+ "generated_at": "2026-12-20T19:28:34Z",
  "window": {
   "hours": 4,
-  "from": "2026-12-20-14",
-  "to": "2026-12-20-17",
-  "watch_events": 930,
-  "repos": 777,
-  "actors": 904,
-  "ring_accounts": 3,
-  "api_calls": 26,
+  "from": "2026-12-20-15",
+  "to": "2026-12-20-18",
+  "watch_events": 870,
+  "repos": 736,
+  "actors": 843,
+  "ring_accounts": 1,
+  "api_calls": 27,
   "authenticated": true
  },
  "leads": [
@@ -17,10 +17,10 @@
    "lead_id": "L-20261220-19",
    "repo": "NVIDIA/garak",
    "url": "https://github.com/NVIDIA/garak",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 10776,
-   "forks": 1683,
+   "stars": 10800,
+   "forks": 1688,
    "open_issues": 714,
    "language": "Python",
    "license": "Apache-2.0",
@@ -40,7 +40,7 @@
     "stars_in_window": 3,
     "window_h": 0.8,
     "stars_per_day_recent": 88.0,
-    "lifetime_stars_per_day": 8.16,
+    "lifetime_stars_per_day": 8.18,
     "acceleration": 10.8,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -59,7 +59,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -69,10 +69,66 @@
    }
   },
   {
-   "lead_id": "L-20261220-17",
+   "lead_id": "L-20261220-16",
+   "repo": "mirabase/mirabase",
+   "url": "https://github.com/mirabase/mirabase",
+   "first_seen_at": "2026-12-20T19:28:34Z",
+   "channel": "gh_archive_watch",
+   "stars": 1036,
+   "forks": 48,
+   "open_issues": 95,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 35268,
+   "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+   "topics": [
+    "agent-memory",
+    "agentic-ai",
+    "ai-agents",
+    "ai-memory",
+    "claude-code",
+    "context-engineering"
+   ],
+   "signals": {
+    "age_days": 13.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 77.24,
+    "acceleration": 1.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.06,
+   "score_explain": [
+    "V=1.05: хвост 144.0 зв/сут против штатных 77.2 (x2)",
+    "N=1.0: репо 13 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-20T23:28:34Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261220-13",
    "repo": "chen9965/shift",
    "url": "https://github.com/chen9965/shift",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
    "stars": 1391,
    "forks": 96,
@@ -91,22 +147,22 @@
     "deepseek"
    ],
    "signals": {
-    "age_days": 20.0,
+    "age_days": 20.1,
     "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 0.3,
-    "stars_per_day_recent": 144.0,
-    "lifetime_stars_per_day": 69.38,
-    "acceleration": 2.1,
+    "stars_in_window": 4,
+    "window_h": 1.8,
+    "stars_per_day_recent": 53.5,
+    "lifetime_stars_per_day": 69.26,
+    "acceleration": 0.8,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
    "fit_internal": 0.92,
    "problem_statement": "PS-dev",
    "manipulation_risk": 0.0,
-   "lead_score": 2.07,
+   "lead_score": 1.57,
    "score_explain": [
-    "V=1.12: хвост 144.0 зв/сут против штатных 69.4 (x2)",
+    "V=0.57: хвост 53.5 зв/сут против штатных 69.3 (x1)",
     "N=1.0: репо 20 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.92 -> PS-dev",
@@ -115,7 +171,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -125,70 +181,14 @@
    }
   },
   {
-   "lead_id": "L-20261220-13",
-   "repo": "mirabase/mirabase",
-   "url": "https://github.com/mirabase/mirabase",
-   "first_seen_at": "2026-12-20T18:38:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 1036,
-   "forks": 47,
-   "open_issues": 93,
-   "language": "TypeScript",
-   "license": "Apache-2.0",
-   "archived": false,
-   "size_kb": 35268,
-   "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
-   "topics": [
-    "agent-memory",
-    "agentic-ai",
-    "ai-agents",
-    "ai-memory",
-    "claude-code",
-    "context-engineering"
-   ],
-   "signals": {
-    "age_days": 13.4,
-    "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 1.5,
-    "stars_per_day_recent": 64.7,
-    "lifetime_stars_per_day": 77.44,
-    "acceleration": 0.8,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 1.0,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.66,
-   "score_explain": [
-    "V=0.61: хвост 64.7 зв/сут против штатных 77.4 (x1)",
-    "N=1.0: репо 13 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=1.0 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261220-23",
+   "lead_id": "L-20261220-22",
    "repo": "openhackai/OpenHack",
    "url": "https://github.com/openhackai/OpenHack",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 2695,
-   "forks": 510,
-   "open_issues": 53,
+   "stars": 2728,
+   "forks": 515,
+   "open_issues": 55,
    "language": "TypeScript",
    "license": "AGPL-3.0",
    "archived": false,
@@ -208,8 +208,8 @@
     "stars_in_window": 3,
     "window_h": 2.0,
     "stars_per_day_recent": 36.6,
-    "lifetime_stars_per_day": 12.74,
-    "acceleration": 2.9,
+    "lifetime_stars_per_day": 12.9,
+    "acceleration": 2.8,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
@@ -218,8 +218,8 @@
    "manipulation_risk": 0.0,
    "lead_score": 1.51,
    "score_explain": [
-    "V=0.81: хвост 36.6 зв/сут против штатных 12.7 (x3)",
-    "N=0.2: репо 211 дн от роду",
+    "V=0.81: хвост 36.6 зв/сут против штатных 12.9 (x3)",
+    "N=0.2: репо 212 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.74 -> PS-infer",
     "M=0.0: self-star 0.0, кольца 0.0"
@@ -227,7 +227,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -237,10 +237,10 @@
    }
   },
   {
-   "lead_id": "L-20261220-09",
+   "lead_id": "L-20261220-10",
    "repo": "joranemla/tradingview",
    "url": "https://github.com/joranemla/tradingview",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
    "stars": 395,
    "forks": 9,
@@ -259,22 +259,22 @@
     "investing"
    ],
    "signals": {
-    "age_days": 1.9,
+    "age_days": 2.0,
     "last_push_days_ago": 1,
     "stars_in_window": 4,
     "window_h": 0.1,
     "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 203.79,
-    "acceleration": 0.9,
+    "lifetime_stars_per_day": 200.21,
+    "acceleration": 1.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
    "fit_internal": 0.7,
    "problem_statement": "PS-ml",
    "manipulation_risk": 0.0,
-   "lead_score": 1.46,
+   "lead_score": 1.47,
    "score_explain": [
-    "V=0.66: хвост 192.0 зв/сут против штатных 203.8 (x1)",
+    "V=0.67: хвост 192.0 зв/сут против штатных 200.2 (x1)",
     "N=1.0: репо 2 дн от роду",
     "C=1.0: пуш 1 дн назад",
     "fit=0.7 -> PS-ml",
@@ -283,7 +283,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -293,10 +293,10 @@
    }
   },
   {
-   "lead_id": "L-20261220-08",
+   "lead_id": "L-20261220-09",
    "repo": "yyexee/nasdaq",
    "url": "https://github.com/yyexee/nasdaq",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
    "stars": 395,
    "forks": 7,
@@ -315,13 +315,13 @@
     "investing"
    ],
    "signals": {
-    "age_days": 1.9,
+    "age_days": 2.0,
     "last_push_days_ago": 1,
     "stars_in_window": 4,
     "window_h": 0.2,
     "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 203.75,
-    "acceleration": 0.9,
+    "lifetime_stars_per_day": 200.17,
+    "acceleration": 1.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
@@ -330,7 +330,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 1.4,
    "score_explain": [
-    "V=0.66: хвост 192.0 зв/сут против штатных 203.7 (x1)",
+    "V=0.67: хвост 192.0 зв/сут против штатных 200.2 (x1)",
     "N=1.0: репо 2 дн от роду",
     "C=1.0: пуш 1 дн назад",
     "fit=0.61 -> PS-dev",
@@ -339,7 +339,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -349,10 +349,10 @@
    }
   },
   {
-   "lead_id": "L-20261220-06",
+   "lead_id": "L-20261220-07",
    "repo": "bharinosha/stock-market",
    "url": "https://github.com/bharinosha/stock-market",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
    "stars": 395,
    "forks": 8,
@@ -371,22 +371,22 @@
     "investing"
    ],
    "signals": {
-    "age_days": 1.9,
+    "age_days": 2.0,
     "last_push_days_ago": 1,
     "stars_in_window": 4,
     "window_h": 0.1,
     "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 203.78,
-    "acceleration": 0.9,
+    "lifetime_stars_per_day": 200.2,
+    "acceleration": 1.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
    "fit_internal": 0.52,
    "problem_statement": "PS-infer",
    "manipulation_risk": 0.0,
-   "lead_score": 1.33,
+   "lead_score": 1.34,
    "score_explain": [
-    "V=0.66: хвост 192.0 зв/сут против штатных 203.8 (x1)",
+    "V=0.67: хвост 192.0 зв/сут против штатных 200.2 (x1)",
     "N=1.0: репо 2 дн от роду",
     "C=1.0: пуш 1 дн назад",
     "fit=0.52 -> PS-infer",
@@ -395,7 +395,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -405,10 +405,10 @@
    }
   },
   {
-   "lead_id": "L-20261220-07",
+   "lead_id": "L-20261220-08",
    "repo": "vunokfertoas/ai-stocks",
    "url": "https://github.com/vunokfertoas/ai-stocks",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
    "stars": 394,
    "forks": 10,
@@ -427,22 +427,22 @@
     "hang-seng-index"
    ],
    "signals": {
-    "age_days": 1.9,
+    "age_days": 2.0,
     "last_push_days_ago": 1,
     "stars_in_window": 4,
     "window_h": 0.1,
     "stars_per_day_recent": 192.0,
-    "lifetime_stars_per_day": 203.34,
-    "acceleration": 0.9,
+    "lifetime_stars_per_day": 199.77,
+    "acceleration": 1.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
    "fit_internal": 0.5,
    "problem_statement": "PS-ml",
    "manipulation_risk": 0.0,
-   "lead_score": 1.31,
+   "lead_score": 1.32,
    "score_explain": [
-    "V=0.66: хвост 192.0 зв/сут против штатных 203.3 (x1)",
+    "V=0.67: хвост 192.0 зв/сут против штатных 199.8 (x1)",
     "N=1.0: репо 2 дн от роду",
     "C=1.0: пуш 1 дн назад",
     "fit=0.5 -> PS-ml",
@@ -451,7 +451,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -461,10 +461,10 @@
    }
   },
   {
-   "lead_id": "L-20261220-16",
+   "lead_id": "L-20261220-15",
    "repo": "zeeekh35k/nvidia-stock",
    "url": "https://github.com/zeeekh35k/nvidia-stock",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
    "stars": 394,
    "forks": 10,
@@ -483,12 +483,12 @@
     "investing"
    ],
    "signals": {
-    "age_days": 1.9,
+    "age_days": 2.0,
     "last_push_days_ago": 1,
     "stars_in_window": 3,
     "window_h": 0.2,
     "stars_per_day_recent": 144.0,
-    "lifetime_stars_per_day": 203.25,
+    "lifetime_stars_per_day": 199.68,
     "acceleration": 0.7,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -498,7 +498,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 1.2,
    "score_explain": [
-    "V=0.54: хвост 144.0 зв/сут против штатных 203.3 (x1)",
+    "V=0.54: хвост 144.0 зв/сут против штатных 199.7 (x1)",
     "N=1.0: репо 2 дн от роду",
     "C=1.0: пуш 1 дн назад",
     "fit=0.5 -> PS-ml",
@@ -507,112 +507,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261220-20",
-   "repo": "hitxueliang/cancel-without-pain",
-   "url": "https://github.com/hitxueliang/cancel-without-pain",
-   "first_seen_at": "2026-12-20T18:38:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 72,
-   "forks": 4,
-   "open_issues": 2,
-   "language": null,
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 11,
-   "description": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
-   "topics": [],
-   "signals": {
-    "age_days": 0.5,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 0.9,
-    "stars_per_day_recent": 79.2,
-    "lifetime_stars_per_day": 144.0,
-    "acceleration": 0.6,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.5,
-   "problem_statement": "PS-ml",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.13,
-   "score_explain": [
-    "V=0.44: хвост 79.2 зв/сут против штатных 144.0 (x1)",
-    "N=1.0: репо 0 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.5 -> PS-ml",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261220-25",
-   "repo": "Sudhendra/pretrain-index",
-   "url": "https://github.com/Sudhendra/pretrain-index",
-   "first_seen_at": "2026-12-20T18:38:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 493,
-   "forks": 138,
-   "open_issues": 0,
-   "language": "TypeScript",
-   "license": "NOASSERTION",
-   "archived": false,
-   "size_kb": 3215,
-   "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "topics": [
-    "ai-agents",
-    "cloudflare-pages",
-    "foundation-models",
-    "knowledge-base",
-    "llm",
-    "machine-learning"
-   ],
-   "signals": {
-    "age_days": 0.9,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 2.3,
-    "stars_per_day_recent": 30.7,
-    "lifetime_stars_per_day": 552.69,
-    "acceleration": 0.1,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.96,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.13,
-   "score_explain": [
-    "V=0.05: хвост 30.7 зв/сут против штатных 552.7 (x0)",
-    "N=1.0: репо 1 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.96 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -623,68 +518,12 @@
   },
   {
    "lead_id": "L-20261220-03",
-   "repo": "walidboulanouar/freefall",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "first_seen_at": "2026-12-20T18:38:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 35734,
-   "forks": 6085,
-   "open_issues": 2183,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 11100,
-   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "topics": [
-    "ai-agent",
-    "claude",
-    "computer-use",
-    "desktop-agent",
-    "gemini",
-    "linux"
-   ],
-   "signals": {
-    "age_days": 5.8,
-    "last_push_days_ago": 2,
-    "stars_in_window": 8,
-    "window_h": 3.3,
-    "stars_per_day_recent": 58.7,
-    "lifetime_stars_per_day": 6188.36,
-    "acceleration": 0.0,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 1.0,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 1.12,
-   "score_explain": [
-    "V=0.01: хвост 58.7 зв/сут против штатных 6188.4 (x0)",
-    "N=1.0: репо 6 дн от роду",
-    "C=1.0: пуш 2 дн назад",
-    "fit=1.0 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261220-04",
    "repo": "p-e-w/heretic",
    "url": "https://github.com/p-e-w/heretic",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 48687,
-   "forks": 10702,
+   "stars": 48719,
+   "forks": 10713,
    "open_issues": 70,
    "language": "Python",
    "license": "AGPL-3.0",
@@ -700,12 +539,12 @@
     "llm"
    ],
    "signals": {
-    "age_days": 455.5,
+    "age_days": 455.6,
     "last_push_days_ago": 22,
     "stars_in_window": 7,
     "window_h": 2.2,
     "stars_per_day_recent": 77.5,
-    "lifetime_stars_per_day": 106.88,
+    "lifetime_stars_per_day": 106.94,
     "acceleration": 0.7,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -724,7 +563,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -734,13 +573,118 @@
    }
   },
   {
-   "lead_id": "L-20261220-10",
+   "lead_id": "L-20261220-04",
+   "repo": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "first_seen_at": "2026-12-20T19:28:34Z",
+   "channel": "gh_archive_watch",
+   "stars": 35787,
+   "forks": 6095,
+   "open_issues": 2185,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 11100,
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux"
+   ],
+   "signals": {
+    "age_days": 5.8,
+    "last_push_days_ago": 2,
+    "stars_in_window": 7,
+    "window_h": 3.4,
+    "stars_per_day_recent": 49.0,
+    "lifetime_stars_per_day": 6160.58,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.01: хвост 49.0 зв/сут против штатных 6160.6 (x0)",
+    "N=1.0: репо 6 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-20T23:28:34Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261220-20",
+   "repo": "hitxueliang/cancel-without-pain",
+   "url": "https://github.com/hitxueliang/cancel-without-pain",
+   "first_seen_at": "2026-12-20T19:28:34Z",
+   "channel": "gh_archive_watch",
+   "stars": 89,
+   "forks": 5,
+   "open_issues": 2,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 11,
+   "description": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 79.2,
+    "lifetime_stars_per_day": 178.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.07,
+   "score_explain": [
+    "V=0.37: хвост 79.2 зв/сут против штатных 178.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-20T23:28:34Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261220-11",
    "repo": "twobirdsfly/Hentai-Park",
    "url": "https://github.com/twobirdsfly/Hentai-Park",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 20869,
-   "forks": 2105,
+   "stars": 20901,
+   "forks": 2107,
    "open_issues": 33,
    "language": "TypeScript",
    "license": "AGPL-3.0",
@@ -754,7 +698,7 @@
     "stars_in_window": 4,
     "window_h": 0.7,
     "stars_per_day_recent": 132.7,
-    "lifetime_stars_per_day": 295.55,
+    "lifetime_stars_per_day": 295.86,
     "acceleration": 0.4,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -764,7 +708,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 1.04,
    "score_explain": [
-    "V=0.22: хвост 132.7 зв/сут против штатных 295.6 (x0)",
+    "V=0.22: хвост 132.7 зв/сут против штатных 295.9 (x0)",
     "N=0.6: репо 71 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.74 -> PS-infer",
@@ -773,7 +717,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -783,14 +727,14 @@
    }
   },
   {
-   "lead_id": "L-20261220-05",
+   "lead_id": "L-20261220-23",
    "repo": "BaaRai/ARTEX",
    "url": "https://github.com/BaaRai/ARTEX",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 47492,
-   "forks": 17136,
-   "open_issues": 281,
+   "stars": 47520,
+   "forks": 17147,
+   "open_issues": 279,
    "language": "Go",
    "license": "AGPL-3.0",
    "archived": false,
@@ -807,11 +751,11 @@
    "signals": {
     "age_days": 72.9,
     "last_push_days_ago": 0,
-    "stars_in_window": 5,
-    "window_h": 3.6,
-    "stars_per_day_recent": 33.4,
-    "lifetime_stars_per_day": 651.54,
-    "acceleration": 0.1,
+    "stars_in_window": 3,
+    "window_h": 2.2,
+    "stars_per_day_recent": 32.5,
+    "lifetime_stars_per_day": 651.62,
+    "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
@@ -820,7 +764,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 1.03,
    "score_explain": [
-    "V=0.03: хвост 33.4 зв/сут против штатных 651.5 (x0)",
+    "V=0.03: хвост 32.5 зв/сут против штатных 651.6 (x0)",
     "N=0.6: репо 73 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.96 -> PS-infer",
@@ -829,7 +773,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -839,18 +783,130 @@
    }
   },
   {
-   "lead_id": "L-20261220-18",
+   "lead_id": "L-20261220-27",
+   "repo": "cheaper-inference/OmniRoute",
+   "url": "https://github.com/cheaper-inference/OmniRoute",
+   "first_seen_at": "2026-12-20T19:28:34Z",
+   "channel": "gh_archive_watch",
+   "stars": 95248,
+   "forks": 15210,
+   "open_issues": 789,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 4368127,
+   "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+   "topics": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "claude",
+    "claude-code"
+   ],
+   "signals": {
+    "age_days": 310.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.9,
+    "stars_per_day_recent": 25.0,
+    "lifetime_stars_per_day": 306.97,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.02,
+   "score_explain": [
+    "V=0.05: хвост 25.0 зв/сут против штатных 307.0 (x0)",
+    "N=0.2: репо 310 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-20T23:28:34Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261220-21",
+   "repo": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "first_seen_at": "2026-12-20T19:28:34Z",
+   "channel": "gh_archive_watch",
+   "stars": 112685,
+   "forks": 7747,
+   "open_issues": 401,
+   "language": "JavaScript",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 1703100,
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "architecture-diagram",
+    "claude-code",
+    "claude-skills",
+    "code-analysis"
+   ],
+   "signals": {
+    "age_days": 249.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.0,
+    "stars_per_day_recent": 75.5,
+    "lifetime_stars_per_day": 451.49,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.01,
+   "score_explain": [
+    "V=0.09: хвост 75.5 зв/сут против штатных 451.5 (x0)",
+    "N=0.2: репо 250 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-20T23:28:34Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261220-17",
    "repo": "Leonxlnx/taste-skill",
    "url": "https://github.com/Leonxlnx/taste-skill",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 131609,
-   "forks": 8949,
+   "stars": 131631,
+   "forks": 8951,
    "open_issues": 49,
    "language": "JavaScript",
    "license": "MIT",
    "archived": false,
-   "size_kb": 194852,
+   "size_kb": 195106,
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "topics": [
     "agent-skills",
@@ -866,7 +922,7 @@
     "stars_in_window": 3,
     "window_h": 0.5,
     "stars_per_day_recent": 140.7,
-    "lifetime_stars_per_day": 433.11,
+    "lifetime_stars_per_day": 433.13,
     "acceleration": 0.3,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -885,7 +941,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -895,18 +951,18 @@
    }
   },
   {
-   "lead_id": "L-20261220-12",
+   "lead_id": "L-20261220-05",
    "repo": "pingdotgg/t3code",
    "url": "https://github.com/pingdotgg/t3code",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 106474,
-   "forks": 17781,
-   "open_issues": 5507,
+   "stars": 106499,
+   "forks": 17783,
+   "open_issues": 5502,
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "size_kb": 2066959,
+   "size_kb": 2066724,
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
    "topics": [
     "agent-orchestration",
@@ -919,20 +975,20 @@
    "signals": {
     "age_days": 314.8,
     "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 1.3,
-    "stars_per_day_recent": 74.1,
-    "lifetime_stars_per_day": 338.24,
-    "acceleration": 0.2,
+    "stars_in_window": 5,
+    "window_h": 3.0,
+    "stars_per_day_recent": 40.5,
+    "lifetime_stars_per_day": 338.28,
+    "acceleration": 0.1,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
    "fit_internal": 0.74,
    "problem_statement": "PS-infer",
    "manipulation_risk": 0.0,
-   "lead_score": 0.89,
+   "lead_score": 0.84,
    "score_explain": [
-    "V=0.12: хвост 74.1 зв/сут против штатных 338.2 (x0)",
+    "V=0.07: хвост 40.5 зв/сут против штатных 338.3 (x0)",
     "N=0.2: репо 315 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.74 -> PS-infer",
@@ -941,7 +997,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -951,69 +1007,13 @@
    }
   },
   {
-   "lead_id": "L-20261220-21",
-   "repo": "boldmagpiesilo/kmslabs",
-   "url": "https://github.com/boldmagpiesilo/kmslabs",
-   "first_seen_at": "2026-12-20T18:38:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 107,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Swift",
-   "license": null,
-   "archived": false,
-   "size_kb": 39,
-   "description": null,
-   "topics": [
-    "key-management-system",
-    "kms-auto-tools",
-    "oci-kms",
-    "office-2026-activation-tool",
-    "office365-activated",
-    "ohook"
-   ],
-   "signals": {
-    "age_days": 1.2,
-    "last_push_days_ago": 0,
-    "stars_in_window": 3,
-    "window_h": 1.1,
-    "stars_per_day_recent": 63.8,
-    "lifetime_stars_per_day": 89.45,
-    "acceleration": 0.7,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-infra",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.88,
-   "score_explain": [
-    "V=0.54: хвост 63.8 зв/сут против штатных 89.5 (x1)",
-    "N=1.0: репо 1 дн от роду",
-    "C=1.0: пуш 0 дн назад",
-    "fit=0.48 -> PS-infra",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
-    "checks": {
-     "license": "MISSING->auto-reject",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261220-14",
+   "lead_id": "L-20261220-24",
    "repo": "ccch1mneyyy/dsh-Go",
    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 67102,
-   "forks": 2552,
+   "stars": 67137,
+   "forks": 2554,
    "open_issues": 1890,
    "language": "Dart",
    "license": "AGPL-3.0",
@@ -1029,12 +1029,12 @@
     "deepseek-harness"
    ],
    "signals": {
-    "age_days": 56.4,
+    "age_days": 56.5,
     "last_push_days_ago": 0,
-    "stars_in_window": 4,
-    "window_h": 2.9,
-    "stars_per_day_recent": 33.3,
-    "lifetime_stars_per_day": 1188.98,
+    "stars_in_window": 3,
+    "window_h": 2.3,
+    "stars_per_day_recent": 30.9,
+    "lifetime_stars_per_day": 1188.87,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -1044,7 +1044,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 0.84,
    "score_explain": [
-    "V=0.03: хвост 33.3 зв/сут против штатных 1189.0 (x0)",
+    "V=0.03: хвост 30.9 зв/сут против штатных 1188.9 (x0)",
     "N=0.6: репо 56 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.74 -> PS-infer",
@@ -1053,112 +1053,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261220-22",
-   "repo": "TiElixir/blender-anything",
-   "url": "https://github.com/TiElixir/blender-anything",
-   "first_seen_at": "2026-12-20T18:38:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 1519,
-   "forks": 110,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "archived": false,
-   "size_kb": 20062,
-   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "topics": [
-    "3d-reconstruction",
-    "agent-skills",
-    "blender",
-    "camera-tracking",
-    "claude-code",
-    "python"
-   ],
-   "signals": {
-    "age_days": 4.2,
-    "last_push_days_ago": 2,
-    "stars_in_window": 3,
-    "window_h": 1.9,
-    "stars_per_day_recent": 36.9,
-    "lifetime_stars_per_day": 358.44,
-    "acceleration": 0.1,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.52,
-   "problem_statement": "PS-infer",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.84,
-   "score_explain": [
-    "V=0.10: хвост 36.9 зв/сут против штатных 358.4 (x0)",
-    "N=1.0: репо 4 дн от роду",
-    "C=1.0: пуш 2 дн назад",
-    "fit=0.52 -> PS-infer",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
-    "checks": {
-     "license": "ok",
-     "scorecard": "not_run",
-     "readme_claims_reproduced": "not_run",
-     "sandbox_run": "not_run"
-    }
-   }
-  },
-  {
-   "lead_id": "L-20261220-24",
-   "repo": "jonathanmuller/NoModem",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "first_seen_at": "2026-12-20T18:38:42Z",
-   "channel": "gh_archive_watch",
-   "stars": 7238,
-   "forks": 876,
-   "open_issues": 28,
-   "language": "C",
-   "license": "AGPL-3.0",
-   "archived": false,
-   "size_kb": 863,
-   "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-   "topics": [],
-   "signals": {
-    "age_days": 3.4,
-    "last_push_days_ago": 3,
-    "stars_in_window": 3,
-    "window_h": 2.1,
-    "stars_per_day_recent": 34.7,
-    "lifetime_stars_per_day": 2124.08,
-    "acceleration": 0.0,
-    "self_star_share": 0.0,
-    "ring_share": 0.0
-   },
-   "fit_internal": 0.5,
-   "problem_statement": "PS-sec",
-   "manipulation_risk": 0.0,
-   "lead_score": 0.75,
-   "score_explain": [
-    "V=0.02: хвост 34.7 зв/сут против штатных 2124.1 (x0)",
-    "N=1.0: репо 3 дн от роду",
-    "C=1.0: пуш 3 дн назад",
-    "fit=0.5 -> PS-sec",
-    "M=0.0: self-star 0.0, кольца 0.0"
-   ],
-   "triage": {
-    "verdict": "needs_review",
-    "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1169,52 +1064,45 @@
   },
   {
    "lead_id": "L-20261220-26",
-   "repo": "Ray-lea/Argus",
-   "url": "https://github.com/Ray-lea/Argus",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 28915,
-   "forks": 962,
-   "open_issues": 207,
-   "language": "Rust",
-   "license": "AGPL-3.0",
+   "stars": 66783,
+   "forks": 7455,
+   "open_issues": 3161,
+   "language": "C++",
+   "license": "MIT",
    "archived": false,
-   "size_kb": 63768,
-   "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-   "topics": [
-    "gpui",
-    "process-manager",
-    "rust",
-    "system-monitor",
-    "task-manager",
-    "windows"
-   ],
+   "size_kb": 192230,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "topics": [],
    "signals": {
-    "age_days": 69.3,
+    "age_days": 87.1,
     "last_push_days_ago": 0,
     "stars_in_window": 3,
-    "window_h": 3.5,
-    "stars_per_day_recent": 20.7,
-    "lifetime_stars_per_day": 417.43,
+    "window_h": 2.7,
+    "stars_per_day_recent": 26.4,
+    "lifetime_stars_per_day": 766.59,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
    },
-   "fit_internal": 0.48,
-   "problem_statement": "PS-web",
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
    "manipulation_risk": 0.0,
-   "lead_score": 0.65,
+   "lead_score": 0.83,
    "score_explain": [
-    "V=0.03: хвост 20.7 зв/сут против штатных 417.4 (x0)",
-    "N=0.6: репо 69 дн от роду",
+    "V=0.02: хвост 26.4 зв/сут против штатных 766.6 (x0)",
+    "N=0.6: репо 87 дн от роду",
     "C=1.0: пуш 0 дн назад",
-    "fit=0.48 -> PS-web",
+    "fit=0.7 -> PS-ml",
     "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1224,18 +1112,172 @@
    }
   },
   {
-   "lead_id": "L-20261220-11",
+   "lead_id": "L-20261220-14",
+   "repo": "jonathanmuller/NoModem",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "first_seen_at": "2026-12-20T19:28:34Z",
+   "channel": "gh_archive_watch",
+   "stars": 7294,
+   "forks": 885,
+   "open_issues": 28,
+   "language": "C",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 863,
+   "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "topics": [],
+   "signals": {
+    "age_days": 3.4,
+    "last_push_days_ago": 3,
+    "stars_in_window": 4,
+    "window_h": 1.9,
+    "stars_per_day_recent": 50.5,
+    "lifetime_stars_per_day": 2118.97,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.76,
+   "score_explain": [
+    "V=0.02: хвост 50.5 зв/сут против штатных 2119.0 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.5 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-20T23:28:34Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261220-25",
+   "repo": "wide-trace/open-higgsfield",
+   "url": "https://github.com/wide-trace/open-higgsfield",
+   "first_seen_at": "2026-12-20T19:28:34Z",
+   "channel": "gh_archive_watch",
+   "stars": 11705,
+   "forks": 1847,
+   "open_issues": 61,
+   "language": "TypeScript",
+   "license": null,
+   "archived": false,
+   "size_kb": 469,
+   "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+   "topics": [],
+   "signals": {
+    "age_days": 116.6,
+    "last_push_days_ago": 94,
+    "stars_in_window": 3,
+    "window_h": 2.7,
+    "stars_per_day_recent": 27.0,
+    "lifetime_stars_per_day": 100.43,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.73,
+   "score_explain": [
+    "V=0.14: хвост 27.0 зв/сут против штатных 100.4 (x0)",
+    "N=0.6: репо 117 дн от роду",
+    "C=0.0: пуш 94 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-20T23:28:34Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261220-18",
+   "repo": "GTA-VI-Port-DownIoad/.github",
+   "url": "https://github.com/GTA-VI-Port-DownIoad/.github",
+   "first_seen_at": "2026-12-20T19:28:34Z",
+   "channel": "gh_archive_watch",
+   "stars": 259,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 4,
+   "description": "Grand Theft Auto VI takes players to the vibrant state of Leonida, featuring the iconic Vice City and a vast open world filled with dynamic environments, criminal activities, and memorable characters.",
+   "topics": [
+    "game-software",
+    "grand-theft-auto",
+    "gta",
+    "gta-6-for-pc",
+    "gta6-install",
+    "gta6-pc-gta-6-2026"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 89.5,
+    "lifetime_stars_per_day": 518.0,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.56,
+   "score_explain": [
+    "V=0.16: хвост 89.5 зв/сут против штатных 518.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-20T23:28:34Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261220-12",
    "repo": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 17606,
+   "stars": 17617,
    "forks": 1998,
-   "open_issues": 530,
+   "open_issues": 535,
    "language": "C++",
    "license": "GPL-3.0",
    "archived": false,
-   "size_kb": 14287,
+   "size_kb": 14276,
    "description": "Open an app. You're in iOS.",
    "topics": [
     "android",
@@ -1243,12 +1285,12 @@
     "ios-on-android"
    ],
    "signals": {
-    "age_days": 11.2,
+    "age_days": 11.3,
     "last_push_days_ago": 0,
     "stars_in_window": 4,
     "window_h": 1.3,
     "stars_per_day_recent": 75.6,
-    "lifetime_stars_per_day": 1566.36,
+    "lifetime_stars_per_day": 1562.52,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -1258,7 +1300,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 0.41,
    "score_explain": [
-    "V=0.05: хвост 75.6 зв/сут против штатных 1566.4 (x0)",
+    "V=0.05: хвост 75.6 зв/сут против штатных 1562.5 (x0)",
     "N=1.0: репо 11 дн от роду",
     "C=1.0: пуш 0 дн назад",
     "fit=0.0 -> PS-unknown",
@@ -1267,7 +1309,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1280,11 +1322,11 @@
    "lead_id": "L-20261220-02",
    "repo": "anthropics/rattle",
    "url": "https://github.com/anthropics/rattle",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 24890,
-   "forks": 1877,
-   "open_issues": 419,
+   "stars": 25025,
+   "forks": 1889,
+   "open_issues": 423,
    "language": "Rust",
    "license": "Apache-2.0",
    "archived": false,
@@ -1292,12 +1334,12 @@
    "description": null,
    "topics": [],
    "signals": {
-    "age_days": 3.1,
-    "last_push_days_ago": 2,
-    "stars_in_window": 11,
-    "window_h": 3.4,
-    "stars_per_day_recent": 77.7,
-    "lifetime_stars_per_day": 7915.89,
+    "age_days": 3.2,
+    "last_push_days_ago": 3,
+    "stars_in_window": 9,
+    "window_h": 2.5,
+    "stars_per_day_recent": 87.6,
+    "lifetime_stars_per_day": 7872.11,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -1307,16 +1349,16 @@
    "manipulation_risk": 0.0,
    "lead_score": 0.39,
    "score_explain": [
-    "V=0.01: хвост 77.7 зв/сут против штатных 7915.9 (x0)",
+    "V=0.01: хвост 87.6 зв/сут против штатных 7872.1 (x0)",
     "N=1.0: репо 3 дн от роду",
-    "C=1.0: пуш 2 дн назад",
+    "C=1.0: пуш 3 дн назад",
     "fit=0.0 -> PS-unknown",
     "M=0.0: self-star 0.0, кольца 0.0"
    ],
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1326,14 +1368,14 @@
    }
   },
   {
-   "lead_id": "L-20261220-15",
+   "lead_id": "L-20261220-06",
    "repo": "skuza-oss/vodka",
    "url": "https://github.com/skuza-oss/vodka",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 15782,
-   "forks": 1891,
-   "open_issues": 3224,
+   "stars": 15819,
+   "forks": 1894,
+   "open_issues": 3206,
    "language": "HLSL",
    "license": "GPL-3.0",
    "archived": false,
@@ -1343,10 +1385,10 @@
    "signals": {
     "age_days": 13.9,
     "last_push_days_ago": 1,
-    "stars_in_window": 4,
-    "window_h": 3.5,
-    "stars_per_day_recent": 27.5,
-    "lifetime_stars_per_day": 1135.96,
+    "stars_in_window": 5,
+    "window_h": 3.4,
+    "stars_per_day_recent": 34.9,
+    "lifetime_stars_per_day": 1135.8,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -1356,7 +1398,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 0.39,
    "score_explain": [
-    "V=0.02: хвост 27.5 зв/сут против штатных 1136.0 (x0)",
+    "V=0.03: хвост 34.9 зв/сут против штатных 1135.8 (x0)",
     "N=1.0: репо 14 дн от роду",
     "C=1.0: пуш 1 дн назад",
     "fit=0.0 -> PS-unknown",
@@ -1365,7 +1407,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
@@ -1378,11 +1420,11 @@
    "lead_id": "L-20261220-01",
    "repo": "the-shop/mitnc",
    "url": "https://github.com/the-shop/mitnc",
-   "first_seen_at": "2026-12-20T18:38:42Z",
+   "first_seen_at": "2026-12-20T19:28:34Z",
    "channel": "gh_archive_watch",
-   "stars": 10807,
-   "forks": 289,
-   "open_issues": 86,
+   "stars": 11083,
+   "forks": 295,
+   "open_issues": 90,
    "language": null,
    "license": "NOASSERTION",
    "archived": false,
@@ -1390,12 +1432,12 @@
    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "topics": [],
    "signals": {
-    "age_days": 1.2,
+    "age_days": 1.3,
     "last_push_days_ago": 1,
-    "stars_in_window": 25,
-    "window_h": 3.8,
-    "stars_per_day_recent": 158.2,
-    "lifetime_stars_per_day": 8872.91,
+    "stars_in_window": 16,
+    "window_h": 2.4,
+    "stars_per_day_recent": 159.3,
+    "lifetime_stars_per_day": 8847.89,
     "acceleration": 0.0,
     "self_star_share": 0.0,
     "ring_share": 0.0
@@ -1405,7 +1447,7 @@
    "manipulation_risk": 0.0,
    "lead_score": 0.38,
    "score_explain": [
-    "V=0.02: хвост 158.2 зв/сут против штатных 8872.9 (x0)",
+    "V=0.02: хвост 159.3 зв/сут против штатных 8847.9 (x0)",
     "N=1.0: репо 1 дн от роду",
     "C=1.0: пуш 1 дн назад",
     "fit=0.0 -> PS-unknown",
@@ -1414,7 +1456,7 @@
    "triage": {
     "verdict": "needs_review",
     "owner": "Т2",
-    "sla_deadline": "2026-12-20T22:38:42Z",
+    "sla_deadline": "2026-12-20T23:28:34Z",
     "checks": {
      "license": "ok",
      "scorecard": "not_run",
