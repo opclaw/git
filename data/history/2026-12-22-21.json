@@ -1,0 +1,442 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-22T21:15:41Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-22-17",
+  "to": "2026-12-22-20",
+  "watch_events": 546,
+  "repos": 493,
+  "actors": 530,
+  "ring_accounts": 1,
+  "api_calls": 8,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261222-04",
+   "repo": "Moh4696/300-free-resource-websites",
+   "url": "https://github.com/Moh4696/300-free-resource-websites",
+   "first_seen_at": "2026-12-22T21:15:41Z",
+   "channel": "gh_archive_watch",
+   "stars": 2013,
+   "forks": 279,
+   "open_issues": 19,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 917,
+   "description": "300 hand-picked free websites across 19 categories, each with an honest one-line review.",
+   "topics": [],
+   "signals": {
+    "age_days": 207.4,
+    "last_push_days_ago": 16,
+    "stars_in_window": 3,
+    "window_h": 0.5,
+    "stars_per_day_recent": 136.0,
+    "lifetime_stars_per_day": 9.71,
+    "acceleration": 14.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.81,
+   "score_explain": [
+    "V=1.63: хвост 136.0 зв/сут против штатных 9.7 (x14)",
+    "N=0.2: репо 207 дн от роду",
+    "C=0.5: пуш 16 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T01:15:41Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261222-01",
+   "repo": "zaserbinomk/rustyfiles",
+   "url": "https://github.com/zaserbinomk/rustyfiles",
+   "first_seen_at": "2026-12-22T21:15:41Z",
+   "channel": "gh_archive_watch",
+   "stars": 260,
+   "forks": 7,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 29,
+   "description": "rustyfiles is a fast file manager for Windows and macOS that never freezes: async Rust architecture, tabs, dual panes and archive support.",
+   "topics": [
+    "file-manager",
+    "macos",
+    "rust",
+    "rustyfiles",
+    "windows"
+   ],
+   "signals": {
+    "age_days": 4.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.1,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 64.25,
+    "acceleration": 3.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.58,
+   "score_explain": [
+    "V=1.38: хвост 192.0 зв/сут против штатных 64.3 (x3)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T01:15:41Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261222-07",
+   "repo": "Jonnyhlkw/free-home-line",
+   "url": "https://github.com/Jonnyhlkw/free-home-line",
+   "first_seen_at": "2026-12-22T21:15:41Z",
+   "channel": "gh_archive_watch",
+   "stars": 504,
+   "forks": 103,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 222,
+   "description": "家宽自由 · Free home-broadband lines, zero budget — screened residential exits, relay entries, one subscription with speed/account split and self-healing patrols",
+   "topics": [
+    "agent-skill",
+    "clash",
+    "free-tier",
+    "home-broadband",
+    "residential-proxy",
+    "sing-box"
+   ],
+   "signals": {
+    "age_days": 13.7,
+    "last_push_days_ago": 6,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 43.1,
+    "lifetime_stars_per_day": 36.77,
+    "acceleration": 1.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.45,
+   "score_explain": [
+    "V=0.78: хвост 43.1 зв/сут против штатных 36.8 (x1)",
+    "N=1.0: репо 14 дн от роду",
+    "C=1.0: пуш 6 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T01:15:41Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261222-06",
+   "repo": "ruvnet/RuView",
+   "url": "https://github.com/ruvnet/RuView",
+   "first_seen_at": "2026-12-22T21:15:41Z",
+   "channel": "gh_archive_watch",
+   "stars": 109575,
+   "forks": 14140,
+   "open_issues": 451,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 429816,
+   "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "topics": [
+    "claude",
+    "claude-code",
+    "esp32",
+    "firmware",
+    "home-assistant",
+    "home-automation"
+   ],
+   "signals": {
+    "age_days": 563.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 48.7,
+    "lifetime_stars_per_day": 194.39,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.88,
+   "score_explain": [
+    "V=0.13: хвост 48.7 зв/сут против штатных 194.4 (x0)",
+    "N=0.2: репо 564 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T01:15:41Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261222-03",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-22T21:15:41Z",
+   "channel": "gh_archive_watch",
+   "stars": 204696,
+   "forks": 13281,
+   "open_issues": 15769,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5747669,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "ade",
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code"
+   ],
+   "signals": {
+    "age_days": 280.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.5,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 729.13,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.11: хвост 144.0 зв/сут против штатных 729.1 (x0)",
+    "N=0.2: репо 281 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T01:15:41Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261222-05",
+   "repo": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "first_seen_at": "2026-12-22T21:15:41Z",
+   "channel": "gh_archive_watch",
+   "stars": 129710,
+   "forks": 7932,
+   "open_issues": 81,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 1007840,
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "signals": {
+    "age_days": 401.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.0,
+    "stars_per_day_recent": 71.9,
+    "lifetime_stars_per_day": 322.82,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.12: хвост 71.9 зв/сут против штатных 322.8 (x0)",
+    "N=0.2: репо 402 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T01:15:41Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261222-02",
+   "repo": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "first_seen_at": "2026-12-22T21:15:41Z",
+   "channel": "gh_archive_watch",
+   "stars": 2532,
+   "forks": 291,
+   "open_issues": 2,
+   "language": "Swift",
+   "license": null,
+   "archived": false,
+   "size_kb": 5246689,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 1.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.2,
+    "stars_per_day_recent": 44.5,
+    "lifetime_stars_per_day": 1557.75,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.45,
+   "score_explain": [
+    "V=0.03: хвост 44.5 зв/сут против штатных 1557.8 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T01:15:41Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261222-08",
+   "repo": "the-shop/mitnc",
+   "url": "https://github.com/the-shop/mitnc",
+   "first_seen_at": "2026-12-22T21:15:41Z",
+   "channel": "gh_archive_watch",
+   "stars": 21822,
+   "forks": 604,
+   "open_issues": 174,
+   "language": null,
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 4,
+   "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "topics": [],
+   "signals": {
+    "age_days": 3.3,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 40.1,
+    "lifetime_stars_per_day": 6559.06,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.37,
+   "score_explain": [
+    "V=0.01: хвост 40.1 зв/сут против штатных 6559.1 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T01:15:41Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
