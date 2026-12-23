@@ -1,0 +1,600 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-23T15:57:28Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-23-11",
+  "to": "2026-12-23-14",
+  "watch_events": 690,
+  "repos": 640,
+  "actors": 631,
+  "ring_accounts": 1,
+  "api_calls": 11,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261223-05",
+   "repo": "Herowood/resp-hwidSpoofer",
+   "url": "https://github.com/Herowood/resp-hwidSpoofer",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 22,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 3,
+   "description": "HWID Spoofer for Windows 10/11 — Setup and Build Guide",
+   "topics": [
+    "anti-cheat-safe",
+    "hwid-spoof-free",
+    "spoofer-2026",
+    "spoofer-all-anti-cheats",
+    "spoofer-free-2026",
+    "spoofer-luna"
+   ],
+   "signals": {
+    "age_days": 30.3,
+    "last_push_days_ago": 30,
+    "stars_in_window": 3,
+    "window_h": 0.6,
+    "stars_per_day_recent": 121.0,
+    "lifetime_stars_per_day": 0.73,
+    "acceleration": 166.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 5.06,
+   "score_explain": [
+    "V=5.12: хвост 121.0 зв/сут против штатных 0.7 (x167)",
+    "N=1.0: репо 30 дн от роду",
+    "C=0.5: пуш 30 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-01",
+   "repo": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 10542,
+   "forks": 880,
+   "open_issues": 92,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 95973,
+   "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "topics": [],
+   "signals": {
+    "age_days": 154.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.2,
+    "stars_per_day_recent": 78.7,
+    "lifetime_stars_per_day": 68.12,
+    "acceleration": 1.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.18,
+   "score_explain": [
+    "V=0.46: хвост 78.7 зв/сут против штатных 68.1 (x1)",
+    "N=0.6: репо 155 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-11",
+   "repo": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 41288,
+   "forks": 6893,
+   "open_issues": 2485,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 13388,
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux"
+   ],
+   "signals": {
+    "age_days": 8.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.3,
+    "stars_per_day_recent": 21.6,
+    "lifetime_stars_per_day": 4766.33,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.00: хвост 21.6 зв/сут против штатных 4766.3 (x0)",
+    "N=1.0: репо 9 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-07",
+   "repo": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 101303,
+   "forks": 14798,
+   "open_issues": 53,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 156338,
+   "description": "real time face swap and one-click video deepfake with only a single image",
+   "topics": [
+    "ai",
+    "ai-deep-fake",
+    "ai-face",
+    "ai-webcam",
+    "artificial-intelligence",
+    "deep-fake"
+   ],
+   "signals": {
+    "age_days": 1186.1,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 42.3,
+    "lifetime_stars_per_day": 85.41,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.98,
+   "score_explain": [
+    "V=0.24: хвост 42.3 зв/сут против штатных 85.4 (x0)",
+    "N=0.2: репо 1186 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-08",
+   "repo": "PycKamil/skyfall",
+   "url": "https://github.com/PycKamil/skyfall",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 1238,
+   "forks": 67,
+   "open_issues": 11,
+   "language": "Swift",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 22941,
+   "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+   "topics": [],
+   "signals": {
+    "age_days": 3.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.2,
+    "stars_per_day_recent": 32.9,
+    "lifetime_stars_per_day": 333.07,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.09: хвост 32.9 зв/сут против штатных 333.1 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-09",
+   "repo": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 14366,
+   "forks": 1236,
+   "open_issues": 61,
+   "language": "C",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 2775,
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy"
+   ],
+   "signals": {
+    "age_days": 21.2,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.5,
+    "stars_per_day_recent": 29.0,
+    "lifetime_stars_per_day": 678.17,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.04: хвост 29.0 зв/сут против штатных 678.2 (x0)",
+    "N=1.0: репо 21 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-03",
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 6118,
+   "forks": 159,
+   "open_issues": 1077,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 85045,
+   "description": "A stupidly fast language for building anything.",
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types",
+    "systems-programming"
+   ],
+   "signals": {
+    "age_days": 11.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.0,
+    "stars_per_day_recent": 31.8,
+    "lifetime_stars_per_day": 527.21,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.06: хвост 31.8 зв/сут против штатных 527.2 (x0)",
+    "N=1.0: репо 12 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-04",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 207267,
+   "forks": 13458,
+   "open_issues": 15254,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5819020,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "ade",
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code"
+   ],
+   "signals": {
+    "age_days": 281.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.4,
+    "stars_per_day_recent": 28.6,
+    "lifetime_stars_per_day": 736.24,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.02: хвост 28.6 зв/сут против штатных 736.2 (x0)",
+    "N=0.2: репо 282 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-02",
+   "repo": "HuhDept/WinRust",
+   "url": "https://github.com/HuhDept/WinRust",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 10286,
+   "forks": 643,
+   "open_issues": 203,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 16030,
+   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+   "topics": [],
+   "signals": {
+    "age_days": 36.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.2,
+    "stars_per_day_recent": 43.1,
+    "lifetime_stars_per_day": 285.22,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.51,
+   "score_explain": [
+    "V=0.14: хвост 43.1 зв/сут против штатных 285.2 (x0)",
+    "N=1.0: репо 36 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-06",
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 211197,
+   "forks": 24651,
+   "open_issues": 1671,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 6714,
+   "description": "Public repository for Agent Skills",
+   "topics": [
+    "agent-skills"
+   ],
+   "signals": {
+    "age_days": 457.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 45.1,
+    "lifetime_stars_per_day": 462.14,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.37,
+   "score_explain": [
+    "V=0.06: хвост 45.1 зв/сут против штатных 462.1 (x0)",
+    "N=0.2: репо 457 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261223-10",
+   "repo": "sa1oed/TI_analyzer",
+   "url": "https://github.com/sa1oed/TI_analyzer",
+   "first_seen_at": "2026-12-23T15:57:28Z",
+   "channel": "gh_archive_watch",
+   "stars": 71,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": null,
+   "archived": false,
+   "size_kb": 18,
+   "description": "tq",
+   "topics": [],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 3.1,
+    "stars_per_day_recent": 23.0,
+    "lifetime_stars_per_day": 67.46,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.3,
+   "score_explain": [
+    "V=0.29: хвост 23.0 зв/сут против штатных 67.5 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-23T19:57:28Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
