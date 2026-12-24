@@ -1,0 +1,127 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-24T23:37:37Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-24-19",
+  "to": "2026-12-24-22",
+  "watch_events": 651,
+  "repos": 610,
+  "actors": 541,
+  "ring_accounts": 7,
+  "api_calls": 2,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261224-01",
+   "repo": "UltimateVeteran/wemod-premium",
+   "url": "https://github.com/UltimateVeteran/wemod-premium",
+   "first_seen_at": "2026-12-24T23:37:37Z",
+   "channel": "gh_archive_watch",
+   "stars": 31,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 3,
+   "description": "WeMod Premium Patcher — unlock WeMod Pro features free. Bypass premium limits, unlimited trainers, no cooldown, all cheats unlocked. Wand Pro mode.",
+   "topics": [
+    "compatibility-tool",
+    "csharp",
+    "game-trainers",
+    "setup-wemod",
+    "steamdeck",
+    "trainer"
+   ],
+   "signals": {
+    "age_days": 197.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 0.16,
+    "acceleration": 288.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.46,
+   "score_explain": [
+    "V=3.40: хвост 144.0 зв/сут против штатных 0.2 (x288)",
+    "N=0.2: репо 197 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T03:37:37Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261224-02",
+   "repo": "graphviceroymodify/Lossless-Scaling-Desktop",
+   "url": "https://github.com/graphviceroymodify/Lossless-Scaling-Desktop",
+   "first_seen_at": "2026-12-24T23:37:37Z",
+   "channel": "gh_archive_watch",
+   "stars": 497,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 142,
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "topics": [
+    "lossless-scal-download",
+    "lossless-scaling-3-dlss4-unl-2026",
+    "lossless-scaling-git-version",
+    "lossless-scaling-patched"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.4,
+    "stars_per_day_recent": 53.0,
+    "lifetime_stars_per_day": 994.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.64,
+   "score_explain": [
+    "V=0.05: хвост 53.0 зв/сут против штатных 994.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T03:37:37Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
