@@ -1,0 +1,400 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-24T01:42:58Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-23-21",
+  "to": "2026-12-24-0",
+  "watch_events": 620,
+  "repos": 571,
+  "actors": 523,
+  "ring_accounts": 5,
+  "api_calls": 7,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261224-06",
+   "repo": "zWorldDz/hexbrainai",
+   "url": "https://github.com/zWorldDz/hexbrainai",
+   "first_seen_at": "2026-12-24T01:42:58Z",
+   "channel": "gh_archive_watch",
+   "stars": 160,
+   "forks": 26,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 2115,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 39.5,
+    "last_push_days_ago": 39,
+    "stars_in_window": 3,
+    "window_h": 1.3,
+    "stars_per_day_recent": 56.5,
+    "lifetime_stars_per_day": 4.06,
+    "acceleration": 13.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.77,
+   "score_explain": [
+    "V=2.70: хвост 56.5 зв/сут против штатных 4.1 (x14)",
+    "N=1.0: репо 39 дн от роду",
+    "C=0.0: пуш 39 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-24T05:42:58Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261224-07",
+   "repo": "dangmarilyn59/aveva-system-platform",
+   "url": "https://github.com/dangmarilyn59/aveva-system-platform",
+   "first_seen_at": "2026-12-24T01:42:58Z",
+   "channel": "gh_archive_watch",
+   "stars": 246,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 715,
+   "description": "Manages industrial SCADA operations, alarm handling and historian data collection on Windows with AVEVA System Platform.",
+   "topics": [
+    "aveva-system-platform",
+    "aveva-system-platform-2026",
+    "aveva-system-platform-demo",
+    "aveva-system-platform-desktop",
+    "aveva-system-platform-pc",
+    "aveva-system-platform-portable"
+   ],
+   "signals": {
+    "age_days": 10.3,
+    "last_push_days_ago": 10,
+    "stars_in_window": 3,
+    "window_h": 1.4,
+    "stars_per_day_recent": 52.5,
+    "lifetime_stars_per_day": 23.88,
+    "acceleration": 2.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.43,
+   "problem_statement": "PS-doc",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.66,
+   "score_explain": [
+    "V=1.16: хвост 52.5 зв/сут против штатных 23.9 (x2)",
+    "N=1.0: репо 10 дн от роду",
+    "C=0.5: пуш 10 дн назад",
+    "fit=0.43 -> PS-doc",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-24T05:42:58Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261224-03",
+   "repo": "PopostAI/popost",
+   "url": "https://github.com/PopostAI/popost",
+   "first_seen_at": "2026-12-24T01:42:58Z",
+   "channel": "gh_archive_watch",
+   "stars": 10004,
+   "forks": 604,
+   "open_issues": 3,
+   "language": "TypeScript",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 16263,
+   "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "carousel-generator",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 34.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 287.76,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.47,
+   "score_explain": [
+    "V=0.41: хвост 144.0 зв/сут против штатных 287.8 (x1)",
+    "N=1.0: репо 35 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-24T05:42:58Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261224-02",
+   "repo": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "first_seen_at": "2026-12-24T01:42:58Z",
+   "channel": "gh_archive_watch",
+   "stars": 41679,
+   "forks": 6970,
+   "open_issues": 2470,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 13805,
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux"
+   ],
+   "signals": {
+    "age_days": 9.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.4,
+    "stars_per_day_recent": 39.6,
+    "lifetime_stars_per_day": 4595.75,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.01: хвост 39.6 зв/сут против штатных 4595.8 (x0)",
+    "N=1.0: репо 9 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-24T05:42:58Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261224-05",
+   "repo": "Cosmo/pectin",
+   "url": "https://github.com/Cosmo/pectin",
+   "first_seen_at": "2026-12-24T01:42:58Z",
+   "channel": "gh_archive_watch",
+   "stars": 427,
+   "forks": 24,
+   "open_issues": 16,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3493,
+   "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+   "topics": [
+    "diy-electronics",
+    "macos",
+    "raspberry-pi",
+    "tinkering"
+   ],
+   "signals": {
+    "age_days": 7.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 57.7,
+    "lifetime_stars_per_day": 53.88,
+    "acceleration": 1.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.02,
+   "score_explain": [
+    "V=0.73: хвост 57.7 зв/сут против штатных 53.9 (x1)",
+    "N=1.0: репо 8 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-24T05:42:58Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261224-01",
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "first_seen_at": "2026-12-24T01:42:58Z",
+   "channel": "gh_archive_watch",
+   "stars": 7495,
+   "forks": 231,
+   "open_issues": 1455,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 97036,
+   "description": "A stupidly fast language for building anything.",
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types",
+    "systems-programming"
+   ],
+   "signals": {
+    "age_days": 12.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 3.0,
+    "stars_per_day_recent": 48.0,
+    "lifetime_stars_per_day": 624.01,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.79,
+   "score_explain": [
+    "V=0.07: хвост 48.0 зв/сут против штатных 624.0 (x0)",
+    "N=1.0: репо 12 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-24T05:42:58Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261224-04",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-24T01:42:58Z",
+   "channel": "gh_archive_watch",
+   "stars": 207938,
+   "forks": 13500,
+   "open_issues": 14470,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5877300,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "ade",
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code"
+   ],
+   "signals": {
+    "age_days": 281.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 62.2,
+    "lifetime_stars_per_day": 737.56,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.73,
+   "score_explain": [
+    "V=0.05: хвост 62.2 зв/сут против штатных 737.6 (x0)",
+    "N=0.2: репо 282 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-24T05:42:58Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
