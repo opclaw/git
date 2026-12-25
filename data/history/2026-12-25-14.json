@@ -1,0 +1,444 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-25T14:56:12Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-25-10",
+  "to": "2026-12-25-13",
+  "watch_events": 512,
+  "repos": 471,
+  "actors": 495,
+  "ring_accounts": 1,
+  "api_calls": 8,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261225-03",
+   "repo": "burrowbatrace/microstation-2026",
+   "url": "https://github.com/burrowbatrace/microstation-2026",
+   "first_seen_at": "2026-12-25T14:56:12Z",
+   "channel": "gh_archive_watch",
+   "stars": 280,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 677,
+   "description": "Microstation 2026 automated deployment pipeline for streamlined desktop utility configuration and execution.",
+   "topics": [
+    "automation",
+    "desktop",
+    "desktop-cad",
+    "developer-tools",
+    "guide-microstation-2026",
+    "install-microstation-2026"
+   ],
+   "signals": {
+    "age_days": 185.5,
+    "last_push_days_ago": 10,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 1.51,
+    "acceleration": 95.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.87,
+   "score_explain": [
+    "V=2.74: хвост 144.0 зв/сут против штатных 1.5 (x95)",
+    "N=0.2: репо 185 дн от роду",
+    "C=0.5: пуш 10 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T18:56:12Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261225-04",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "first_seen_at": "2026-12-25T14:56:12Z",
+   "channel": "gh_archive_watch",
+   "stars": 171261,
+   "forks": 17826,
+   "open_issues": 165,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 9535,
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line"
+   ],
+   "signals": {
+    "age_days": 390.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 438.97,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.13,
+   "score_explain": [
+    "V=0.17: хвост 144.0 зв/сут против штатных 439.0 (x0)",
+    "N=0.2: репо 390 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T18:56:12Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261225-07",
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "first_seen_at": "2026-12-25T14:56:12Z",
+   "channel": "gh_archive_watch",
+   "stars": 10963,
+   "forks": 1020,
+   "open_issues": 9,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 50861,
+   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "topics": [],
+   "signals": {
+    "age_days": 367.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.1,
+    "stars_per_day_recent": 34.3,
+    "lifetime_stars_per_day": 29.87,
+    "acceleration": 1.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.11,
+   "score_explain": [
+    "V=0.46: хвост 34.3 зв/сут против штатных 29.9 (x1)",
+    "N=0.2: репо 367 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T18:56:12Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261225-01",
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "first_seen_at": "2026-12-25T14:56:12Z",
+   "channel": "gh_archive_watch",
+   "stars": 4032,
+   "forks": 664,
+   "open_issues": 132,
+   "language": "Go",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 406044,
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "topics": [],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 1.0,
+    "stars_per_day_recent": 114.9,
+    "lifetime_stars_per_day": 3613.25,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.03: хвост 114.9 зв/сут против штатных 3613.2 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T18:56:12Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261225-05",
+   "repo": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "first_seen_at": "2026-12-25T14:56:12Z",
+   "channel": "gh_archive_watch",
+   "stars": 510501,
+   "forks": 121400,
+   "open_issues": 1175,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 407343,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp"
+   ],
+   "signals": {
+    "age_days": 255.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 82.8,
+    "lifetime_stars_per_day": 1997.37,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.02: хвост 82.8 зв/сут против штатных 1997.4 (x0)",
+    "N=0.2: репо 256 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T18:56:12Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261225-02",
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "first_seen_at": "2026-12-25T14:56:12Z",
+   "channel": "gh_archive_watch",
+   "stars": 212847,
+   "forks": 13825,
+   "open_issues": 14212,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 6216726,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "topics": [
+    "ade",
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code"
+   ],
+   "signals": {
+    "age_days": 283.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.3,
+    "stars_per_day_recent": 28.7,
+    "lifetime_stars_per_day": 750.84,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.7,
+   "score_explain": [
+    "V=0.02: хвост 28.7 зв/сут против штатных 750.8 (x0)",
+    "N=0.2: репо 283 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T18:56:12Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261225-08",
+   "repo": "Koimsurai/Arke",
+   "url": "https://github.com/Koimsurai/Arke",
+   "first_seen_at": "2026-12-25T14:56:12Z",
+   "channel": "gh_archive_watch",
+   "stars": 26810,
+   "forks": 1070,
+   "open_issues": 788,
+   "language": "Rust",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 37873,
+   "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "topics": [
+    "file-explorer",
+    "file-manager",
+    "gpui",
+    "rust",
+    "windows",
+    "windows-11"
+   ],
+   "signals": {
+    "age_days": 46.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.3,
+    "stars_per_day_recent": 21.8,
+    "lifetime_stars_per_day": 571.96,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.67,
+   "score_explain": [
+    "V=0.04: хвост 21.8 зв/сут против штатных 572.0 (x0)",
+    "N=0.6: репо 47 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T18:56:12Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261225-06",
+   "repo": "HuhDept/WinRust",
+   "url": "https://github.com/HuhDept/WinRust",
+   "first_seen_at": "2026-12-25T14:56:12Z",
+   "channel": "gh_archive_watch",
+   "stars": 14250,
+   "forks": 831,
+   "open_issues": 90,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 18630,
+   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+   "topics": [],
+   "signals": {
+    "age_days": 38.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 62.3,
+    "lifetime_stars_per_day": 374.8,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.52,
+   "score_explain": [
+    "V=0.15: хвост 62.3 зв/сут против штатных 374.8 (x0)",
+    "N=1.0: репо 38 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-25T18:56:12Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
