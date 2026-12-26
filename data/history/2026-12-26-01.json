@@ -1,0 +1,285 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-26T01:23:40Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-25-21",
+  "to": "2026-12-26-0",
+  "watch_events": 468,
+  "repos": 421,
+  "actors": 430,
+  "ring_accounts": 4,
+  "api_calls": 5,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261226-02",
+   "repo": "Capitalflocry/Renz-Hack-Client",
+   "url": "https://github.com/Capitalflocry/Renz-Hack-Client",
+   "first_seen_at": "2026-12-26T01:23:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 156,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 7,
+   "description": null,
+   "topics": [
+    "download-rust-fps-optimizer",
+    "facepunch-hack",
+    "rust-bhop",
+    "rust-debug-camera",
+    "rust-external-script",
+    "rust-map"
+   ],
+   "signals": {
+    "age_days": 126.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 1.23,
+    "acceleration": 155.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.15,
+   "score_explain": [
+    "V=3.03: хвост 192.0 зв/сут против штатных 1.2 (x156)",
+    "N=0.6: репо 126 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-26T05:23:40Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-03",
+   "repo": "daedlock/hyperbox",
+   "url": "https://github.com/daedlock/hyperbox",
+   "first_seen_at": "2026-12-26T01:23:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 2019,
+   "forks": 98,
+   "open_issues": 46,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 48989,
+   "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+   "topics": [
+    "calendar",
+    "desktop-app",
+    "email",
+    "email-client",
+    "gpl3",
+    "imap"
+   ],
+   "signals": {
+    "age_days": 26.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.1,
+    "stars_per_day_recent": 90.3,
+    "lifetime_stars_per_day": 76.56,
+    "acceleration": 1.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.57,
+   "score_explain": [
+    "V=0.78: хвост 90.3 зв/сут против штатных 76.6 (x1)",
+    "N=1.0: репо 26 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-26T05:23:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-04",
+   "repo": "greenhemomancerwatch/Rob-run-Cheat",
+   "url": "https://github.com/greenhemomancerwatch/Rob-run-Cheat",
+   "first_seen_at": "2026-12-26T01:23:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 365,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 1562,
+   "description": null,
+   "topics": [
+    "rob-run-cheat-overlay"
+   ],
+   "signals": {
+    "age_days": 86.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.0,
+    "stars_per_day_recent": 47.1,
+    "lifetime_stars_per_day": 4.21,
+    "acceleration": 11.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.31,
+   "score_explain": [
+    "V=1.50: хвост 47.1 зв/сут против штатных 4.2 (x11)",
+    "N=0.6: репо 87 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-26T05:23:40Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-05",
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "first_seen_at": "2026-12-26T01:23:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 18099,
+   "forks": 2567,
+   "open_issues": 11,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 18697,
+   "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "topics": [
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw"
+   ],
+   "signals": {
+    "age_days": 308.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 39.5,
+    "lifetime_stars_per_day": 58.63,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.04,
+   "score_explain": [
+    "V=0.31: хвост 39.5 зв/сут против штатных 58.6 (x1)",
+    "N=0.2: репо 309 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-26T05:23:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-01",
+   "repo": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "first_seen_at": "2026-12-26T01:23:40Z",
+   "channel": "gh_archive_watch",
+   "stars": 453,
+   "forks": 15,
+   "open_issues": 5,
+   "language": "Objective-C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 33266,
+   "description": "A code-first film studio written in Blood",
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 2.4,
+    "stars_per_day_recent": 50.0,
+    "lifetime_stars_per_day": 906.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.41,
+   "score_explain": [
+    "V=0.05: хвост 50.0 зв/сут против штатных 906.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-26T05:23:40Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
