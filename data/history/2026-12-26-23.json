@@ -1,0 +1,1419 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-26T23:26:52Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-26-19",
+  "to": "2026-12-26-22",
+  "watch_events": 851,
+  "repos": 738,
+  "actors": 710,
+  "ring_accounts": 4,
+  "api_calls": 26,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261226-11",
+   "repo": "mehmetbarbosa/cinesamples-hollywoodwinds",
+   "url": "https://github.com/mehmetbarbosa/cinesamples-hollywoodwinds",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 525,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 711,
+   "description": "Cinesamples Hollywoodwinds is an orchestral woodwind sample library that layers ensemble runs and sustains into film score arrangements on Windows.",
+   "topics": [
+    "audio-plugin",
+    "cinesamples",
+    "cinesamples-cinebrass-review",
+    "cinesamples-cineperc-portable",
+    "cinesamples-cinestrings-desktop",
+    "cinesamples-cinewinds-pc"
+   ],
+   "signals": {
+    "age_days": 13.0,
+    "last_push_days_ago": 9,
+    "stars_in_window": 3,
+    "window_h": 0.7,
+    "stars_per_day_recent": 110.1,
+    "lifetime_stars_per_day": 40.52,
+    "acceleration": 2.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.85,
+   "score_explain": [
+    "V=1.31: хвост 110.1 зв/сут против штатных 40.5 (x3)",
+    "N=1.0: репо 13 дн от роду",
+    "C=0.5: пуш 9 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-10",
+   "repo": "Excellencedicanyon/External-Rob-Run-Renz",
+   "url": "https://github.com/Excellencedicanyon/External-Rob-Run-Renz",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 1217,
+   "forks": 2,
+   "open_issues": 1,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 17,
+   "description": null,
+   "topics": [
+    "download-rob-run-cheat",
+    "guide-rob-run",
+    "install-rob-run-cheat-2026",
+    "install-rob-run-cheat-latest",
+    "rob-radar",
+    "rob-ron-wallhack"
+   ],
+   "signals": {
+    "age_days": 127.4,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 0.6,
+    "stars_per_day_recent": 114.0,
+    "lifetime_stars_per_day": 9.56,
+    "acceleration": 11.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.8,
+   "score_explain": [
+    "V=1.54: хвост 114.0 зв/сут против штатных 9.6 (x12)",
+    "N=0.6: репо 127 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-07",
+   "repo": "tbyte3583-prog/Abliterated-AI-Jail-and-Uncens-2026",
+   "url": "https://github.com/tbyte3583-prog/Abliterated-AI-Jail-and-Uncens-2026",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 195,
+   "forks": 1,
+   "open_issues": 0,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 5,
+   "description": "Claude + GLM + Codex + Cursor(Abliterated) + OpenRouter(Abliterated) + Gemini + AWS AI. Full uncensored and jailbreak.",
+   "topics": [
+    "abliterated",
+    "ai-jailbreak-universal",
+    "ai-no-restrictions",
+    "chatgpt-jailbreak",
+    "claude-fable-5-uncensored",
+    "claude-uncensored"
+   ],
+   "signals": {
+    "age_days": 2.3,
+    "last_push_days_ago": 2,
+    "stars_in_window": 3,
+    "window_h": 0.1,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 83.3,
+    "acceleration": 1.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.77,
+   "score_explain": [
+    "V=1.00: хвост 144.0 зв/сут против штатных 83.3 (x2)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-08",
+   "repo": "crimsonmaharajathaw/blox-fruits-auto-farm",
+   "url": "https://github.com/crimsonmaharajathaw/blox-fruits-auto-farm",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 44,
+   "forks": 23,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 257,
+   "description": "Blox Fruits Auto Farm Script 2026 — Blox Fruits auto farm script with fruit sniper, auto raid and grind loops that run hands-free on Windows executors. Page updated 26 December 2026.",
+   "topics": [
+    "auto-farming",
+    "blox-fruits-auto-farm-script",
+    "blox-fruits-auto-farm-script-2026",
+    "blox-fruits-auto-farm-script-install",
+    "blox-fruits-auto-farm-script-latest",
+    "blox-fruits-auto-farm-script-pc"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 88.0,
+    "acceleration": 1.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.31,
+   "score_explain": [
+    "V=0.97: хвост 144.0 зв/сут против штатных 88.0 (x2)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-16",
+   "repo": "polat-yasir/vercel-ai-sdk",
+   "url": "https://github.com/polat-yasir/vercel-ai-sdk",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 402,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 1348,
+   "description": "Vercel's AI SDK is a TypeScript toolkit for building AI applications, with streaming model responses and provider-agnostic APIs that deploy naturally to Windows-based workflows.",
+   "topics": [
+    "agents",
+    "beginner-vercel-ai-sdk",
+    "gemini",
+    "generative-ui",
+    "sdk",
+    "vercel"
+   ],
+   "signals": {
+    "age_days": 4.0,
+    "last_push_days_ago": 2,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 46.1,
+    "lifetime_stars_per_day": 100.56,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.25,
+   "score_explain": [
+    "V=0.38: хвост 46.1 зв/сут против штатных 100.6 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-02",
+   "repo": "traefik49/rustcht",
+   "url": "https://github.com/traefik49/rustcht",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 177,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "CSS",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 16,
+   "description": "Free RUST PC ESP, Aimbot, Radar, NO Recoil & More!",
+   "topics": [
+    "rusthack"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.1,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 354.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.1,
+   "score_explain": [
+    "V=0.43: хвост 192.0 зв/сут против штатных 354.0 (x1)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-12",
+   "repo": "wowkakakaakakak/dark-and-darker-menu",
+   "url": "https://github.com/wowkakakaakakak/dark-and-darker-menu",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 272,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 387,
+   "description": "Overlay marks threats, loot, and extraction points through walls and holds aim on moving targets.",
+   "topics": [
+    "dark-and-darker",
+    "dark-and-darker-hack",
+    "dark-and-darker-hacks"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 84.2,
+    "lifetime_stars_per_day": 104.98,
+    "acceleration": 0.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.95,
+   "score_explain": [
+    "V=0.59: хвост 84.2 зв/сут против штатных 105.0 (x1)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-04",
+   "repo": "LFjeldstrom/build-a-bakery-script",
+   "url": "https://github.com/LFjeldstrom/build-a-bakery-script",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 273,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 442,
+   "description": "Bakery Script automates oven loading, shelf restocking, and ingredient buying.",
+   "topics": [
+    "bakers-percentage",
+    "bakery",
+    "bakery-cafe",
+    "bakery-system",
+    "bakery-webpage",
+    "bakery-website"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.8,
+    "stars_per_day_recent": 34.8,
+    "lifetime_stars_per_day": 105.33,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.83,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.92,
+   "score_explain": [
+    "V=0.29: хвост 34.8 зв/сут против штатных 105.3 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.83 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-13",
+   "repo": "2adrian07-gif/geometry-dash-mod",
+   "url": "https://github.com/2adrian07-gif/geometry-dash-mod",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 272,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 2118,
+   "description": "Browse, install, and build custom mods inside Geometry Dash with C++",
+   "topics": [
+    "geode-mod",
+    "geometry-dash",
+    "geometry-dash-bot",
+    "geometry-dash-hack",
+    "geometry-dash-mod"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.0,
+    "stars_per_day_recent": 72.0,
+    "lifetime_stars_per_day": 105.18,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.87,
+   "score_explain": [
+    "V=0.52: хвост 72.0 зв/сут против штатных 105.2 (x1)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-17",
+   "repo": "EmreK42/hypershot-script",
+   "url": "https://github.com/EmreK42/hypershot-script",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 275,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 449,
+   "description": "Automate repetitive Roblox gathering loops and adjust farming routines from one console.",
+   "topics": [
+    "2027-hypershot",
+    "aimlock",
+    "automation",
+    "developer-tools",
+    "hypershot-2027",
+    "hypershot-autofarm"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 43.2,
+    "lifetime_stars_per_day": 106.43,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.87,
+   "score_explain": [
+    "V=0.34: хвост 43.2 зв/сут против штатных 106.4 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-18",
+   "repo": "mary-1059/slay-the-spire-2-td",
+   "url": "https://github.com/mary-1059/slay-the-spire-2-td",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 273,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 1844,
+   "description": "Keep cards playable and freeze enemies with Slay the Spire 2 Trainer",
+   "topics": [
+    "slay-the-spire",
+    "slay-the-spire-daily",
+    "slay-the-spire-download"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 42.0,
+    "lifetime_stars_per_day": 106.0,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.87,
+   "score_explain": [
+    "V=0.33: хвост 42.0 зв/сут против штатных 106.0 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-19",
+   "repo": "pedro123-creator/crusader-kings-3-dna-gold-mod",
+   "url": "https://github.com/pedro123-creator/crusader-kings-3-dna-gold-mod",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 277,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 391,
+   "description": "Edit ruler DNA and hidden traits before Crusader Kings III saves load.",
+   "topics": [
+    "crusader-kings",
+    "crusader-kings-ii",
+    "crusader-kings-iii",
+    "crusader-kings-iii-cheats",
+    "crusader-kings-iii-mods",
+    "crusader-kings-iii-trainer"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 39.6,
+    "lifetime_stars_per_day": 106.9,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.85,
+   "score_explain": [
+    "V=0.32: хвост 39.6 зв/сут против штатных 106.9 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-21",
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 69748,
+   "forks": 7847,
+   "open_issues": 2382,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 206985,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "topics": [],
+   "signals": {
+    "age_days": 93.3,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.0,
+    "stars_per_day_recent": 36.3,
+    "lifetime_stars_per_day": 747.71,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.84,
+   "score_explain": [
+    "V=0.03: хвост 36.3 зв/сут против штатных 747.7 (x0)",
+    "N=0.6: репо 93 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-15",
+   "repo": "xirtus/Mapsynth",
+   "url": "https://github.com/xirtus/Mapsynth",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 768,
+   "forks": 41,
+   "open_issues": 1,
+   "language": "Rust",
+   "license": "MPL-2.0",
+   "archived": false,
+   "size_kb": 12869,
+   "description": "mathematically better textures",
+   "topics": [],
+   "signals": {
+    "age_days": 8.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 60.2,
+    "lifetime_stars_per_day": 94.52,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.81,
+   "score_explain": [
+    "V=0.49: хвост 60.2 зв/сут против штатных 94.5 (x1)",
+    "N=1.0: репо 8 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-09",
+   "repo": "PerspectiveParakeet/GTA-6-VODKA",
+   "url": "https://github.com/PerspectiveParakeet/GTA-6-VODKA",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 183,
+   "forks": 14,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 9,
+   "description": "GTA 6 Vodka 0.9.3 - PC build of GTA 6. Lightweight, stable, ready to run.",
+   "topics": [
+    "gta-6-for-pc",
+    "gta-6-pc-portable",
+    "gta-6-vodka",
+    "gta-vi-for-pc",
+    "gta-vi-pc-emulator",
+    "rockstar-games"
+   ],
+   "signals": {
+    "age_days": 0.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 304.15,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.39: хвост 144.0 зв/сут против штатных 304.2 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-23",
+   "repo": "hasiniuppalapati48/wukong-black-menu-newest",
+   "url": "https://github.com/hasiniuppalapati48/wukong-black-menu-newest",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 276,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 391,
+   "description": "Edit Will and track items with Black Myth Wukong Mod Menu.",
+   "topics": [
+    "black-myth-hack",
+    "black-myth-tools",
+    "black-myth-wukong-cheats",
+    "black-myth-wukong-trainers",
+    "wukong-trainer-free"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.6,
+    "stars_per_day_recent": 27.2,
+    "lifetime_stars_per_day": 107.32,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.23: хвост 27.2 зв/сут против штатных 107.3 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-25",
+   "repo": "DieForPay/balatro-trainer",
+   "url": "https://github.com/DieForPay/balatro-trainer",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 274,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 391,
+   "description": "Balatro Trainer adjusts money, joker slots, score, hands and discards mid-run.",
+   "topics": [
+    "balatro",
+    "balatro-cheats",
+    "balatro-game",
+    "balatro-mod",
+    "balatro-mods",
+    "balatro-tools"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.8,
+    "stars_per_day_recent": 26.1,
+    "lifetime_stars_per_day": 105.67,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.76,
+   "score_explain": [
+    "V=0.22: хвост 26.1 зв/сут против штатных 105.7 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-06",
+   "repo": "gerafdd632-prog/half-punch-script",
+   "url": "https://github.com/gerafdd632-prog/half-punch-script",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 276,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 434,
+   "description": "Half Punch Script automates fights and collects KO Coins while AFK.",
+   "topics": [
+    "2027-half-punch",
+    "automation",
+    "desktop",
+    "developer-tools",
+    "half-punch-2027",
+    "half-punch-roblox"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 3.3,
+    "stars_per_day_recent": 29.2,
+    "lifetime_stars_per_day": 106.77,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.72,
+   "score_explain": [
+    "V=0.24: хвост 29.2 зв/сут против штатных 106.8 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-01",
+   "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+   "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 635,
+   "forks": 2,
+   "open_issues": 1,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 1599,
+   "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+   "topics": [
+    "uncensored-ai-image-video-generator"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 1.5,
+    "stars_per_day_recent": 127.6,
+    "lifetime_stars_per_day": 1270.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.68,
+   "score_explain": [
+    "V=0.10: хвост 127.6 зв/сут против штатных 1270.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-22",
+   "repo": "ARITRA77/world-war-3-smg-menu",
+   "url": "https://github.com/ARITRA77/world-war-3-smg-menu",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 275,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 386,
+   "description": "World War 3 Menu reveals enemies through walls - bone-selected aim keeps fire steady.",
+   "topics": [],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.2,
+    "stars_per_day_recent": 33.2,
+    "lifetime_stars_per_day": 106.93,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.66,
+   "score_explain": [
+    "V=0.27: хвост 33.2 зв/сут против штатных 106.9 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-24",
+   "repo": "cuiqianqian1117-commits/fish-it-script",
+   "url": "https://github.com/cuiqianqian1117-commits/fish-it-script",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 275,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 393,
+   "description": "Fish It Script reels in catches and marks nearby fish and chests on radar.",
+   "topics": [
+    "2027-fish-it",
+    "aquaculture",
+    "auto-fish",
+    "autofishing",
+    "electronic-monitoring",
+    "fisch-instant-catch"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.7,
+    "stars_per_day_recent": 26.3,
+    "lifetime_stars_per_day": 106.3,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.6,
+   "score_explain": [
+    "V=0.22: хвост 26.3 зв/сут против штатных 106.3 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-26",
+   "repo": "isaiahtodzia-cyber/quizlethacks",
+   "url": "https://github.com/isaiahtodzia-cyber/quizlethacks",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 274,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 403,
+   "description": "Quizlet Hacks colors correct answers lime and outlines matched tiles study games.",
+   "topics": [
+    "quizlet",
+    "quizlet-hack",
+    "quizlet-hacks",
+    "quizlet-live",
+    "quizlet-match",
+    "quizlet-match-hack"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.9,
+    "stars_per_day_recent": 24.8,
+    "lifetime_stars_per_day": 106.25,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.6,
+   "score_explain": [
+    "V=0.21: хвост 24.8 зв/сут против штатных 106.3 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-14",
+   "repo": "ender22110680-png/alan-wake-2-cheats",
+   "url": "https://github.com/ender22110680-png/alan-wake-2-cheats",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 276,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 414,
+   "description": "Alan Wake 2 Cheats shows health and object distances—tune targeting and swap profiles.",
+   "topics": [],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 62.5,
+    "lifetime_stars_per_day": 106.37,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.46,
+   "score_explain": [
+    "V=0.46: хвост 62.5 зв/сут против штатных 106.4 (x1)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-05",
+   "repo": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 2845,
+   "forks": 112,
+   "open_issues": 34,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 34309,
+   "description": "A code-first film studio written in Blood",
+   "topics": [],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.2,
+    "stars_per_day_recent": 29.8,
+    "lifetime_stars_per_day": 2707.26,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.37,
+   "score_explain": [
+    "V=0.01: хвост 29.8 зв/сут против штатных 2707.3 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-20",
+   "repo": "hirshood-jpg/euro-truck-simulator-2-tr",
+   "url": "https://github.com/hirshood-jpg/euro-truck-simulator-2-tr",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 275,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 398,
+   "description": "Add money, max driver skills, and disable damage in Euro Truck Simulator 2",
+   "topics": [
+    "euro-truck",
+    "euro-truck-ii-hack",
+    "euro-truck-ii-helper",
+    "euro-truck-simulator",
+    "euro-truck-simulator-guncelleme"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 38.7,
+    "lifetime_stars_per_day": 106.26,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.32,
+   "score_explain": [
+    "V=0.31: хвост 38.7 зв/сут против штатных 106.3 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261226-03",
+   "repo": "kingadan535-ux/grow-a-garden-script",
+   "url": "https://github.com/kingadan535-ux/grow-a-garden-script",
+   "first_seen_at": "2026-12-26T23:26:52Z",
+   "channel": "gh_archive_watch",
+   "stars": 276,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 389,
+   "description": "Automate planting, harvesting, and selling crops with Grow A Garden Script",
+   "topics": [
+    "botany",
+    "garden",
+    "garden-design",
+    "gardening-automation",
+    "growagarden2",
+    "growing"
+   ],
+   "signals": {
+    "age_days": 2.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 4,
+    "window_h": 2.6,
+    "stars_per_day_recent": 36.8,
+    "lifetime_stars_per_day": 106.78,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.31,
+   "score_explain": [
+    "V=0.30: хвост 36.8 зв/сут против штатных 106.8 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T03:26:52Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
