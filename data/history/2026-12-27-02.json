@@ -1,0 +1,329 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-27T02:45:26Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-26-22",
+  "to": "2026-12-27-1",
+  "watch_events": 700,
+  "repos": 639,
+  "actors": 590,
+  "ring_accounts": 5,
+  "api_calls": 6,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261227-03",
+   "repo": "preppymariaaljaburi-blip/roblox-account-manager",
+   "url": "https://github.com/preppymariaaljaburi-blip/roblox-account-manager",
+   "first_seen_at": "2026-12-27T02:45:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 284,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 413,
+   "description": "Roblox Account Manager signs in multiple accounts and controls in-game accounts from one window.",
+   "topics": [
+    "download-roblox-account-manager",
+    "esp-overlay",
+    "guide-roblox-account-manager",
+    "install-roblox-account-manager",
+    "multi-account",
+    "pc-script-2026"
+   ],
+   "signals": {
+    "age_days": 2.7,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.0,
+    "stars_per_day_recent": 68.8,
+    "lifetime_stars_per_day": 104.6,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.95,
+   "score_explain": [
+    "V=0.51: хвост 68.8 зв/сут против штатных 104.6 (x1)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T06:45:26Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261227-05",
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "first_seen_at": "2026-12-27T02:45:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 69820,
+   "forks": 7857,
+   "open_issues": 2398,
+   "language": "C++",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 206985,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "topics": [],
+   "signals": {
+    "age_days": 93.4,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.6,
+    "stars_per_day_recent": 27.5,
+    "lifetime_stars_per_day": 747.38,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.02: хвост 27.5 зв/сут против штатных 747.4 (x0)",
+    "N=0.6: репо 93 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T06:45:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261227-02",
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "first_seen_at": "2026-12-27T02:45:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 146840,
+   "forks": 15648,
+   "open_issues": 312,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2077,
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page"
+   ],
+   "signals": {
+    "age_days": 270.4,
+    "last_push_days_ago": 5,
+    "stars_in_window": 4,
+    "window_h": 3.3,
+    "stars_per_day_recent": 29.2,
+    "lifetime_stars_per_day": 543.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.64,
+   "score_explain": [
+    "V=0.03: хвост 29.2 зв/сут против штатных 543.0 (x0)",
+    "N=0.2: репо 270 дн от роду",
+    "C=1.0: пуш 5 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T06:45:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261227-01",
+   "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+   "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+   "first_seen_at": "2026-12-27T02:45:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 1127,
+   "forks": 4,
+   "open_issues": 1,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 1599,
+   "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+   "topics": [
+    "uncensored-ai-image-video-generator"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 2.4,
+    "stars_per_day_recent": 49.9,
+    "lifetime_stars_per_day": 2254.0,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.61,
+   "score_explain": [
+    "V=0.02: хвост 49.9 зв/сут против штатных 2254.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T06:45:26Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261227-04",
+   "repo": "jualatikah/rob",
+   "url": "https://github.com/jualatikah/rob",
+   "first_seen_at": "2026-12-27T02:45:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 1461,
+   "forks": 1,
+   "open_issues": 5,
+   "language": "CSS",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 21,
+   "description": null,
+   "topics": [
+    "rob-run-cheat-overlay"
+   ],
+   "signals": {
+    "age_days": 3.5,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 61.5,
+    "lifetime_stars_per_day": 414.32,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.46,
+   "score_explain": [
+    "V=0.14: хвост 61.5 зв/сут против штатных 414.3 (x0)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T06:45:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261227-06",
+   "repo": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "first_seen_at": "2026-12-27T02:45:26Z",
+   "channel": "gh_archive_watch",
+   "stars": 6422,
+   "forks": 636,
+   "open_issues": 601,
+   "language": "Rust",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 5076,
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "topics": [],
+   "signals": {
+    "age_days": 2.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.5,
+    "stars_per_day_recent": 20.9,
+    "lifetime_stars_per_day": 2948.64,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.37,
+   "score_explain": [
+    "V=0.01: хвост 20.9 зв/сут против штатных 2948.6 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-27T06:45:26Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
