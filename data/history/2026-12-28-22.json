@@ -1,0 +1,241 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-28T22:45:51Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-28-18",
+  "to": "2026-12-28-21",
+  "watch_events": 681,
+  "repos": 633,
+  "actors": 587,
+  "ring_accounts": 3,
+  "api_calls": 4,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261228-01",
+   "repo": "PoliticianHook/GTA-VI-PC-PORT",
+   "url": "https://github.com/PoliticianHook/GTA-VI-PC-PORT",
+   "first_seen_at": "2026-12-28T22:45:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 1417,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 39,
+   "description": "GTA VI PC PORT  (One Click Installer)",
+   "topics": [
+    "gta-6-gta6-pc-port",
+    "gta-6-pc-portable",
+    "gta-vi-for-pc",
+    "gta6-gta-6-gta6-pc",
+    "gta6-gta-6-pc",
+    "gta6-install"
+   ],
+   "signals": {
+    "age_days": 201.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 9,
+    "window_h": 0.0,
+    "stars_per_day_recent": 432.0,
+    "lifetime_stars_per_day": 7.04,
+    "acceleration": 61.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.47,
+   "score_explain": [
+    "V=2.48: хвост 432.0 зв/сут против штатных 7.0 (x61)",
+    "N=0.2: репо 201 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-29T02:45:51Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-02",
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "first_seen_at": "2026-12-28T22:45:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 28066,
+   "forks": 4926,
+   "open_issues": 110,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 355759,
+   "description": "Autonomous Hacking Agent for Red Team",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
+   ],
+   "signals": {
+    "age_days": 570.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.2,
+    "stars_per_day_recent": 79.8,
+    "lifetime_stars_per_day": 49.2,
+    "acceleration": 1.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.3,
+   "score_explain": [
+    "V=0.58: хвост 79.8 зв/сут против штатных 49.2 (x2)",
+    "N=0.2: репо 570 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-29T02:45:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-03",
+   "repo": "fournarin/claymation",
+   "url": "https://github.com/fournarin/claymation",
+   "first_seen_at": "2026-12-28T22:45:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 794,
+   "forks": 39,
+   "open_issues": 14,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 174209,
+   "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "claymation",
+    "codex",
+    "creative-coding"
+   ],
+   "signals": {
+    "age_days": 17.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.3,
+    "stars_per_day_recent": 29.2,
+    "lifetime_stars_per_day": 45.05,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.18,
+   "score_explain": [
+    "V=0.50: хвост 29.2 зв/сут против штатных 45.1 (x1)",
+    "N=1.0: репо 18 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-29T02:45:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-04",
+   "repo": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "first_seen_at": "2026-12-28T22:45:51Z",
+   "channel": "gh_archive_watch",
+   "stars": 514028,
+   "forks": 121816,
+   "open_issues": 1088,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 457215,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "blood",
+    "claude-code",
+    "cli"
+   ],
+   "signals": {
+    "age_days": 258.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.5,
+    "stars_per_day_recent": 49.2,
+    "lifetime_stars_per_day": 1985.33,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.01: хвост 49.2 зв/сут против штатных 1985.3 (x0)",
+    "N=0.2: репо 259 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-29T02:45:51Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
