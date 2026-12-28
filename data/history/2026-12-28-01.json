@@ -1,0 +1,671 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-28T01:29:59Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-27-21",
+  "to": "2026-12-28-0",
+  "watch_events": 551,
+  "repos": 500,
+  "actors": 494,
+  "ring_accounts": 7,
+  "api_calls": 12,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261228-05",
+   "repo": "chaonengluo1999-prog/mmrt",
+   "url": "https://github.com/chaonengluo1999-prog/mmrt",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 5443,
+   "forks": 120,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 1111,
+   "description": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
+   "topics": [],
+   "signals": {
+    "age_days": 54.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.4,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 99.63,
+    "acceleration": 1.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.45,
+   "score_explain": [
+    "V=0.89: хвост 144.0 зв/сут против штатных 99.6 (x1)",
+    "N=0.6: репо 55 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-12",
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 26263,
+   "forks": 4564,
+   "open_issues": 78,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 355569,
+   "description": "Autonomous Hacking Agent for Red Team",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
+   ],
+   "signals": {
+    "age_days": 569.5,
+    "last_push_days_ago": -1,
+    "stars_in_window": 3,
+    "window_h": 2.3,
+    "stars_per_day_recent": 31.9,
+    "lifetime_stars_per_day": 46.11,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.06,
+   "score_explain": [
+    "V=0.32: хвост 31.9 зв/сут против штатных 46.1 (x1)",
+    "N=0.2: репо 570 дн от роду",
+    "C=1.0: пуш -1 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-08",
+   "repo": "uumit-ai/dsh-uumit-remote",
+   "url": "https://github.com/uumit-ai/dsh-uumit-remote",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 3187,
+   "forks": 68,
+   "open_issues": 1,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3596,
+   "description": null,
+   "topics": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "remote-access"
+   ],
+   "signals": {
+    "age_days": 69.7,
+    "last_push_days_ago": 2,
+    "stars_in_window": 3,
+    "window_h": 1.8,
+    "stars_per_day_recent": 40.4,
+    "lifetime_stars_per_day": 45.73,
+    "acceleration": 0.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.0,
+   "score_explain": [
+    "V=0.38: хвост 40.4 зв/сут против штатных 45.7 (x1)",
+    "N=0.6: репо 70 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-02",
+   "repo": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 12689,
+   "forks": 908,
+   "open_issues": 11,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 3370,
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "topics": [
+    "ccpa",
+    "cli",
+    "data-brokers",
+    "data-deletion",
+    "gdpr",
+    "lgpd"
+   ],
+   "signals": {
+    "age_days": 31.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 1.7,
+    "stars_per_day_recent": 70.0,
+    "lifetime_stars_per_day": 405.18,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.61,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.97,
+   "score_explain": [
+    "V=0.16: хвост 70.0 зв/сут против штатных 405.2 (x0)",
+    "N=1.0: репо 31 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.61 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-01",
+   "repo": "AlbionDevTeam/albion-security-disclosure",
+   "url": "https://github.com/AlbionDevTeam/albion-security-disclosure",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 340,
+   "forks": 240,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 3,
+   "description": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
+   "topics": [],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 0.4,
+    "stars_per_day_recent": 336.0,
+    "lifetime_stars_per_day": 680.0,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-sec",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.95,
+   "score_explain": [
+    "V=0.40: хвост 336.0 зв/сут против штатных 680.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-sec",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-09",
+   "repo": "usestrix/strix",
+   "url": "https://github.com/usestrix/strix",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 82757,
+   "forks": 9762,
+   "open_issues": 792,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 20370,
+   "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+   "topics": [
+    "agents",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-pentesting",
+    "ai-security",
+    "artificial-intelligence"
+   ],
+   "signals": {
+    "age_days": 509.2,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 2.1,
+    "stars_per_day_recent": 34.4,
+    "lifetime_stars_per_day": 162.53,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.88,
+   "score_explain": [
+    "V=0.12: хвост 34.4 зв/сут против штатных 162.5 (x0)",
+    "N=0.2: репо 509 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-04",
+   "repo": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 114345,
+   "forks": 18761,
+   "open_issues": 3108,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2650618,
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code"
+   ],
+   "signals": {
+    "age_days": 322.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.9,
+    "stars_per_day_recent": 33.6,
+    "lifetime_stars_per_day": 355.03,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.05: хвост 33.6 зв/сут против штатных 355.0 (x0)",
+    "N=0.2: репо 322 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-06",
+   "repo": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 14574,
+   "forks": 1483,
+   "open_issues": 89,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 490224,
+   "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+   "topics": [
+    "adobe",
+    "cad",
+    "microsoft",
+    "office",
+    "photoshop",
+    "saas"
+   ],
+   "signals": {
+    "age_days": 75.4,
+    "last_push_days_ago": 10,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 93.2,
+    "lifetime_stars_per_day": 193.33,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.83,
+   "score_explain": [
+    "V=0.24: хвост 93.2 зв/сут против штатных 193.3 (x0)",
+    "N=0.6: репо 75 дн от роду",
+    "C=0.5: пуш 10 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-11",
+   "repo": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 18530,
+   "forks": 1545,
+   "open_issues": 62,
+   "language": "C",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 3556,
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy"
+   ],
+   "signals": {
+    "age_days": 25.6,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 2.1,
+    "stars_per_day_recent": 34.0,
+    "lifetime_stars_per_day": 724.37,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.05: хвост 34.0 зв/сут против штатных 724.4 (x0)",
+    "N=1.0: репо 26 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-03",
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 16541,
+   "forks": 676,
+   "open_issues": 3510,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 204364,
+   "description": "A stupidly fast language for building anything.",
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types"
+   ],
+   "signals": {
+    "age_days": 16.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.6,
+    "stars_per_day_recent": 60.9,
+    "lifetime_stars_per_day": 1033.68,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.06: хвост 60.9 зв/сут против штатных 1033.7 (x0)",
+    "N=1.0: репо 16 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-07",
+   "repo": "gelenmedya/rustyfiles",
+   "url": "https://github.com/gelenmedya/rustyfiles",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 24499,
+   "forks": 1477,
+   "open_issues": 1525,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 192848,
+   "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+   "topics": [
+    "archive-manager",
+    "desktop-app",
+    "dual-pane",
+    "explorer-alternative",
+    "file-browser",
+    "file-explorer"
+   ],
+   "signals": {
+    "age_days": 50.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 43.1,
+    "lifetime_stars_per_day": 487.74,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.72,
+   "score_explain": [
+    "V=0.08: хвост 43.1 зв/сут против штатных 487.7 (x0)",
+    "N=0.6: репо 50 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-10",
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "first_seen_at": "2026-12-28T01:29:59Z",
+   "channel": "gh_archive_watch",
+   "stars": 40019,
+   "forks": 1295,
+   "open_issues": 249,
+   "language": "Rust",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 71358,
+   "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "topics": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows"
+   ],
+   "signals": {
+    "age_days": 76.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.1,
+    "stars_per_day_recent": 34.4,
+    "lifetime_stars_per_day": 522.75,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.65,
+   "score_explain": [
+    "V=0.04: хвост 34.4 зв/сут против штатных 522.7 (x0)",
+    "N=0.6: репо 77 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T05:29:59Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
