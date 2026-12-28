@@ -1,0 +1,791 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-28T19:51:44Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-28-15",
+  "to": "2026-12-28-18",
+  "watch_events": 686,
+  "repos": 613,
+  "actors": 639,
+  "ring_accounts": 3,
+  "api_calls": 14,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261228-02",
+   "repo": "PatchSenator/capri-ai-desktop",
+   "url": "https://github.com/PatchSenator/capri-ai-desktop",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 957,
+   "forks": 318,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 26398,
+   "description": "Capri Capri Capri! Capri — Free open-source AI desktop pet, gaming overlay & voice companion for Windows. Visual GUI for Claude Code, Ollama, DeepSeek & MCP. Joins Discord calls, launches Steam games, comments on gameplay & automates screen tasks offline.",
+   "topics": [
+    "ai-agent",
+    "ai-companion",
+    "ai-girlfriend",
+    "ai-waifu",
+    "anime",
+    "automation"
+   ],
+   "signals": {
+    "age_days": 86.7,
+    "last_push_days_ago": 3,
+    "stars_in_window": 8,
+    "window_h": 0.7,
+    "stars_per_day_recent": 257.5,
+    "lifetime_stars_per_day": 11.04,
+    "acceleration": 23.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.76,
+   "score_explain": [
+    "V=1.91: хвост 257.5 зв/сут против штатных 11.0 (x23)",
+    "N=0.6: репо 87 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-11",
+   "repo": "GetBusbar/busbar",
+   "url": "https://github.com/GetBusbar/busbar",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 696,
+   "forks": 38,
+   "open_issues": 4,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 1022271,
+   "description": "The self-hosted execution boundary for AI systems. Govern models (6 native LLM protocols, 36 pairs), MCP tools, A2A agents, and realtime streams in one fast Rust binary.",
+   "topics": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "bedrock",
+    "claude"
+   ],
+   "signals": {
+    "age_days": 213.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.0,
+    "stars_per_day_recent": 69.0,
+    "lifetime_stars_per_day": 3.26,
+    "acceleration": 21.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.62,
+   "score_explain": [
+    "V=1.86: хвост 69.0 зв/сут против штатных 3.3 (x21)",
+    "N=0.2: репо 214 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-01",
+   "repo": "PoliticianHook/GTA-VI-PC-PORT",
+   "url": "https://github.com/PoliticianHook/GTA-VI-PC-PORT",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 1417,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 39,
+   "description": "GTA VI PC PORT  (One Click Installer)",
+   "topics": [
+    "gta-6-gta6-pc-port",
+    "gta-6-pc-portable",
+    "gta-vi-for-pc",
+    "gta6-gta-6-gta6-pc",
+    "gta6-gta-6-pc",
+    "gta6-install"
+   ],
+   "signals": {
+    "age_days": 201.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 9,
+    "window_h": 0.0,
+    "stars_per_day_recent": 432.0,
+    "lifetime_stars_per_day": 7.05,
+    "acceleration": 61.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.47,
+   "score_explain": [
+    "V=2.48: хвост 432.0 зв/сут против штатных 7.0 (x61)",
+    "N=0.2: репо 201 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-03",
+   "repo": "FlashSponsorAsk/lossless-scaling",
+   "url": "https://github.com/FlashSponsorAsk/lossless-scaling",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 970,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 644,
+   "description": "Lossless Scaling 2026 pre-configured environment for seamless automated deployment pipeline in professional desktop software utility configurations.",
+   "topics": [
+    "decky-lossless-scaling",
+    "developer-tools",
+    "install-lossless-scaling",
+    "loseless",
+    "lossless",
+    "lossless-scal-download"
+   ],
+   "signals": {
+    "age_days": 201.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 0.0,
+    "stars_per_day_recent": 192.0,
+    "lifetime_stars_per_day": 4.82,
+    "acceleration": 39.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.76,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.45,
+   "score_explain": [
+    "V=2.23: хвост 192.0 зв/сут против штатных 4.8 (x40)",
+    "N=0.2: репо 201 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.76 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-04",
+   "repo": "KrisWuli006/k-graph-saas",
+   "url": "https://github.com/KrisWuli006/k-graph-saas",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 1928,
+   "forks": 81,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 45058,
+   "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+   "topics": [
+    "document-qa",
+    "entity-extraction",
+    "graph-visualization",
+    "graphrag",
+    "hybrid-search",
+    "knowledge-base"
+   ],
+   "signals": {
+    "age_days": 18.8,
+    "last_push_days_ago": 2,
+    "stars_in_window": 4,
+    "window_h": 0.8,
+    "stars_per_day_recent": 117.2,
+    "lifetime_stars_per_day": 102.62,
+    "acceleration": 1.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.75,
+   "score_explain": [
+    "V=0.76: хвост 117.2 зв/сут против штатных 102.6 (x1)",
+    "N=1.0: репо 19 дн от роду",
+    "C=1.0: пуш 2 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-10",
+   "repo": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 8783,
+   "forks": 1192,
+   "open_issues": 29,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2314,
+   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic"
+   ],
+   "signals": {
+    "age_days": 258.1,
+    "last_push_days_ago": 5,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 79.8,
+    "lifetime_stars_per_day": 34.02,
+    "acceleration": 2.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.58,
+   "score_explain": [
+    "V=0.72: хвост 79.8 зв/сут против штатных 34.0 (x2)",
+    "N=0.2: репо 258 дн от роду",
+    "C=1.0: пуш 5 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-08",
+   "repo": "lookoutlayerconform/Valorant-Triggerbot-ESP-Recoil",
+   "url": "https://github.com/lookoutlayerconform/Valorant-Triggerbot-ESP-Recoil",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 945,
+   "forks": 23,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 126,
+   "description": "Valorant color triggerbot, recoil control script, and spike timer overlay",
+   "topics": [
+    "download-valorant-triggerbot",
+    "get-valorant-triggerbot",
+    "valorant-accuracy-hack",
+    "valorant-aim-hack-v2",
+    "valorant-aimbot-2026",
+    "valorant-aimbot-v2"
+   ],
+   "signals": {
+    "age_days": 12.8,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 0.2,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 73.74,
+    "acceleration": 2.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.39,
+   "score_explain": [
+    "V=1.08: хвост 144.0 зв/сут против штатных 73.7 (x2)",
+    "N=1.0: репо 13 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-09",
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 633,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 7579,
+   "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "topics": [
+    "agent-skills",
+    "ai-writing",
+    "anti-slop",
+    "chinese",
+    "claude-code-plugin",
+    "claude-skills"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.3,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 1195.69,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.19,
+   "score_explain": [
+    "V=0.11: хвост 144.0 зв/сут против штатных 1195.7 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-14",
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 27712,
+   "forks": 4870,
+   "open_issues": 107,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 356032,
+   "description": "Autonomous Hacking Agent for Red Team",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
+   ],
+   "signals": {
+    "age_days": 570.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.8,
+    "stars_per_day_recent": 18.9,
+    "lifetime_stars_per_day": 48.59,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.96,
+   "score_explain": [
+    "V=0.20: хвост 18.9 зв/сут против штатных 48.6 (x0)",
+    "N=0.2: репо 570 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-12",
+   "repo": "tashfeenahmed/freellmapi",
+   "url": "https://github.com/tashfeenahmed/freellmapi",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 70055,
+   "forks": 10853,
+   "open_issues": 89,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 34219,
+   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "topics": [],
+   "signals": {
+    "age_days": 251.3,
+    "last_push_days_ago": -1,
+    "stars_in_window": 3,
+    "window_h": 1.6,
+    "stars_per_day_recent": 44.1,
+    "lifetime_stars_per_day": 278.82,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.81,
+   "score_explain": [
+    "V=0.09: хвост 44.1 зв/сут против штатных 278.8 (x0)",
+    "N=0.2: репо 251 дн от роду",
+    "C=1.0: пуш -1 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-05",
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 19536,
+   "forks": 815,
+   "open_issues": 3554,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 209800,
+   "description": "A stupidly fast language for building anything.",
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types"
+   ],
+   "signals": {
+    "age_days": 16.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.0,
+    "stars_per_day_recent": 97.9,
+    "lifetime_stars_per_day": 1165.13,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.79,
+   "score_explain": [
+    "V=0.08: хвост 97.9 зв/сут против штатных 1165.1 (x0)",
+    "N=1.0: репо 17 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-07",
+   "repo": "Lavenderbytreat/Lossless-Scaling-Desktop",
+   "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 1043,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 166,
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "topics": [
+    "lossless-scal-download",
+    "lossless-scaling-3-dlss4-unl-2026",
+    "lossless-scaling-git-version",
+    "lossless-scaling-patched"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.5,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 2086.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.66,
+   "score_explain": [
+    "V=0.07: хвост 144.0 зв/сут против штатных 2086.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-06",
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 41610,
+   "forks": 1346,
+   "open_issues": 259,
+   "language": "Rust",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 78312,
+   "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "topics": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows"
+   ],
+   "signals": {
+    "age_days": 77.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.1,
+    "stars_per_day_recent": 31.4,
+    "lifetime_stars_per_day": 538.15,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.65,
+   "score_explain": [
+    "V=0.03: хвост 31.4 зв/сут против штатных 538.2 (x0)",
+    "N=0.6: репо 77 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261228-13",
+   "repo": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "first_seen_at": "2026-12-28T19:51:44Z",
+   "channel": "gh_archive_watch",
+   "stars": 22622,
+   "forks": 2526,
+   "open_issues": 668,
+   "language": "C++",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 27338,
+   "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+   "topics": [
+    "android",
+    "homeview",
+    "ios",
+    "ios-on-android",
+    "ipados",
+    "macos"
+   ],
+   "signals": {
+    "age_days": 19.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.7,
+    "stars_per_day_recent": 27.0,
+    "lifetime_stars_per_day": 1172.68,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.39,
+   "score_explain": [
+    "V=0.02: хвост 27.0 зв/сут против штатных 1172.7 (x0)",
+    "N=1.0: репо 19 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2026-12-28T23:51:44Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
