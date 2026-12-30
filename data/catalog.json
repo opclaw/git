@@ -140,7 +140,7 @@
 "first_seen": "2026-10-19T20:57:58Z",
 "last_seen": "2026-12-20T02:11:07Z",
 "hits": 63,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "awesome-selfhosted/awesome-selfhosted": {
@@ -1119,7 +1119,7 @@
 "repo": "cursor/plugins",
 "url": "https://github.com/cursor/plugins",
 "description": "Cursor plugin specification and official plugins",
-"stars": 30327.0,
+"stars": 31146.0,
 "spd": 144.0,
 "score": 0.96,
 "fit": 0.48,
@@ -1128,8 +1128,8 @@
 "license": null,
 "language": "TypeScript",
 "first_seen": "2026-10-20T10:23:05Z",
-"last_seen": "2026-12-30T00:14:03Z",
-"hits": 7,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 8,
 "in_tg": false,
 "status": "active"
 },
@@ -1389,7 +1389,7 @@
 "repo": "stablyai/orca",
 "url": "https://github.com/stablyai/orca",
 "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-"stars": 222943.0,
+"stars": 224033.0,
 "spd": 378.1,
 "score": 0.82,
 "fit": 0.61,
@@ -1398,8 +1398,8 @@
 "license": "MIT",
 "language": "TypeScript",
 "first_seen": "2026-10-20T15:17:36Z",
-"last_seen": "2026-12-30T00:14:03Z",
-"hits": 168,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 169,
 "in_tg": false,
 "status": "active"
 },
@@ -2553,7 +2553,7 @@
 "last_seen": "2026-12-29T02:50:01Z",
 "hits": 26,
 "in_tg": true,
-"status": "active"
+"status": "cooled"
 },
 "ikow/php2shell-poc": {
 "repo": "ikow/php2shell-poc",
@@ -2685,7 +2685,7 @@
 "repo": "storytold/artcraft",
 "url": "https://github.com/storytold/artcraft",
 "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
-"stars": 39365.0,
+"stars": 44598.0,
 "spd": 93.2,
 "score": 1.69,
 "fit": 0.74,
@@ -2694,10 +2694,10 @@
 "license": "Apache-2.0",
 "language": "Rust",
 "first_seen": "2026-10-21T21:29:58Z",
-"last_seen": "2026-11-07T08:57:12Z",
-"hits": 7,
-"in_tg": false,
-"status": "cooled"
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 8,
+"in_tg": true,
+"status": "active"
 },
 "zheco68-collab/kece": {
 "repo": "zheco68-collab/kece",
@@ -3099,7 +3099,7 @@
 "repo": "tt-a1i/archify",
 "url": "https://github.com/tt-a1i/archify",
 "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
-"stars": 112685.0,
+"stars": 115571.0,
 "spd": 144.0,
 "score": 1.08,
 "fit": 0.96,
@@ -3108,10 +3108,10 @@
 "license": "Apache-2.0",
 "language": "JavaScript",
 "first_seen": "2026-10-22T07:45:11Z",
-"last_seen": "2026-12-20T19:28:48Z",
-"hits": 19,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 20,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "lexmount/moli": {
 "repo": "lexmount/moli",
@@ -10568,8 +10568,8 @@
 "physicsdolphin/nv-uefi-unlocker": {
 "repo": "physicsdolphin/nv-uefi-unlocker",
 "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-"description": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verifie",
-"stars": 671.0,
+"description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-",
+"stars": 4801.0,
 "spd": 64.3,
 "score": 0.77,
 "fit": 0.0,
@@ -10578,10 +10578,10 @@
 "license": "GPL-2.0",
 "language": "Rust",
 "first_seen": "2026-10-31T22:36:57Z",
-"last_seen": "2026-11-01T02:28:48Z",
-"hits": 3,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 4,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "FencerEngage/courier-dota2": {
 "repo": "FencerEngage/courier-dota2",
@@ -18129,7 +18129,7 @@
 "repo": "kingcharleslzy-ai/dsh-purge",
 "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
 "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-"stars": 19953.0,
+"stars": 23175.0,
 "spd": 105.5,
 "score": 1.25,
 "fit": 0.74,
@@ -18138,10 +18138,10 @@
 "license": "MIT",
 "language": "JavaScript",
 "first_seen": "2026-11-09T05:15:46Z",
-"last_seen": "2026-12-18T10:45:48Z",
-"hits": 7,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 8,
 "in_tg": false,
-"status": "cooled"
+"status": "active"
 },
 "DIYgod/pinky": {
 "repo": "DIYgod/pinky",
@@ -18177,7 +18177,7 @@
 "last_seen": "2026-12-29T02:50:01Z",
 "hits": 2,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "Outsideclofilter/aion-2-trainer-tool": {
 "repo": "Outsideclofilter/aion-2-trainer-tool",
@@ -18632,9 +18632,9 @@
 "shinyobjectz/raea": {
 "repo": "shinyobjectz/raea",
 "url": "https://github.com/shinyobjectz/raea",
-"description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-"stars": 7755.0,
-"spd": 37.9,
+"description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+"stars": 8293.0,
+"spd": 68.4,
 "score": 1.25,
 "fit": 0.74,
 "risk": 0.0,
@@ -18642,8 +18642,8 @@
 "license": "NOASSERTION",
 "language": "TypeScript",
 "first_seen": "2026-11-09T23:30:44Z",
-"last_seen": "2026-12-30T00:14:03Z",
-"hits": 6,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 7,
 "in_tg": false,
 "status": "active"
 },
@@ -21993,7 +21993,7 @@
 "last_seen": "2026-12-29T02:50:01Z",
 "hits": 11,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "deepseek-ai/chat-demo": {
 "repo": "deepseek-ai/chat-demo",
@@ -36194,7 +36194,7 @@
 "first_seen": "2026-11-28T13:18:19Z",
 "last_seen": "2026-11-30T03:59:57Z",
 "hits": 3,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "GameDEV-Developer/elden-ring-shadow-erdtree-trainer": {
@@ -37598,7 +37598,7 @@
 "first_seen": "2026-11-29T22:32:54Z",
 "last_seen": "2026-11-29T22:32:54Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "Jakeschincariol/instagram-agent-skill": {
@@ -37634,7 +37634,7 @@
 "first_seen": "2026-11-30T03:59:57Z",
 "last_seen": "2026-11-30T03:59:57Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "rye1775/subnautica-2-cheats": {
@@ -37652,7 +37652,7 @@
 "first_seen": "2026-11-30T03:59:57Z",
 "last_seen": "2026-11-30T03:59:57Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "wheatearstrait256/miside-mod-menu": {
@@ -37670,7 +37670,7 @@
 "first_seen": "2026-11-30T03:59:57Z",
 "last_seen": "2026-11-30T03:59:57Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "valve113/topaz-video-ai-6-fp8": {
@@ -37688,7 +37688,7 @@
 "first_seen": "2026-11-30T03:59:57Z",
 "last_seen": "2026-11-30T03:59:57Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "amarasweeney78429/split-fiction-mod-menu": {
@@ -37706,7 +37706,7 @@
 "first_seen": "2026-11-30T03:59:57Z",
 "last_seen": "2026-11-30T03:59:57Z",
 "hits": 1,
-"in_tg": true,
+"in_tg": false,
 "status": "cooled"
 },
 "digest21/roop-unleashed-next-gen-vision-studio-local-ai": {
@@ -41367,7 +41367,7 @@
 "repo": "BitterSecurity/Decepticon",
 "url": "https://github.com/BitterSecurity/Decepticon",
 "description": "Autonomous Hacking Agent for Red Team",
-"stars": 30158.0,
+"stars": 30869.0,
 "spd": 144.0,
 "score": 1.8,
 "fit": 0.74,
@@ -41376,8 +41376,8 @@
 "license": "Apache-2.0",
 "language": "Python",
 "first_seen": "2026-12-08T13:29:34Z",
-"last_seen": "2026-12-29T21:22:43Z",
-"hits": 20,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 21,
 "in_tg": true,
 "status": "active"
 },
@@ -42465,7 +42465,7 @@
 "repo": "anomalyco/blood",
 "url": "https://github.com/anomalyco/blood",
 "description": "A stupidly fast language for building anything.",
-"stars": 23284.0,
+"stars": 24709.0,
 "spd": 111.9,
 "score": 0.95,
 "fit": 0.5,
@@ -42474,8 +42474,8 @@
 "license": "MIT",
 "language": "C",
 "first_seen": "2026-12-12T19:55:08Z",
-"last_seen": "2026-12-30T00:14:03Z",
-"hits": 23,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 24,
 "in_tg": false,
 "status": "active"
 },
@@ -42675,7 +42675,7 @@
 "last_seen": "2026-12-29T02:50:01Z",
 "hits": 17,
 "in_tg": true,
-"status": "active"
+"status": "cooled"
 },
 "leejy2006/plumb": {
 "repo": "leejy2006/plumb",
@@ -44481,7 +44481,7 @@
 "repo": "zuhairhalawa/idorbite",
 "url": "https://github.com/zuhairhalawa/idorbite",
 "description": "Static scanner that flags sibling-handler authorization gaps (IDOR / broken object-level authorization) in JS/TS backends — finds handlers missing the check their siblings have.",
-"stars": 1948.0,
+"stars": 2741.0,
 "spd": 144.9,
 "score": 2.97,
 "fit": 1.0,
@@ -44490,8 +44490,8 @@
 "license": "MIT",
 "language": "TypeScript",
 "first_seen": "2026-12-18T16:23:39Z",
-"last_seen": "2026-12-30T00:14:03Z",
-"hits": 4,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 5,
 "in_tg": true,
 "status": "active"
 },
@@ -49389,7 +49389,7 @@
 "last_seen": "2026-12-29T02:50:01Z",
 "hits": 3,
 "in_tg": false,
-"status": "active"
+"status": "cooled"
 },
 "ShoutExemplify/lwrbbopq": {
 "repo": "ShoutExemplify/lwrbbopq",
@@ -49839,7 +49839,7 @@
 "last_seen": "2026-12-29T02:50:01Z",
 "hits": 1,
 "in_tg": true,
-"status": "new"
+"status": "cooled"
 },
 "HideShapeRevere/Rob-Run-Renz-External": {
 "repo": "HideShapeRevere/Rob-Run-Renz-External",
@@ -49857,7 +49857,7 @@
 "last_seen": "2026-12-29T02:50:01Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "every-app/openhawk": {
 "repo": "every-app/openhawk",
@@ -49875,7 +49875,7 @@
 "last_seen": "2026-12-29T02:50:01Z",
 "hits": 1,
 "in_tg": false,
-"status": "new"
+"status": "cooled"
 },
 "zhinea/tinydroid": {
 "repo": "zhinea/tinydroid",
@@ -49893,7 +49893,7 @@
 "last_seen": "2026-12-29T10:34:16Z",
 "hits": 2,
 "in_tg": false,
-"status": "new"
+"status": "active"
 },
 "TeamPheasant23/GTA-6-KytyPS5-GTA6-GTAVI": {
 "repo": "TeamPheasant23/GTA-6-KytyPS5-GTA6-GTAVI",
@@ -50043,7 +50043,7 @@
 "repo": "dkaraush/tinyasr",
 "url": "https://github.com/dkaraush/tinyasr",
 "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every ",
-"stars": 6687.0,
+"stars": 7995.0,
 "spd": 74.7,
 "score": 1.21,
 "fit": 0.7,
@@ -50052,8 +50052,8 @@
 "license": "Apache-2.0",
 "language": "HTML",
 "first_seen": "2026-12-29T13:44:44Z",
-"last_seen": "2026-12-30T00:14:03Z",
-"hits": 4,
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 5,
 "in_tg": true,
 "status": "new"
 },
@@ -50557,6 +50557,132 @@
 "language": "HTML",
 "first_seen": "2026-12-30T00:14:03Z",
 "last_seen": "2026-12-30T00:14:03Z",
+"hits": 1,
+"in_tg": false,
+"status": "new"
+},
+"ThingBoot/thingboot-device-esp-arduino-sdk": {
+"repo": "ThingBoot/thingboot-device-esp-arduino-sdk",
+"url": "https://github.com/ThingBoot/thingboot-device-esp-arduino-sdk",
+"description": "Arduino IoT firmware SDK for ESP32 / ESP8266 — WiFi, Ethernet, 4G Cat.1 and WiFi Mesh networking, out-of-the-box MQTT cloud connection and OTA",
+"stars": 881,
+"spd": 179.3,
+"score": 2.61,
+"fit": 0.52,
+"risk": 0.0,
+"ps": "PS-infer",
+"license": "NOASSERTION",
+"language": "C++",
+"first_seen": "2026-12-30T07:01:26Z",
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 1,
+"in_tg": true,
+"status": "new"
+},
+"StoragePhase/GTA-6-KytyPS5-GTA6-GTAVI": {
+"repo": "StoragePhase/GTA-6-KytyPS5-GTA6-GTAVI",
+"url": "https://github.com/StoragePhase/GTA-6-KytyPS5-GTA6-GTAVI",
+"description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+"stars": 1046,
+"spd": 240.0,
+"score": 2.36,
+"fit": 0.52,
+"risk": 0.0,
+"ps": "PS-infer",
+"license": "MIT",
+"language": "",
+"first_seen": "2026-12-30T07:01:26Z",
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 1,
+"in_tg": true,
+"status": "new"
+},
+"ThingBoot/thingboot-device-esp-idf-sdk": {
+"repo": "ThingBoot/thingboot-device-esp-idf-sdk",
+"url": "https://github.com/ThingBoot/thingboot-device-esp-idf-sdk",
+"description": "Standalone ESP-IDF IoT firmware SDK for ESP32 / ESP32-S3 / ESP32-C6 / ESP32-C3 / ESP32-C2 — Wi-Fi, Ethernet, 4G Cat.1 and Bluetooth Mesh, with MQTT, OTA, BLE provisioning, LAN control and private depl",
+"stars": 1078,
+"spd": 110.2,
+"score": 2.21,
+"fit": 0.52,
+"risk": 0.0,
+"ps": "PS-infer",
+"license": "NOASSERTION",
+"language": "C++",
+"first_seen": "2026-12-30T07:01:26Z",
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 1,
+"in_tg": true,
+"status": "new"
+},
+"Winnerencondense/Rob-Run-Cheats": {
+"repo": "Winnerencondense/Rob-Run-Cheats",
+"url": "https://github.com/Winnerencondense/Rob-Run-Cheats",
+"description": "Rob Run Rob Run Rob Run Rob Run RobRun RobRun RobRun RobRun RobRun",
+"stars": 1045,
+"spd": 288.0,
+"score": 2.14,
+"fit": 0.5,
+"risk": 0.0,
+"ps": "PS-ml",
+"license": null,
+"language": "Shell",
+"first_seen": "2026-12-30T07:01:26Z",
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 1,
+"in_tg": false,
+"status": "new"
+},
+"FreewayHelper45/roblox-solara": {
+"repo": "FreewayHelper45/roblox-solara",
+"url": "https://github.com/FreewayHelper45/roblox-solara",
+"description": "roblox roblox roblox roblox roblox roblox roblox roblox roblox roblox roblox executor executor executor executor executor",
+"stars": 1050,
+"spd": 336.0,
+"score": 1.81,
+"fit": 0.0,
+"risk": 0.0,
+"ps": "PS-unknown",
+"license": null,
+"language": "",
+"first_seen": "2026-12-30T07:01:26Z",
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 1,
+"in_tg": false,
+"status": "new"
+},
+"tobi/try-blood": {
+"repo": "tobi/try-blood",
+"url": "https://github.com/tobi/try-blood",
+"description": "An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds.",
+"stars": 43,
+"spd": 89.4,
+"score": 1.04,
+"fit": 0.48,
+"risk": 0.0,
+"ps": "PS-web",
+"license": null,
+"language": "Shell",
+"first_seen": "2026-12-30T07:01:26Z",
+"last_seen": "2026-12-30T07:01:26Z",
+"hits": 1,
+"in_tg": false,
+"status": "new"
+},
+"infiniflow/ragflow": {
+"repo": "infiniflow/ragflow",
+"url": "https://github.com/infiniflow/ragflow",
+"description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+"stars": 96855,
+"spd": 39.2,
+"score": 0.98,
+"fit": 0.74,
+"risk": 0.0,
+"ps": "PS-infer",
+"license": "Apache-2.0",
+"language": "Go",
+"first_seen": "2026-12-30T07:01:26Z",
+"last_seen": "2026-12-30T07:01:26Z",
 "hits": 1,
 "in_tg": false,
 "status": "new"
