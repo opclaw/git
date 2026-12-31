@@ -1,0 +1,837 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-31T21:58:46Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-31-17",
+  "to": "2026-12-31-20",
+  "watch_events": 667,
+  "repos": 561,
+  "actors": 654,
+  "ring_accounts": 0,
+  "api_calls": 6,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261231-06",
+   "repo": "CentralWarbler/chatgpt-jailbreak",
+   "url": "https://github.com/CentralWarbler/chatgpt-jailbreak",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 604,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 624,
+   "description": "ChatGPT Jailbreak repository configuration folder, ready for advanced prompt engineering and LLM customization in isolated development...",
+   "topics": [
+    "ai-jailbreak-prompts",
+    "chatgpt-alternative",
+    "chatgpt-jailbreak",
+    "chatgpt-jailbreak-2026",
+    "chatgpt-jailbreak-guide",
+    "chatgpt-jailbreak-install"
+   ],
+   "signals": {
+    "age_days": 204.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 0.0,
+    "stars_per_day_recent": 288.0,
+    "lifetime_stars_per_day": 2.96,
+    "acceleration": 97.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.08,
+   "score_explain": [
+    "V=2.75: хвост 288.0 зв/сут против штатных 3.0 (x97)",
+    "N=0.2: репо 204 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-01",
+   "repo": "starwalkercolumn/valorant-menu",
+   "url": "https://github.com/starwalkercolumn/valorant-menu",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 550,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 27,
+   "description": null,
+   "topics": [
+    "val-wallhack",
+    "valorant-aim-hack-v2",
+    "valorant-aimbot-2026-v2",
+    "valorant-cheat-2026"
+   ],
+   "signals": {
+    "age_days": 204.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 10,
+    "window_h": 0.0,
+    "stars_per_day_recent": 480.0,
+    "lifetime_stars_per_day": 2.69,
+    "acceleration": 178.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.06,
+   "score_explain": [
+    "V=3.11: хвост 480.0 зв/сут против штатных 2.7 (x178)",
+    "N=0.2: репо 204 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-02",
+   "repo": "JadeTraderSlash/GTA-VI-PC-PORT",
+   "url": "https://github.com/JadeTraderSlash/GTA-VI-PC-PORT",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 1424,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 38,
+   "description": "GTA VI PC PORT",
+   "topics": [
+    "gta-6-pc-portable",
+    "gta-vi-console",
+    "gta-vi-for-pc",
+    "gta6-gta-6-gta6-pc",
+    "gta6-install",
+    "gta6-pc-gta-6-2026"
+   ],
+   "signals": {
+    "age_days": 204.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 9,
+    "window_h": 0.1,
+    "stars_per_day_recent": 432.0,
+    "lifetime_stars_per_day": 6.98,
+    "acceleration": 61.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.48,
+   "score_explain": [
+    "V=2.49: хвост 432.0 зв/сут против штатных 7.0 (x62)",
+    "N=0.2: репо 204 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-12",
+   "repo": "Pitgliconsole/Val-Menu",
+   "url": "https://github.com/Pitgliconsole/Val-Menu",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 322,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 39,
+   "description": null,
+   "topics": [
+    "val-wallhack"
+   ],
+   "signals": {
+    "age_days": 143.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.1,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 2.24,
+    "acceleration": 64.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.22,
+   "score_explain": [
+    "V=2.51: хвост 144.0 зв/сут против штатных 2.2 (x64)",
+    "N=0.6: репо 144 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-08",
+   "repo": "ChronomancerContact/Renz-Val-Menu",
+   "url": "https://github.com/ChronomancerContact/Renz-Val-Menu",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 589,
+   "forks": 1,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 2,
+   "description": null,
+   "topics": [
+    "val-wallhack"
+   ],
+   "signals": {
+    "age_days": 95.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 1.0,
+    "stars_per_day_recent": 115.6,
+    "lifetime_stars_per_day": 6.15,
+    "acceleration": 18.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.57,
+   "score_explain": [
+    "V=1.79: хвост 115.6 зв/сут против штатных 6.2 (x19)",
+    "N=0.6: репо 96 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-07",
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 1166,
+   "forks": 198,
+   "open_issues": 2,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10117,
+   "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "topics": [
+    "agent-skills",
+    "ai-writing",
+    "anti-slop",
+    "chinese",
+    "claude-code-plugin",
+    "claude-skills"
+   ],
+   "signals": {
+    "age_days": 3.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 0.7,
+    "stars_per_day_recent": 164.0,
+    "lifetime_stars_per_day": 322.31,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.49,
+   "score_explain": [
+    "V=0.41: хвост 164.0 зв/сут против штатных 322.3 (x1)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-03",
+   "repo": "artrayrayray/tornadocash-withdraw",
+   "url": "https://github.com/artrayrayray/tornadocash-withdraw",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 904,
+   "forks": 1,
+   "open_issues": 1,
+   "language": "Rust",
+   "license": null,
+   "archived": false,
+   "size_kb": 53951,
+   "description": "TornadoCash withdrawal client — Rust CLI for Tornado Cash Classic over Tor",
+   "topics": [
+    "cli",
+    "ethereum",
+    "rust",
+    "tor",
+    "tornado-cash",
+    "tornado-cash-client"
+   ],
+   "signals": {
+    "age_days": 18.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 1.7,
+    "stars_per_day_recent": 113.5,
+    "lifetime_stars_per_day": 50.15,
+    "acceleration": 2.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.44,
+   "score_explain": [
+    "V=1.18: хвост 113.5 зв/сут против штатных 50.1 (x2)",
+    "N=1.0: репо 18 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-10",
+   "repo": "poteto/brainmaxxing",
+   "url": "https://github.com/poteto/brainmaxxing",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 1811,
+   "forks": 141,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 126,
+   "description": "stupid simple persistent memory and skill improvement",
+   "topics": [],
+   "signals": {
+    "age_days": 307.6,
+    "last_push_days_ago": 307,
+    "stars_in_window": 4,
+    "window_h": 3.7,
+    "stars_per_day_recent": 26.0,
+    "lifetime_stars_per_day": 5.89,
+    "acceleration": 4.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.39,
+   "score_explain": [
+    "V=1.01: хвост 26.0 зв/сут против штатных 5.9 (x4)",
+    "N=0.2: репо 308 дн от роду",
+    "C=0.0: пуш 307 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-05",
+   "repo": "dkaraush/tinyasr",
+   "url": "https://github.com/dkaraush/tinyasr",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 14462,
+   "forks": 1545,
+   "open_issues": 107,
+   "language": "HTML",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 2023610,
+   "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+   "topics": [
+    "english",
+    "farsi",
+    "italian",
+    "khmer",
+    "model",
+    "persian"
+   ],
+   "signals": {
+    "age_days": 52.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 2.6,
+    "stars_per_day_recent": 65.7,
+    "lifetime_stars_per_day": 275.82,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.0,
+   "score_explain": [
+    "V=0.21: хвост 65.7 зв/сут против штатных 275.8 (x0)",
+    "N=0.6: репо 52 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-14",
+   "repo": "binwiederhier/ntfy",
+   "url": "https://github.com/binwiederhier/ntfy",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 36540,
+   "forks": 1866,
+   "open_issues": 419,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 45526,
+   "description": "Send push notifications to your phone or desktop using PUT/POST",
+   "topics": [
+    "curl",
+    "notifications",
+    "ntfy",
+    "ntfysh",
+    "pubsub",
+    "push-notifications"
+   ],
+   "signals": {
+    "age_days": 1895.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.4,
+    "stars_per_day_recent": 50.8,
+    "lifetime_stars_per_day": 19.28,
+    "acceleration": 2.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.9,
+   "score_explain": [
+    "V=0.77: хвост 50.8 зв/сут против штатных 19.3 (x3)",
+    "N=0.2: репо 1895 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-15",
+   "repo": "pingdotgg/t3os",
+   "url": "https://github.com/pingdotgg/t3os",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 2144,
+   "forks": 164,
+   "open_issues": 73,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 951,
+   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "topics": [
+    "ai-agents",
+    "autoinstall",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "homelab"
+   ],
+   "signals": {
+    "age_days": 10.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.7,
+    "stars_per_day_recent": 27.1,
+    "lifetime_stars_per_day": 203.6,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.89,
+   "score_explain": [
+    "V=0.12: хвост 27.1 зв/сут против штатных 203.6 (x0)",
+    "N=1.0: репо 11 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-04",
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 32258,
+   "forks": 1623,
+   "open_issues": 3564,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 271053,
+   "description": "A stupidly fast language for building anything.",
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types"
+   ],
+   "signals": {
+    "age_days": 19.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 3.2,
+    "stars_per_day_recent": 59.3,
+    "lifetime_stars_per_day": 1624.64,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.78,
+   "score_explain": [
+    "V=0.04: хвост 59.3 зв/сут против штатных 1624.6 (x0)",
+    "N=1.0: репо 20 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-11",
+   "repo": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 3753,
+   "forks": 224,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 30954,
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "topics": [
+    "2d-graphics",
+    "agent-skills",
+    "ai-agents",
+    "aseprite",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 1.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.8,
+    "stars_per_day_recent": 25.2,
+    "lifetime_stars_per_day": 3147.92,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.76,
+   "score_explain": [
+    "V=0.01: хвост 25.2 зв/сут против штатных 3147.9 (x0)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-09",
+   "repo": "gelenmedya/rustyfiles",
+   "url": "https://github.com/gelenmedya/rustyfiles",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 28317,
+   "forks": 1745,
+   "open_issues": 1743,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 205197,
+   "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+   "topics": [
+    "archive-manager",
+    "desktop-app",
+    "dual-pane",
+    "explorer-alternative",
+    "file-browser",
+    "file-explorer"
+   ],
+   "signals": {
+    "age_days": 54.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.7,
+    "stars_per_day_recent": 57.6,
+    "lifetime_stars_per_day": 523.58,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.10: хвост 57.6 зв/сут против штатных 523.6 (x0)",
+    "N=0.6: репо 54 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-13",
+   "repo": "emilkowalski/skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "first_seen_at": "2026-12-31T21:58:46Z",
+   "channel": "gh_archive_watch",
+   "stars": 69695,
+   "forks": 4264,
+   "open_issues": 15,
+   "language": "Markdown",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1423,
+   "description": "Skills for Designers and Engineers.",
+   "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-engineering"
+   ],
+   "signals": {
+    "age_days": 290.3,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 1.0,
+    "stars_per_day_recent": 75.5,
+    "lifetime_stars_per_day": 240.05,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.16: хвост 75.5 зв/сут против штатных 240.0 (x0)",
+    "N=0.2: репо 290 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T01:58:46Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
