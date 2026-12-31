@@ -1,0 +1,897 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2026-12-31T23:15:23Z",
+ "window": {
+  "hours": 4,
+  "from": "2026-12-31-19",
+  "to": "2026-12-31-22",
+  "watch_events": 698,
+  "repos": 610,
+  "actors": 683,
+  "ring_accounts": 0,
+  "api_calls": 16,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20261231-02",
+   "repo": "starwalkercolumn/valorant-menu",
+   "url": "https://github.com/starwalkercolumn/valorant-menu",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 552,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 27,
+   "description": null,
+   "topics": [
+    "val-wallhack",
+    "valorant-aim-hack-v2",
+    "valorant-aimbot-2026-v2",
+    "valorant-cheat-2026"
+   ],
+   "signals": {
+    "age_days": 204.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 10,
+    "window_h": 0.0,
+    "stars_per_day_recent": 480.0,
+    "lifetime_stars_per_day": 2.7,
+    "acceleration": 177.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 3.05,
+   "score_explain": [
+    "V=3.11: хвост 480.0 зв/сут против штатных 2.7 (x178)",
+    "N=0.2: репо 204 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-11",
+   "repo": "duliangkuan/raise-an-ai",
+   "url": "https://github.com/duliangkuan/raise-an-ai",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 177,
+   "forks": 3,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10901,
+   "description": "养只AI · Raise an AI — 一站式养鲸鱼娘的开源平台。支持自备模型、B站探索、日记记忆与飞书互动。",
+   "topics": [
+    "ai-agent",
+    "ai-companion",
+    "ai-pet",
+    "bilibili",
+    "desktop-pet",
+    "digital-life"
+   ],
+   "signals": {
+    "age_days": 72.6,
+    "last_push_days_ago": 58,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 88.6,
+    "lifetime_stars_per_day": 2.44,
+    "acceleration": 36.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.5,
+   "score_explain": [
+    "V=2.17: хвост 88.6 зв/сут против штатных 2.4 (x36)",
+    "N=0.6: репо 73 дн от роду",
+    "C=0.0: пуш 58 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-03",
+   "repo": "JadeTraderSlash/GTA-VI-PC-PORT",
+   "url": "https://github.com/JadeTraderSlash/GTA-VI-PC-PORT",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 1424,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 38,
+   "description": "GTA VI PC PORT",
+   "topics": [
+    "gta-6-pc-portable",
+    "gta-vi-console",
+    "gta-vi-for-pc",
+    "gta6-gta-6-gta6-pc",
+    "gta6-install",
+    "gta6-pc-gta-6-2026"
+   ],
+   "signals": {
+    "age_days": 204.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 9,
+    "window_h": 0.1,
+    "stars_per_day_recent": 432.0,
+    "lifetime_stars_per_day": 6.97,
+    "acceleration": 61.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.48,
+   "score_explain": [
+    "V=2.49: хвост 432.0 зв/сут против штатных 7.0 (x62)",
+    "N=0.2: репо 204 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-04",
+   "repo": "artrayrayray/tornadocash-withdraw",
+   "url": "https://github.com/artrayrayray/tornadocash-withdraw",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 904,
+   "forks": 1,
+   "open_issues": 1,
+   "language": "Rust",
+   "license": null,
+   "archived": false,
+   "size_kb": 53951,
+   "description": "TornadoCash withdrawal client — Rust CLI for Tornado Cash Classic over Tor",
+   "topics": [
+    "cli",
+    "ethereum",
+    "rust",
+    "tor",
+    "tornado-cash",
+    "tornado-cash-client"
+   ],
+   "signals": {
+    "age_days": 18.1,
+    "last_push_days_ago": 0,
+    "stars_in_window": 7,
+    "window_h": 1.0,
+    "stars_per_day_recent": 175.3,
+    "lifetime_stars_per_day": 50.0,
+    "acceleration": 3.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.45,
+   "problem_statement": "PS-dev",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.73,
+   "score_explain": [
+    "V=1.51: хвост 175.3 зв/сут против штатных 50.0 (x4)",
+    "N=1.0: репо 18 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.45 -> PS-dev",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-07",
+   "repo": "ChronomancerContact/Renz-Val-Menu",
+   "url": "https://github.com/ChronomancerContact/Renz-Val-Menu",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 589,
+   "forks": 1,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 2,
+   "description": null,
+   "topics": [
+    "val-wallhack"
+   ],
+   "signals": {
+    "age_days": 95.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 1.0,
+    "stars_per_day_recent": 115.6,
+    "lifetime_stars_per_day": 6.15,
+    "acceleration": 18.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.57,
+   "score_explain": [
+    "V=1.79: хвост 115.6 зв/сут против штатных 6.2 (x19)",
+    "N=0.6: репо 96 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-09",
+   "repo": "poteto/brainmaxxing",
+   "url": "https://github.com/poteto/brainmaxxing",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 1877,
+   "forks": 146,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 126,
+   "description": "stupid simple persistent memory and skill improvement",
+   "topics": [],
+   "signals": {
+    "age_days": 307.7,
+    "last_push_days_ago": 307,
+    "stars_in_window": 4,
+    "window_h": 2.4,
+    "stars_per_day_recent": 40.2,
+    "lifetime_stars_per_day": 6.1,
+    "acceleration": 6.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.57,
+   "score_explain": [
+    "V=1.22: хвост 40.2 зв/сут против штатных 6.1 (x7)",
+    "N=0.2: репо 308 дн от роду",
+    "C=0.0: пуш 307 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-06",
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 1169,
+   "forks": 198,
+   "open_issues": 2,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10117,
+   "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "topics": [
+    "agent-skills",
+    "ai-writing",
+    "anti-slop",
+    "chinese",
+    "claude-code-plugin",
+    "claude-skills"
+   ],
+   "signals": {
+    "age_days": 3.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 0.7,
+    "stars_per_day_recent": 164.0,
+    "lifetime_stars_per_day": 318.46,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.49,
+   "score_explain": [
+    "V=0.42: хвост 164.0 зв/сут против штатных 318.5 (x1)",
+    "N=1.0: репо 4 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-08",
+   "repo": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 8277,
+   "forks": 1319,
+   "open_issues": 4,
+   "language": "HTML",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 300208,
+   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "code-animation",
+    "codex",
+    "codex-skill"
+   ],
+   "signals": {
+    "age_days": 25.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.2,
+    "stars_per_day_recent": 43.8,
+    "lifetime_stars_per_day": 324.74,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.22,
+   "score_explain": [
+    "V=0.13: хвост 43.8 зв/сут против штатных 324.7 (x0)",
+    "N=1.0: репо 25 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-13",
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 33137,
+   "forks": 5847,
+   "open_issues": 96,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 369014,
+   "description": "Autonomous Hacking Agent for Red Team",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
+   ],
+   "signals": {
+    "age_days": 573.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.4,
+    "stars_per_day_recent": 50.9,
+    "lifetime_stars_per_day": 57.79,
+    "acceleration": 0.9,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.12,
+   "score_explain": [
+    "V=0.38: хвост 50.9 зв/сут против штатных 57.8 (x1)",
+    "N=0.2: репо 573 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-16",
+   "repo": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 953,
+   "forks": 57,
+   "open_issues": 21,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 16835,
+   "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "topics": [
+    "blood",
+    "design-tool",
+    "graphics-editor",
+    "local-first",
+    "mcp",
+    "photo-editor"
+   ],
+   "signals": {
+    "age_days": 2.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.3,
+    "stars_per_day_recent": 31.7,
+    "lifetime_stars_per_day": 405.09,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.01,
+   "score_explain": [
+    "V=0.08: хвост 31.7 зв/сут против штатных 405.1 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-14",
+   "repo": "dkaraush/tinyasr",
+   "url": "https://github.com/dkaraush/tinyasr",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 14542,
+   "forks": 1553,
+   "open_issues": 109,
+   "language": "HTML",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 2023391,
+   "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+   "topics": [
+    "english",
+    "farsi",
+    "italian",
+    "khmer",
+    "model",
+    "persian"
+   ],
+   "signals": {
+    "age_days": 52.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.7,
+    "stars_per_day_recent": 42.0,
+    "lifetime_stars_per_day": 277.07,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.94,
+   "score_explain": [
+    "V=0.14: хвост 42.0 зв/сут против штатных 277.1 (x0)",
+    "N=0.6: репо 52 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-15",
+   "repo": "binwiederhier/ntfy",
+   "url": "https://github.com/binwiederhier/ntfy",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 36548,
+   "forks": 1867,
+   "open_issues": 419,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 45526,
+   "description": "Send push notifications to your phone or desktop using PUT/POST",
+   "topics": [
+    "curl",
+    "notifications",
+    "ntfy",
+    "ntfysh",
+    "pubsub",
+    "push-notifications"
+   ],
+   "signals": {
+    "age_days": 1895.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 38.2,
+    "lifetime_stars_per_day": 19.28,
+    "acceleration": 2.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.79,
+   "score_explain": [
+    "V=0.66: хвост 38.2 зв/сут против штатных 19.3 (x2)",
+    "N=0.2: репо 1895 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-05",
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 32398,
+   "forks": 1631,
+   "open_issues": 3584,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 273206,
+   "description": "A stupidly fast language for building anything.",
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types"
+   ],
+   "signals": {
+    "age_days": 19.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 3.6,
+    "stars_per_day_recent": 40.6,
+    "lifetime_stars_per_day": 1627.33,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.02: хвост 40.6 зв/сут против штатных 1627.3 (x0)",
+    "N=1.0: репо 20 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-01",
+   "repo": "indahcajames65/wan-video-cost-comparison",
+   "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 861,
+   "forks": 3,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": null,
+   "archived": false,
+   "size_kb": 615,
+   "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+   "topics": [
+    "image-to-video",
+    "text-to-video-generation",
+    "video-generation",
+    "wan-nsfw",
+    "wan2-2"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 13,
+    "window_h": 1.7,
+    "stars_per_day_recent": 186.9,
+    "lifetime_stars_per_day": 1722.0,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.69,
+   "score_explain": [
+    "V=0.10: хвост 186.9 зв/сут против штатных 1722.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-10",
+   "repo": "Clementine5555/GTA-6-PC",
+   "url": "https://github.com/Clementine5555/GTA-6-PC",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 224,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 7,
+   "description": "VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard. Last update 01.01.2027",
+   "topics": [
+    "game-launcher-software",
+    "gta-6-for-pc",
+    "gta-6-pc-portable",
+    "gta-6-vodka",
+    "utility",
+    "vodka-build"
+   ],
+   "signals": {
+    "age_days": 0.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.1,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 448.0,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.65,
+   "score_explain": [
+    "V=0.28: хвост 144.0 зв/сут против штатных 448.0 (x0)",
+    "N=1.0: репо 0 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20261231-12",
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "first_seen_at": "2026-12-31T23:15:23Z",
+   "channel": "gh_archive_watch",
+   "stars": 7711,
+   "forks": 552,
+   "open_issues": 84,
+   "language": "Rust",
+   "license": "GPL-2.0",
+   "archived": false,
+   "size_kb": 85184,
+   "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "topics": [
+    "ad10x",
+    "ada",
+    "ampere",
+    "ga10x",
+    "gpc",
+    "gpu-unlock"
+   ],
+   "signals": {
+    "age_days": 66.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.9,
+    "stars_per_day_recent": 81.1,
+    "lifetime_stars_per_day": 115.6,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.57,
+   "score_explain": [
+    "V=0.32: хвост 81.1 зв/сут против штатных 115.6 (x1)",
+    "N=0.6: репо 67 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T03:15:23Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
