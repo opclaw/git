@@ -1,0 +1,2003 @@
+{
+ "schema": "radar/leads.v1",
+ "generated_at": "2027-01-01T12:22:27Z",
+ "window": {
+  "hours": 4,
+  "from": "2027-01-01-8",
+  "to": "2027-01-01-11",
+  "watch_events": 1124,
+  "repos": 964,
+  "actors": 977,
+  "ring_accounts": 18,
+  "api_calls": 37,
+  "authenticated": true
+ },
+ "leads": [
+  {
+   "lead_id": "L-20270101-17",
+   "repo": "autopilotlabs13-sys/school-sports-meet",
+   "url": "https://github.com/autopilotlabs13-sys/school-sports-meet",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 4,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": null,
+   "archived": false,
+   "size_kb": 2523,
+   "description": "Full-stack school sports meet manager: students, houses, events, results, live leaderboard. React, Node.js, PostgreSQL.",
+   "topics": [],
+   "signals": {
+    "age_days": 1.1,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 0.3,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 3.73,
+    "acceleration": 38.6,
+    "self_star_share": 0.33,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-data",
+   "manipulation_risk": 0.15,
+   "lead_score": 3.55,
+   "score_explain": [
+    "V=3.68: хвост 144.0 зв/сут против штатных 3.7 (x39)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-data",
+    "M=0.15: self-star 0.33, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-01",
+   "repo": "codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+   "url": "https://github.com/codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 1000,
+   "forks": 254,
+   "open_issues": 0,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 29,
+   "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+   "topics": [
+    "grand-theft-auto",
+    "grand-theft-auto-v",
+    "grandtheftauto",
+    "grandtheftauto5",
+    "gta-5-enhanced-mod-menu-portable",
+    "gta-6-build"
+   ],
+   "signals": {
+    "age_days": 144.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 8,
+    "window_h": 0.3,
+    "stars_per_day_recent": 384.0,
+    "lifetime_stars_per_day": 6.92,
+    "acceleration": 55.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 2.82,
+   "score_explain": [
+    "V=2.42: хвост 384.0 зв/сут против штатных 6.9 (x55)",
+    "N=0.6: репо 144 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-06",
+   "repo": "Pitgliconsole/Val-Menu",
+   "url": "https://github.com/Pitgliconsole/Val-Menu",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 1014,
+   "forks": 0,
+   "open_issues": 0,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 39,
+   "description": null,
+   "topics": [
+    "val-wallhack"
+   ],
+   "signals": {
+    "age_days": 144.4,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 0.2,
+    "stars_per_day_recent": 240.0,
+    "lifetime_stars_per_day": 7.02,
+    "acceleration": 34.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.88,
+   "score_explain": [
+    "V=2.14: хвост 240.0 зв/сут против штатных 7.0 (x34)",
+    "N=0.6: репо 144 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-21",
+   "repo": "lokospace-ai/LokoSpace-AI-Desktop",
+   "url": "https://github.com/lokospace-ai/LokoSpace-AI-Desktop",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 63,
+   "forks": 15,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 16304,
+   "description": "Multi-agent AI desktop & MIT Plugin SDK (v4.2.0). Bring Claude Code, Codex & DeepSeek Harness into one group chat with SOP human approvals, MCP & .lokoharness plugins.",
+   "topics": [
+    "agent-harness",
+    "agent-orchestration",
+    "ai-desktop",
+    "ai-plugins",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 1.9,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 1.2,
+    "stars_per_day_recent": 59.1,
+    "lifetime_stars_per_day": 32.85,
+    "acceleration": 1.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.87,
+   "score_explain": [
+    "V=1.03: хвост 59.1 зв/сут против штатных 32.8 (x2)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-32",
+   "repo": "ptrinh/iDroid-OCI-A1",
+   "url": "https://github.com/ptrinh/iDroid-OCI-A1",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 25,
+   "forks": 10,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 34728,
+   "description": "iOS and macOS on Oracle Cloud's Always Free Ampere A1, in Docker",
+   "topics": [
+    "aarch64",
+    "ai-agents",
+    "always-free",
+    "ampere",
+    "arm64",
+    "computer-use"
+   ],
+   "signals": {
+    "age_days": 0.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.1,
+    "stars_per_day_recent": 23.2,
+    "lifetime_stars_per_day": 28.46,
+    "acceleration": 0.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-infra",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.65,
+   "score_explain": [
+    "V=0.60: хвост 23.2 зв/сут против штатных 28.5 (x1)",
+    "N=1.0: репо 1 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-infra",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-10",
+   "repo": "hindsightai/flywheel",
+   "url": "https://github.com/hindsightai/flywheel",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 1563,
+   "forks": 340,
+   "open_issues": 12,
+   "language": "TypeScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 39559,
+   "description": "Hindsight Flywheel: A memory-first agentic operating system.",
+   "topics": [
+    "agent-memory",
+    "agent-orchestration",
+    "agent-skill",
+    "agentic-ai",
+    "agentic-workflow",
+    "ai-agents"
+   ],
+   "signals": {
+    "age_days": 72.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 3.7,
+    "stars_per_day_recent": 32.1,
+    "lifetime_stars_per_day": 21.56,
+    "acceleration": 1.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.35,
+   "score_explain": [
+    "V=0.55: хвост 32.1 зв/сут против штатных 21.6 (x1)",
+    "N=0.6: репо 72 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-16",
+   "repo": "Edge0-AI/Edge0",
+   "url": "https://github.com/Edge0-AI/Edge0",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 10982,
+   "forks": 1286,
+   "open_issues": 23,
+   "language": "C++",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 55878,
+   "description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
+   "topics": [
+    "edge-ai",
+    "foundation-model",
+    "on-device-ai"
+   ],
+   "signals": {
+    "age_days": 114.9,
+    "last_push_days_ago": 8,
+    "stars_in_window": 3,
+    "window_h": 0.0,
+    "stars_per_day_recent": 144.0,
+    "lifetime_stars_per_day": 95.54,
+    "acceleration": 1.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.28,
+   "score_explain": [
+    "V=0.55: хвост 144.0 зв/сут против штатных 95.5 (x2)",
+    "N=0.6: репо 115 дн от роду",
+    "C=0.5: пуш 8 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-22",
+   "repo": "Nnamdideshmukh606/aescripts-element-3d-v2",
+   "url": "https://github.com/Nnamdideshmukh606/aescripts-element-3d-v2",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 841,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 713,
+   "description": "Aescripts Element 3D V2; 3D modeling and rendering plugin for After Effects on Windows; extruded text and shapes, particle arrays, material presets. Motion graphics artists.",
+   "topics": [
+    "3d",
+    "aescripts",
+    "aescripts-element-3d-v2",
+    "aescripts-element-3d-v2-beginner-guide",
+    "aescripts-element-3d-v2-desktop",
+    "aescripts-element-3d-v2-for-beginners"
+   ],
+   "signals": {
+    "age_days": 18.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.3,
+    "stars_per_day_recent": 56.7,
+    "lifetime_stars_per_day": 45.46,
+    "acceleration": 1.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.18,
+   "lead_score": 1.23,
+   "score_explain": [
+    "V=0.81: хвост 56.7 зв/сут против штатных 45.5 (x1)",
+    "N=1.0: репо 18 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-36",
+   "repo": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 9130,
+   "forks": 529,
+   "open_issues": 76,
+   "language": "JavaScript",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 54478,
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "topics": [
+    "llama-cpp",
+    "local-ai",
+    "looped-transformer",
+    "mlx",
+    "music-generation",
+    "song-generation"
+   ],
+   "signals": {
+    "age_days": 21.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.3,
+    "stars_per_day_recent": 21.6,
+    "lifetime_stars_per_day": 427.96,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 1.0,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.18,
+   "score_explain": [
+    "V=0.05: хвост 21.6 зв/сут против штатных 428.0 (x0)",
+    "N=1.0: репо 21 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=1.0 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-02",
+   "repo": "Taichu-AI/ZDTaichu5.1-4B",
+   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 3631,
+   "forks": 4,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 114721,
+   "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+   "topics": [],
+   "signals": {
+    "age_days": 13.9,
+    "last_push_days_ago": 6,
+    "stars_in_window": 7,
+    "window_h": 1.7,
+    "stars_per_day_recent": 100.5,
+    "lifetime_stars_per_day": 261.56,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.7,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.16,
+   "score_explain": [
+    "V=0.33: хвост 100.5 зв/сут против штатных 261.6 (x0)",
+    "N=1.0: репо 14 дн от роду",
+    "C=1.0: пуш 6 дн назад",
+    "fit=0.7 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-03",
+   "repo": "ChronomancerContact/Renz-Val-Menu",
+   "url": "https://github.com/ChronomancerContact/Renz-Val-Menu",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 1102,
+   "forks": 2,
+   "open_issues": 10,
+   "language": null,
+   "license": null,
+   "archived": false,
+   "size_kb": 2,
+   "description": null,
+   "topics": [
+    "val-wallhack"
+   ],
+   "signals": {
+    "age_days": 96.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 1.5,
+    "stars_per_day_recent": 93.8,
+    "lifetime_stars_per_day": 11.44,
+    "acceleration": 8.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.16,
+   "score_explain": [
+    "V=1.33: хвост 93.8 зв/сут против штатных 11.4 (x8)",
+    "N=0.6: репо 96 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-04",
+   "repo": "iagoesteevezz/toysRust",
+   "url": "https://github.com/iagoesteevezz/toysRust",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 492,
+   "forks": 12,
+   "open_issues": 5,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 14978,
+   "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+   "topics": [
+    "color-picker",
+    "command-palette",
+    "fancyzones",
+    "keyboard-remapping",
+    "launcher",
+    "lightweight"
+   ],
+   "signals": {
+    "age_days": 5.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 2.4,
+    "stars_per_day_recent": 59.3,
+    "lifetime_stars_per_day": 98.94,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.15,
+   "score_explain": [
+    "V=0.47: хвост 59.3 зв/сут против штатных 98.9 (x1)",
+    "N=1.0: репо 5 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-18",
+   "repo": "usestrix/strix",
+   "url": "https://github.com/usestrix/strix",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 83739,
+   "forks": 9980,
+   "open_issues": 827,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 20676,
+   "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+   "topics": [
+    "agents",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-pentesting",
+    "ai-security",
+    "artificial-intelligence"
+   ],
+   "signals": {
+    "age_days": 513.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.5,
+    "stars_per_day_recent": 137.2,
+    "lifetime_stars_per_day": 163.04,
+    "acceleration": 0.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.11,
+   "score_explain": [
+    "V=0.37: хвост 137.2 зв/сут против штатных 163.0 (x1)",
+    "N=0.2: репо 514 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-24",
+   "repo": "anomalyco/hex",
+   "url": "https://github.com/anomalyco/hex",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 12790,
+   "forks": 1043,
+   "open_issues": 945,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 1074156,
+   "description": "Local voice dictation for mac, windows and linux",
+   "topics": [
+    "dictation",
+    "linux",
+    "local-first",
+    "macos",
+    "mcp",
+    "meeting-transcription"
+   ],
+   "signals": {
+    "age_days": 167.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.9,
+    "stars_per_day_recent": 37.8,
+    "lifetime_stars_per_day": 76.35,
+    "acceleration": 0.5,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.08,
+   "score_explain": [
+    "V=0.24: хвост 37.8 зв/сут против штатных 76.3 (x0)",
+    "N=0.6: репо 168 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-13",
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 33552,
+   "forks": 5937,
+   "open_issues": 40,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 379947,
+   "description": "Autonomous Hacking Agent for Red Team",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
+   ],
+   "signals": {
+    "age_days": 574.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 2.4,
+    "stars_per_day_recent": 39.5,
+    "lifetime_stars_per_day": 58.46,
+    "acceleration": 0.7,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.06,
+   "score_explain": [
+    "V=0.31: хвост 39.5 зв/сут против штатных 58.5 (x1)",
+    "N=0.2: репо 574 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-09",
+   "repo": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 61369,
+   "forks": 22165,
+   "open_issues": 332,
+   "language": "Go",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 52839,
+   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker"
+   ],
+   "signals": {
+    "age_days": 84.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 3.6,
+    "stars_per_day_recent": 33.8,
+    "lifetime_stars_per_day": 725.14,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.03,
+   "score_explain": [
+    "V=0.03: хвост 33.8 зв/сут против штатных 725.1 (x0)",
+    "N=0.6: репо 85 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-05",
+   "repo": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 1507,
+   "forks": 85,
+   "open_issues": 14,
+   "language": null,
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 27679,
+   "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "topics": [
+    "blood",
+    "design-tool",
+    "graphics-editor",
+    "local-first",
+    "mcp",
+    "photo-editor"
+   ],
+   "signals": {
+    "age_days": 2.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 6,
+    "window_h": 3.1,
+    "stars_per_day_recent": 46.2,
+    "lifetime_stars_per_day": 519.81,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.02,
+   "score_explain": [
+    "V=0.09: хвост 46.2 зв/сут против штатных 519.8 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-14",
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 17765,
+   "forks": 1638,
+   "open_issues": 29,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 53732,
+   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "topics": [],
+   "signals": {
+    "age_days": 373.9,
+    "last_push_days_ago": 3,
+    "stars_in_window": 4,
+    "window_h": 2.5,
+    "stars_per_day_recent": 38.9,
+    "lifetime_stars_per_day": 47.51,
+    "acceleration": 0.8,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 1.02,
+   "score_explain": [
+    "V=0.36: хвост 38.9 зв/сут против штатных 47.5 (x1)",
+    "N=0.2: репо 374 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-12",
+   "repo": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 227804,
+   "forks": 11888,
+   "open_issues": 1303,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 200312,
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler"
+   ],
+   "signals": {
+    "age_days": 990.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.5,
+    "stars_per_day_recent": 65.4,
+    "lifetime_stars_per_day": 229.96,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.92,
+   "score_explain": [
+    "V=0.15: хвост 65.4 зв/сут против штатных 230.0 (x0)",
+    "N=0.2: репо 991 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-33",
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 223492,
+   "forks": 13360,
+   "open_issues": 504,
+   "language": "JavaScript",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 14333,
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules"
+   ],
+   "signals": {
+    "age_days": 203.5,
+    "last_push_days_ago": 17,
+    "stars_in_window": 3,
+    "window_h": 3.1,
+    "stars_per_day_recent": 22.9,
+    "lifetime_stars_per_day": 1098.35,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.96,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.89,
+   "score_explain": [
+    "V=0.01: хвост 22.9 зв/сут против штатных 1098.4 (x0)",
+    "N=0.2: репо 203 дн от роду",
+    "C=0.5: пуш 17 дн назад",
+    "fit=0.96 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-19",
+   "repo": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 78634,
+   "forks": 9524,
+   "open_issues": 346,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 885734,
+   "description": "Hindsight: Agent Memory That Learns",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "ai-memory",
+    "memory"
+   ],
+   "signals": {
+    "age_days": 428.0,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.6,
+    "stars_per_day_recent": 110.8,
+    "lifetime_stars_per_day": 183.71,
+    "acceleration": 0.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.87,
+   "score_explain": [
+    "V=0.28: хвост 110.8 зв/сут против штатных 183.7 (x1)",
+    "N=0.2: репо 428 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-30",
+   "repo": "jhaizhou-ops/S2Arm",
+   "url": "https://github.com/jhaizhou-ops/S2Arm",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 5506,
+   "forks": 817,
+   "open_issues": 1396,
+   "language": "C#",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 229749,
+   "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+   "topics": [
+    "android",
+    "apple-silicon",
+    "arm64",
+    "game-porting",
+    "ios",
+    "ipados"
+   ],
+   "signals": {
+    "age_days": 54.3,
+    "last_push_days_ago": 1,
+    "stars_in_window": 3,
+    "window_h": 3.1,
+    "stars_per_day_recent": 23.6,
+    "lifetime_stars_per_day": 101.45,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.85,
+   "score_explain": [
+    "V=0.21: хвост 23.6 зв/сут против штатных 101.5 (x0)",
+    "N=0.6: репо 54 дн от роду",
+    "C=1.0: пуш 1 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-31",
+   "repo": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 88119,
+   "forks": 3620,
+   "open_issues": 2325,
+   "language": "Dart",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 1483233,
+   "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness"
+   ],
+   "signals": {
+    "age_days": 68.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.1,
+    "stars_per_day_recent": 23.3,
+    "lifetime_stars_per_day": 1292.53,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.74,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.82,
+   "score_explain": [
+    "V=0.01: хвост 23.3 зв/сут против штатных 1292.5 (x0)",
+    "N=0.6: репо 68 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.74 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-23",
+   "repo": "cheng8214/LenoMusic",
+   "url": "https://github.com/cheng8214/LenoMusic",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 2957,
+   "forks": 350,
+   "open_issues": 8,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 5963,
+   "description": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
+   "topics": [],
+   "signals": {
+    "age_days": 85.3,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 1.3,
+    "stars_per_day_recent": 56.2,
+    "lifetime_stars_per_day": 34.68,
+    "acceleration": 1.6,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.81,
+   "score_explain": [
+    "V=0.58: хвост 56.2 зв/сут против штатных 34.7 (x2)",
+    "N=0.6: репо 85 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-11",
+   "repo": "gelenmedya/rustyfiles",
+   "url": "https://github.com/gelenmedya/rustyfiles",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 28638,
+   "forks": 1769,
+   "open_issues": 1782,
+   "language": "Rust",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 206206,
+   "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+   "topics": [
+    "archive-manager",
+    "desktop-app",
+    "dual-pane",
+    "explorer-alternative",
+    "file-browser",
+    "file-explorer"
+   ],
+   "signals": {
+    "age_days": 54.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 1.1,
+    "stars_per_day_recent": 88.4,
+    "lifetime_stars_per_day": 523.71,
+    "acceleration": 0.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.79,
+   "score_explain": [
+    "V=0.16: хвост 88.4 зв/сут против штатных 523.7 (x0)",
+    "N=0.6: репо 55 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-07",
+   "repo": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 4623,
+   "forks": 246,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 30974,
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "topics": [
+    "2d-graphics",
+    "agent-skills",
+    "ai-agents",
+    "aseprite",
+    "claude-code",
+    "codex"
+   ],
+   "signals": {
+    "age_days": 1.8,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 2.5,
+    "stars_per_day_recent": 48.0,
+    "lifetime_stars_per_day": 2579.8,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.02: хвост 48.0 зв/сут против штатных 2579.8 (x0)",
+    "N=1.0: репо 2 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-08",
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 33834,
+   "forks": 1734,
+   "open_issues": 3688,
+   "language": "C",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 298609,
+   "description": "A stupidly fast language for building anything.",
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types"
+   ],
+   "signals": {
+    "age_days": 20.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 5,
+    "window_h": 3.2,
+    "stars_per_day_recent": 37.6,
+    "lifetime_stars_per_day": 1654.05,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.77,
+   "score_explain": [
+    "V=0.02: хвост 37.6 зв/сут против штатных 1654.1 (x0)",
+    "N=1.0: репо 20 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-20",
+   "repo": "SZK01010101010101/tesla-rootssh",
+   "url": "https://github.com/SZK01010101010101/tesla-rootssh",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 692,
+   "forks": 305,
+   "open_issues": 46,
+   "language": "Python",
+   "license": null,
+   "archived": false,
+   "size_kb": 805,
+   "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
+   "topics": [],
+   "signals": {
+    "age_days": 9.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 0.8,
+    "stars_per_day_recent": 87.2,
+    "lifetime_stars_per_day": 74.95,
+    "acceleration": 1.2,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.76,
+   "score_explain": [
+    "V=0.77: хвост 87.2 зв/сут против штатных 74.9 (x1)",
+    "N=1.0: репо 9 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "MISSING->auto-reject",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-35",
+   "repo": "olgaolive1ra/u-he-uhbik-t",
+   "url": "https://github.com/olgaolive1ra/u-he-uhbik-t",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 636,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 1338,
+   "description": "For sound designers and mix engineers, u-he Uhbik T is the tremolo and auto-pan effect plugin that modulates stereo position and level with tempo sync.",
+   "topics": [
+    "alternative-to-u-he-uhbik-t",
+    "beginner-u-he",
+    "he-macos",
+    "he-uhbik",
+    "how-to-install-uhbik-t-windows",
+    "how-to-setup-u-he"
+   ],
+   "signals": {
+    "age_days": 9.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.2,
+    "stars_per_day_recent": 22.4,
+    "lifetime_stars_per_day": 66.69,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.33
+   },
+   "fit_internal": 0.48,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.18,
+   "lead_score": 0.74,
+   "score_explain": [
+    "V=0.29: хвост 22.4 зв/сут против штатных 66.7 (x0)",
+    "N=1.0: репо 10 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.48 -> PS-web",
+    "M=0.18: self-star 0.0, кольца 0.33"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-37",
+   "repo": "openai/math",
+   "url": "https://github.com/openai/math",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 22736,
+   "forks": 2398,
+   "open_issues": 0,
+   "language": "Lean",
+   "license": "Apache-2.0",
+   "archived": false,
+   "size_kb": 1700410,
+   "description": null,
+   "topics": [],
+   "signals": {
+    "age_days": 86.6,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.6,
+    "stars_per_day_recent": 20.1,
+    "lifetime_stars_per_day": 262.52,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.72,
+   "score_explain": [
+    "V=0.04: хвост 20.1 зв/сут против штатных 262.5 (x0)",
+    "N=0.6: репо 87 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-27",
+   "repo": "prcosta66/waves-maserati-dmr",
+   "url": "https://github.com/prcosta66/waves-maserati-dmr",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 639,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "archived": false,
+   "size_kb": 1382,
+   "description": "Waves Maserati DMR is a drum room reverb plugin for Windows audio production. Supports parallel compression, room ambience shaping and multitrack drum processing.",
+   "topics": [
+    "audio",
+    "beginner-waves-maserati-dmr",
+    "cryptography",
+    "decentralized-applications",
+    "epaper",
+    "maserati-dmr"
+   ],
+   "signals": {
+    "age_days": 9.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.6,
+    "stars_per_day_recent": 27.4,
+    "lifetime_stars_per_day": 67.03,
+    "acceleration": 0.4,
+    "self_star_share": 0.0,
+    "ring_share": 0.67
+   },
+   "fit_internal": 0.65,
+   "problem_statement": "PS-web",
+   "manipulation_risk": 0.37,
+   "lead_score": 0.69,
+   "score_explain": [
+    "V=0.34: хвост 27.4 зв/сут против штатных 67.0 (x0)",
+    "N=1.0: репо 10 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.65 -> PS-web",
+    "M=0.37: self-star 0.0, кольца 0.67"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-15",
+   "repo": "odysseus-dev/odysseus",
+   "url": "https://github.com/odysseus-dev/odysseus",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 97545,
+   "forks": 2255,
+   "open_issues": 1757,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 74179,
+   "description": "Self-hosted AI workspace. ",
+   "topics": [],
+   "signals": {
+    "age_days": 214.9,
+    "last_push_days_ago": 0,
+    "stars_in_window": 4,
+    "window_h": 3.5,
+    "stars_per_day_recent": 27.6,
+    "lifetime_stars_per_day": 453.85,
+    "acceleration": 0.1,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.5,
+   "problem_statement": "PS-ml",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.61,
+   "score_explain": [
+    "V=0.04: хвост 27.6 зв/сут против штатных 453.8 (x0)",
+    "N=0.2: репо 215 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.5 -> PS-ml",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-25",
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 364113,
+   "forks": 30797,
+   "open_issues": 255,
+   "language": "Shell",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 2767,
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "topics": [],
+   "signals": {
+    "age_days": 332.0,
+    "last_push_days_ago": 3,
+    "stars_in_window": 3,
+    "window_h": 2.0,
+    "stars_per_day_recent": 36.6,
+    "lifetime_stars_per_day": 1096.57,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.61,
+   "score_explain": [
+    "V=0.02: хвост 36.6 зв/сут против штатных 1096.6 (x0)",
+    "N=0.2: репо 332 дн от роду",
+    "C=1.0: пуш 3 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-34",
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 346748,
+   "forks": 30733,
+   "open_issues": 257,
+   "language": "Shell",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 8796,
+   "description": "An agentic skills framework & software development methodology that works.",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills"
+   ],
+   "signals": {
+    "age_days": 448.7,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.2,
+    "stars_per_day_recent": 22.5,
+    "lifetime_stars_per_day": 772.8,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.52,
+   "problem_statement": "PS-infer",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.61,
+   "score_explain": [
+    "V=0.02: хвост 22.5 зв/сут против штатных 772.8 (x0)",
+    "N=0.2: репо 449 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.52 -> PS-infer",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-26",
+   "repo": "mino-minomushi/NatuPy",
+   "url": "https://github.com/mino-minomushi/NatuPy",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 2099,
+   "forks": 197,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "archived": false,
+   "size_kb": 10416,
+   "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+   "topics": [],
+   "signals": {
+    "age_days": 3.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.3,
+    "stars_per_day_recent": 31.2,
+    "lifetime_stars_per_day": 653.92,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.41,
+   "score_explain": [
+    "V=0.05: хвост 31.2 зв/сут против штатных 653.9 (x0)",
+    "N=1.0: репо 3 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-29",
+   "repo": "huaotem-bot/GeZi-downloader",
+   "url": "https://github.com/huaotem-bot/GeZi-downloader",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 8175,
+   "forks": 723,
+   "open_issues": 67,
+   "language": "C#",
+   "license": "AGPL-3.0",
+   "archived": false,
+   "size_kb": 20040,
+   "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+   "topics": [],
+   "signals": {
+    "age_days": 89.2,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 3.0,
+    "stars_per_day_recent": 23.7,
+    "lifetime_stars_per_day": 91.63,
+    "acceleration": 0.3,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.41,
+   "score_explain": [
+    "V=0.14: хвост 23.7 зв/сут против штатных 91.6 (x0)",
+    "N=0.6: репо 89 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  },
+  {
+   "lead_id": "L-20270101-28",
+   "repo": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "first_seen_at": "2027-01-01T12:22:27Z",
+   "channel": "gh_archive_watch",
+   "stars": 4834,
+   "forks": 351,
+   "open_issues": 275,
+   "language": "C++",
+   "license": "GPL-3.0",
+   "archived": false,
+   "size_kb": 8911,
+   "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+   "topics": [
+    "android",
+    "arm64",
+    "compatibility-layer",
+    "direct3d",
+    "emulation",
+    "kernel"
+   ],
+   "signals": {
+    "age_days": 6.5,
+    "last_push_days_ago": 0,
+    "stars_in_window": 3,
+    "window_h": 2.6,
+    "stars_per_day_recent": 27.3,
+    "lifetime_stars_per_day": 746.89,
+    "acceleration": 0.0,
+    "self_star_share": 0.0,
+    "ring_share": 0.0
+   },
+   "fit_internal": 0.0,
+   "problem_statement": "PS-unknown",
+   "manipulation_risk": 0.0,
+   "lead_score": 0.4,
+   "score_explain": [
+    "V=0.04: хвост 27.3 зв/сут против штатных 746.9 (x0)",
+    "N=1.0: репо 6 дн от роду",
+    "C=1.0: пуш 0 дн назад",
+    "fit=0.0 -> PS-unknown",
+    "M=0.0: self-star 0.0, кольца 0.0"
+   ],
+   "triage": {
+    "verdict": "needs_review",
+    "owner": "Т2",
+    "sla_deadline": "2027-01-01T16:22:27Z",
+    "checks": {
+     "license": "ok",
+     "scorecard": "not_run",
+     "readme_claims_reproduced": "not_run",
+     "sandbox_run": "not_run"
+    }
+   }
+  }
+ ]
+}
